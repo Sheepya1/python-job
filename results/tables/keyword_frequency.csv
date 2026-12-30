@@ -1,0 +1,3769 @@
+﻿rank,keyword,df,share,included,role
+1,Generative AI,680,0.4843,True,context
+2,Human-AI collaboration,533,0.3796,True,context
+3,Large language models,374,0.2664,True,context
+4,AI in education,329,0.2343,True,context
+5,ChatGPT / GPT,277,0.1973,True,context
+6,human-ai interaction,200,0.1425,True,context
+7,AI literacy,159,0.1132,True,concept
+8,AI ethics,125,0.089,True,concept
+9,Higher education,123,0.0876,True,concept
+10,Chatbots,113,0.0805,True,concept
+11,Personalized learning,98,0.0698,True,concept
+12,Academic integrity,87,0.062,True,concept
+13,critical thinking,67,0.0477,True,concept
+14,prompt engineering,67,0.0477,True,concept
+15,human-centered ai,66,0.047,True,context
+16,Student self-regulation,65,0.0463,True,concept
+17,human-computer interaction,58,0.0413,True,context
+18,Teacher professional development,58,0.0413,True,concept
+19,Intelligent tutoring systems,57,0.0406,True,concept
+20,Student engagement,55,0.0392,True,concept
+21,Algorithmic bias,48,0.0342,True,concept
+22,human-ai co-creation,47,0.0335,True,concept
+23,metacognition,46,0.0328,True,concept
+24,AI feedback,39,0.0278,True,concept
+25,clinical decision support,38,0.0271,True,concept
+26,creativity,38,0.0271,True,concept
+27,ai-assisted learning,36,0.0256,True,concept
+28,cognitive offloading,36,0.0256,True,concept
+29,idea generation,36,0.0256,True,concept
+30,Student perceptions,36,0.0256,True,concept
+31,academic writing,35,0.0249,True,concept
+32,trust in ai,35,0.0249,True,concept
+33,Student agency,33,0.0235,True,concept
+34,K-12 education,30,0.0214,True,concept
+35,AI governance,29,0.0207,True,concept
+36,Pre-service teachers,29,0.0207,True,concept
+37,Automated assessment,27,0.0192,True,concept
+38,student motivation,26,0.0185,True,concept
+39,ai-assisted writing,24,0.0171,True,concept
+40,authorship,24,0.0171,True,concept
+41,cognitive load,24,0.0171,True,concept
+42,Learner autonomy,24,0.0171,True,concept
+43,programming education,24,0.0171,True,concept
+44,curriculum development,23,0.0164,True,concept
+45,Data privacy,23,0.0164,True,concept
+46,agentic ai,22,0.0157,True,concept
+47,design education,22,0.0157,True,concept
+48,instructional design,22,0.0157,True,concept
+49,artificial intelligence in healthcare,21,0.015,True,concept
+50,cooperative learning,21,0.015,True,concept
+51,prompt literacy,21,0.015,True,concept
+52,scaffolding,21,0.015,True,concept
+53,clinical reasoning,20,0.0142,True,concept
+54,Self-efficacy,20,0.0142,True,concept
+55,Teacher perceptions,20,0.0142,True,concept
+56,design thinking,19,0.0135,False,concept
+57,learning analytics,19,0.0135,False,concept
+58,overreliance on ai,19,0.0135,False,concept
+59,teacher agency,19,0.0135,False,concept
+60,human agency,18,0.0128,False,concept
+61,human-centered design,18,0.0128,False,concept
+62,digital literacy,17,0.0121,False,concept
+63,medical education,16,0.0114,False,concept
+64,retrieval-augmented generation,16,0.0114,False,concept
+65,multi-agent systems,15,0.0107,False,concept
+66,ai-assisted language learning,14,0.01,False,concept
+67,conceptual design,14,0.01,False,concept
+68,higher-order thinking skills,14,0.01,False,concept
+69,project-based learning,14,0.01,False,concept
+70,automation bias,13,0.0093,False,concept
+71,creative problem solving,13,0.0093,False,concept
+72,divergent thinking,13,0.0093,False,concept
+73,bloom's taxonomy,12,0.0085,False,concept
+74,creative self-efficacy,12,0.0085,False,concept
+75,engineering education,12,0.0085,False,concept
+76,english language teaching,12,0.0085,False,concept
+77,formative assessment,12,0.0085,False,concept
+78,clinical decision-making,11,0.0078,False,concept
+79,creative agency,11,0.0078,False,concept
+80,deepseek,11,0.0078,False,concept
+81,diagnostic accuracy,11,0.0078,False,concept
+82,educational technology,11,0.0078,False,concept
+83,hallucinations,11,0.0078,False,concept
+84,hybrid intelligence,11,0.0078,False,concept
+85,participatory design,11,0.0078,False,concept
+86,personalized feedback,11,0.0078,False,concept
+87,academic performance,10,0.0071,False,concept
+88,ai-generated content,10,0.0071,False,concept
+89,assessment design,10,0.0071,False,concept
+90,assessment validity,10,0.0071,False,concept
+91,creative thinking,10,0.0071,False,concept
+92,design process,10,0.0071,False,concept
+93,explainable ai,10,0.0071,False,concept
+94,reflective practice,10,0.0071,False,concept
+95,second language writing,10,0.0071,False,concept
+96,student-ai interaction,10,0.0071,False,concept
+97,teacher role,10,0.0071,False,concept
+98,ai-assisted programming,9,0.0064,False,concept
+99,artificial intelligence in language teaching,9,0.0064,False,concept
+100,automated writing evaluation,9,0.0064,False,concept
+101,co-creation,9,0.0064,False,concept
+102,co-design,9,0.0064,False,concept
+103,cognitive load theory,9,0.0064,False,concept
+104,competency framework,9,0.0064,False,concept
+105,computational thinking,9,0.0064,False,concept
+106,distributed cognition,9,0.0064,False,concept
+107,formative feedback,9,0.0064,False,concept
+108,gamification,9,0.0064,False,concept
+109,learning outcomes,9,0.0064,False,concept
+110,originality,9,0.0064,False,concept
+111,self-determination theory,9,0.0064,False,concept
+112,software engineering education,9,0.0064,False,concept
+113,accountability,8,0.0057,False,concept
+114,ai-assisted creativity,8,0.0057,False,concept
+115,art education,8,0.0057,False,concept
+116,clinical documentation,8,0.0057,False,concept
+117,efl learners,8,0.0057,False,concept
+118,epistemic network analysis,8,0.0057,False,concept
+119,experiential learning,8,0.0057,False,concept
+120,game-based learning,8,0.0057,False,concept
+121,gemini,8,0.0057,False,concept
+122,generative ai tools,8,0.0057,False,concept
+123,hci education,8,0.0057,False,concept
+124,human oversight,8,0.0057,False,concept
+125,human-in-the-loop,8,0.0057,False,concept
+126,midjourney,8,0.0057,False,concept
+127,online learning,8,0.0057,False,concept
+128,peer review,8,0.0057,False,concept
+129,problem solving,8,0.0057,False,concept
+130,social cognitive theory,8,0.0057,False,concept
+131,speech recognition,8,0.0057,False,concept
+132,tpack,8,0.0057,False,concept
+133,adaptive scaffolding,7,0.005,False,concept
+134,ai agents,7,0.005,False,concept
+135,ai competencies,7,0.005,False,concept
+136,artificial intelligence in research,7,0.005,False,concept
+137,critical evaluation of ai outputs,7,0.005,False,concept
+138,diagnosis,7,0.005,False,concept
+139,diagnostic reasoning,7,0.005,False,concept
+140,human-computer interaction education,7,0.005,False,concept
+141,multimodal large language models,7,0.005,False,concept
+142,novice designers,7,0.005,False,concept
+143,nursing education,7,0.005,False,concept
+144,peer feedback,7,0.005,False,concept
+145,prototype development,7,0.005,False,concept
+146,scale development,7,0.005,False,concept
+147,stem education,7,0.005,False,concept
+148,technology acceptance model,7,0.005,False,concept
+149,text-to-image generation,7,0.005,False,concept
+150,transfer of learning,7,0.005,False,concept
+151,virtual learning environments,7,0.005,False,concept
+152,vocational education,7,0.005,False,concept
+153,affective computing,6,0.0043,False,concept
+154,ai detection,6,0.0043,False,concept
+155,ai-assisted design,6,0.0043,False,concept
+156,brainstorming,6,0.0043,False,concept
+157,business education,6,0.0043,False,concept
+158,computer-supported collaborative learning,6,0.0043,False,concept
+159,constructivism,6,0.0043,False,concept
+160,creative process,6,0.0043,False,concept
+161,data security,6,0.0043,False,concept
+162,deep learning,6,0.0043,False,concept
+163,deepseek-r1,6,0.0043,False,concept
+164,design creativity,6,0.0043,False,concept
+165,digital skills,6,0.0043,False,concept
+166,distance education,6,0.0043,False,concept
+167,domain knowledge,6,0.0043,False,concept
+168,emotional intelligence,6,0.0043,False,concept
+169,english as a foreign language,6,0.0043,False,concept
+170,generative ai agents,6,0.0043,False,concept
+171,hallucination mitigation,6,0.0043,False,concept
+172,health care,6,0.0043,False,concept
+173,human-computer interaction in education,6,0.0043,False,concept
+174,language teaching,6,0.0043,False,concept
+175,mathematics education,6,0.0043,False,concept
+176,medical students,6,0.0043,False,concept
+177,metacognitive awareness,6,0.0043,False,concept
+178,metacognitive monitoring,6,0.0043,False,concept
+179,metacognitive regulation,6,0.0043,False,concept
+180,real-time feedback,6,0.0043,False,concept
+181,usability evaluation,6,0.0043,False,concept
+182,writing instruction,6,0.0043,False,concept
+183,writing process,6,0.0043,False,concept
+184,writing revision,6,0.0043,False,concept
+185,accessibility,5,0.0036,False,concept
+186,activity theory,5,0.0036,False,concept
+187,affective learning,5,0.0036,False,concept
+188,ai delegation,5,0.0036,False,concept
+189,ai dependency,5,0.0036,False,concept
+190,ai hallucination,5,0.0036,False,concept
+191,ai scaffolding,5,0.0036,False,concept
+192,ai-assisted diagnosis,5,0.0036,False,concept
+193,art and design education,5,0.0036,False,concept
+194,assessment fairness,5,0.0036,False,concept
+195,authorship attribution,5,0.0036,False,concept
+196,chain-of-thought prompting,5,0.0036,False,concept
+197,claude,5,0.0036,False,concept
+198,clinical decision support systems,5,0.0036,False,concept
+199,cognitive flexibility,5,0.0036,False,concept
+200,cognitive presence,5,0.0036,False,concept
+201,cognitive scaffolding,5,0.0036,False,concept
+202,collaborative problem solving,5,0.0036,False,concept
+203,computing education,5,0.0036,False,concept
+204,convergent thinking,5,0.0036,False,concept
+205,creativity support tools,5,0.0036,False,concept
+206,curriculum redesign,5,0.0036,False,concept
+207,design workflow,5,0.0036,False,concept
+208,differential diagnosis,5,0.0036,False,concept
+209,digital storytelling,5,0.0036,False,concept
+210,doctoral students,5,0.0036,False,concept
+211,educational equity,5,0.0036,False,concept
+212,efl writing,5,0.0036,False,concept
+213,english language learning,5,0.0036,False,concept
+214,epistemic agency,5,0.0036,False,concept
+215,feedback,5,0.0036,False,concept
+216,fine-tuning,5,0.0036,False,concept
+217,grammarly,5,0.0036,False,concept
+218,healthcare chatbots,5,0.0036,False,concept
+219,human creativity,5,0.0036,False,concept
+220,idea evaluation,5,0.0036,False,concept
+221,inclusive education,5,0.0036,False,concept
+222,knowledge construction,5,0.0036,False,concept
+223,llm agents,5,0.0036,False,concept
+224,medical question answering,5,0.0036,False,concept
+225,pedagogical framework,5,0.0036,False,concept
+226,perceived usefulness,5,0.0036,False,concept
+227,predictive analytics,5,0.0036,False,concept
+228,product design,5,0.0036,False,concept
+229,professional competence,5,0.0036,False,concept
+230,professional identity,5,0.0036,False,concept
+231,prompting,5,0.0036,False,concept
+232,reflective learning,5,0.0036,False,concept
+233,research ethics,5,0.0036,False,concept
+234,student independence,5,0.0036,False,concept
+235,student satisfaction,5,0.0036,False,concept
+236,student well-being,5,0.0036,False,concept
+237,teacher feedback,5,0.0036,False,concept
+238,teacher identity,5,0.0036,False,concept
+239,teaching methods,5,0.0036,False,concept
+240,team creativity,5,0.0036,False,concept
+241,transparency,5,0.0036,False,concept
+242,trust calibration,5,0.0036,False,concept
+243,virtual assistants,5,0.0036,False,concept
+244,zone of proximal development,5,0.0036,False,concept
+245,active learning,4,0.0028,False,concept
+246,adaptive testing,4,0.0028,False,concept
+247,adult learners,4,0.0028,False,concept
+248,agency,4,0.0028,False,concept
+249,ai acceptance,4,0.0028,False,concept
+250,ai anxiety,4,0.0028,False,concept
+251,ai disclosure,4,0.0028,False,concept
+252,ai image generation,4,0.0028,False,concept
+253,ai writing tools,4,0.0028,False,concept
+254,ai-assisted writing instruction,4,0.0028,False,concept
+255,ai-generated images,4,0.0028,False,concept
+256,ai-generated text,4,0.0028,False,concept
+257,assessment rubrics,4,0.0028,False,concept
+258,authenticity,4,0.0028,False,concept
+259,clinical ai,4,0.0028,False,concept
+260,clinical safety,4,0.0028,False,concept
+261,clinical validation,4,0.0028,False,concept
+262,cognitive dependence,4,0.0028,False,concept
+263,collaborative creativity,4,0.0028,False,concept
+264,collaborative writing,4,0.0028,False,concept
+265,computational creativity,4,0.0028,False,concept
+266,computer science education,4,0.0028,False,concept
+267,confidence calibration,4,0.0028,False,concept
+268,constructive alignment,4,0.0028,False,concept
+269,creative autonomy,4,0.0028,False,concept
+270,creative design,4,0.0028,False,concept
+271,creative performance,4,0.0028,False,concept
+272,creativity assessment,4,0.0028,False,concept
+273,creativity support,4,0.0028,False,concept
+274,cybersecurity education,4,0.0028,False,concept
+275,design cognition,4,0.0028,False,concept
+276,design ideation,4,0.0028,False,concept
+277,design principles,4,0.0028,False,concept
+278,design reasoning,4,0.0028,False,concept
+279,design-based learning,4,0.0028,False,concept
+280,deskilling,4,0.0028,False,concept
+281,diagnostic imaging,4,0.0028,False,concept
+282,digital divide,4,0.0028,False,concept
+283,digitalization of education,4,0.0028,False,concept
+284,early childhood education,4,0.0028,False,concept
+285,educational agents,4,0.0028,False,concept
+286,educational leadership,4,0.0028,False,concept
+287,efl teachers,4,0.0028,False,concept
+288,efl writing instruction,4,0.0028,False,concept
+289,elementary school students,4,0.0028,False,concept
+290,engineering students,4,0.0028,False,concept
+291,epistemic dependence,4,0.0028,False,concept
+292,flipped learning,4,0.0028,False,concept
+293,graduate competencies,4,0.0028,False,concept
+294,hands-on learning,4,0.0028,False,concept
+295,human factors,4,0.0028,False,concept
+296,human judgment,4,0.0028,False,concept
+297,human-machine collaboration,4,0.0028,False,concept
+298,idea diversity,4,0.0028,False,concept
+299,interpretability,4,0.0028,False,concept
+300,islamic education,4,0.0028,False,concept
+301,iterative design,4,0.0028,False,concept
+302,knowledge graphs,4,0.0028,False,concept
+303,learning effectiveness,4,0.0028,False,concept
+304,llm evaluation,4,0.0028,False,concept
+305,machine translation,4,0.0028,False,concept
+306,mathematical problem solving,4,0.0028,False,concept
+307,microsoft copilot,4,0.0028,False,concept
+308,moral consciousness,4,0.0028,False,concept
+309,nursing students,4,0.0028,False,concept
+310,patient education,4,0.0028,False,concept
+311,patient safety,4,0.0028,False,concept
+312,patient-centered care,4,0.0028,False,concept
+313,pedagogy,4,0.0028,False,concept
+314,physics education,4,0.0028,False,concept
+315,process-oriented assessment,4,0.0028,False,concept
+316,prompting strategies,4,0.0028,False,concept
+317,psychological ownership,4,0.0028,False,concept
+318,qualitative data analysis,4,0.0028,False,concept
+319,reading comprehension,4,0.0028,False,concept
+320,research integrity,4,0.0028,False,concept
+321,scale validation,4,0.0028,False,concept
+322,science education,4,0.0028,False,concept
+323,serial mediation,4,0.0028,False,concept
+324,simulation-based training,4,0.0028,False,concept
+325,social cooperatives,4,0.0028,False,concept
+326,social presence,4,0.0028,False,concept
+327,sociocultural theory,4,0.0028,False,concept
+328,speculative design,4,0.0028,False,concept
+329,student creativity,4,0.0028,False,concept
+330,synthetic data generation,4,0.0028,False,concept
+331,teacher-ai collaboration,4,0.0028,False,concept
+332,teacher-student relationship,4,0.0028,False,concept
+333,traceability,4,0.0028,False,concept
+334,university teaching,4,0.0028,False,concept
+335,user interface design,4,0.0028,False,concept
+336,user-centered design,4,0.0028,False,concept
+337,vocational education and training,4,0.0028,False,concept
+338,voice interaction,4,0.0028,False,concept
+339,writing feedback,4,0.0028,False,concept
+340,21st century skills,3,0.0021,False,concept
+341,academic work,3,0.0021,False,concept
+342,academic writing instruction,3,0.0021,False,concept
+343,academic writing skills,3,0.0021,False,concept
+344,adaptive feedback,3,0.0021,False,concept
+345,adaptive instruction,3,0.0021,False,concept
+346,adaptive learning environments,3,0.0021,False,concept
+347,agent cooperation,3,0.0021,False,concept
+348,ai adoption in higher education,3,0.0021,False,concept
+349,ai competency frameworks,3,0.0021,False,concept
+350,ai policy,3,0.0021,False,concept
+351,ai policy in higher education,3,0.0021,False,concept
+352,ai readiness,3,0.0021,False,concept
+353,ai transparency,3,0.0021,False,concept
+354,ai verification,3,0.0021,False,concept
+355,ai-assisted problem solving,3,0.0021,False,concept
+356,ai-generated content detection,3,0.0021,False,concept
+357,ai-mediated learning,3,0.0021,False,concept
+358,algorithm aversion,3,0.0021,False,concept
+359,arabic language teaching,3,0.0021,False,concept
+360,argumentative writing,3,0.0021,False,concept
+361,augmented reality,3,0.0021,False,concept
+362,authorial voice,3,0.0021,False,concept
+363,career readiness,3,0.0021,False,concept
+364,chemistry education,3,0.0021,False,concept
+365,chronic disease management,3,0.0021,False,concept
+366,co-agency,3,0.0021,False,concept
+367,co-regulation,3,0.0021,False,concept
+368,code generation,3,0.0021,False,concept
+369,cognitive autonomy,3,0.0021,False,concept
+370,cognitive biases,3,0.0021,False,concept
+371,cognitive outsourcing,3,0.0021,False,concept
+372,cognitive strategies,3,0.0021,False,concept
+373,collaboration,3,0.0021,False,concept
+374,collaborative intelligence,3,0.0021,False,concept
+375,competence,3,0.0021,False,concept
+376,competence development,3,0.0021,False,concept
+377,competency assessment,3,0.0021,False,concept
+378,computer-assisted language learning,3,0.0021,False,concept
+379,connectivism,3,0.0021,False,concept
+380,constructivist learning,3,0.0021,False,concept
+381,course design,3,0.0021,False,concept
+382,creative idea generation,3,0.0021,False,concept
+383,creativity education,3,0.0021,False,concept
+384,critical appraisal,3,0.0021,False,concept
+385,critical engagement with ai,3,0.0021,False,concept
+386,critical evaluation of ai,3,0.0021,False,concept
+387,critical thinking assessment,3,0.0021,False,concept
+388,cultural responsiveness,3,0.0021,False,concept
+389,curiosity,3,0.0021,False,concept
+390,design professionals,3,0.0021,False,concept
+391,design refinement,3,0.0021,False,concept
+392,design space,3,0.0021,False,concept
+393,design students,3,0.0021,False,concept
+394,designer agency,3,0.0021,False,concept
+395,designer role,3,0.0021,False,concept
+396,dialogic learning,3,0.0021,False,concept
+397,digital competence of teachers,3,0.0021,False,concept
+398,digital multimodal composition,3,0.0021,False,concept
+399,doctoral supervision,3,0.0021,False,concept
+400,education 5.0,3,0.0021,False,concept
+401,educational content development,3,0.0021,False,concept
+402,educational innovation,3,0.0021,False,concept
+403,embodied cognition,3,0.0021,False,concept
+404,emotion regulation,3,0.0021,False,concept
+405,engineering design education,3,0.0021,False,concept
+406,english academic writing,3,0.0021,False,concept
+407,english for academic purposes,3,0.0021,False,concept
+408,entrepreneurship education,3,0.0021,False,concept
+409,epistemic responsibility,3,0.0021,False,concept
+410,epistemic vigilance,3,0.0021,False,concept
+411,feedback literacy,3,0.0021,False,concept
+412,fluency,3,0.0021,False,concept
+413,future of work,3,0.0021,False,concept
+414,generation z,3,0.0021,False,concept
+415,generative adversarial networks,3,0.0021,False,concept
+416,generative ai adoption,3,0.0021,False,concept
+417,generative design,3,0.0021,False,concept
+418,heuristic evaluation,3,0.0021,False,concept
+419,higher education curriculum design,3,0.0021,False,concept
+420,human-ai co-design,3,0.0021,False,concept
+421,human-ai comparison,3,0.0021,False,concept
+422,human-ai relationship,3,0.0021,False,concept
+423,human-centered pedagogy,3,0.0021,False,concept
+424,idea quality,3,0.0021,False,concept
+425,image generation,3,0.0021,False,concept
+426,industrial design,3,0.0021,False,concept
+427,inquiry-based learning,3,0.0021,False,concept
+428,institutional support,3,0.0021,False,concept
+429,instructional scaffolding,3,0.0021,False,concept
+430,interaction design education,3,0.0021,False,concept
+431,interaction patterns,3,0.0021,False,concept
+432,interdisciplinary learning,3,0.0021,False,concept
+433,intrinsic cognitive load,3,0.0021,False,concept
+434,junior high school students,3,0.0021,False,concept
+435,language learning,3,0.0021,False,concept
+436,large language models in education,3,0.0021,False,concept
+437,learning analytics dashboards,3,0.0021,False,concept
+438,lesson planning,3,0.0021,False,concept
+439,lifelong learning,3,0.0021,False,concept
+440,lip synchronization,3,0.0021,False,concept
+441,literacy,3,0.0021,False,concept
+442,literature review automation,3,0.0021,False,concept
+443,management education,3,0.0021,False,concept
+444,meaningful human control,3,0.0021,False,concept
+445,mental health,3,0.0021,False,concept
+446,metacognitive reflection,3,0.0021,False,concept
+447,misinformation,3,0.0021,False,concept
+448,multiliteracies,3,0.0021,False,concept
+449,multimodal ai,3,0.0021,False,concept
+450,multimodal interaction,3,0.0021,False,concept
+451,multiple-choice question generation,3,0.0021,False,concept
+452,negotiation,3,0.0021,False,concept
+453,neurodiversity,3,0.0021,False,concept
+454,novelty,3,0.0021,False,concept
+455,pedagogical agency,3,0.0021,False,concept
+456,pedagogical transformation,3,0.0021,False,concept
+457,performance expectancy,3,0.0021,False,concept
+458,personalization,3,0.0021,False,concept
+459,personalized instruction,3,0.0021,False,concept
+460,personalized learning support,3,0.0021,False,concept
+461,physician performance,3,0.0021,False,concept
+462,power relations,3,0.0021,False,concept
+463,primary education,3,0.0021,False,concept
+464,problem-based learning,3,0.0021,False,concept
+465,professional judgment,3,0.0021,False,concept
+466,prompt learning,3,0.0021,False,concept
+467,prompt refinement,3,0.0021,False,concept
+468,readability,3,0.0021,False,concept
+469,requirements analysis,3,0.0021,False,concept
+470,research productivity,3,0.0021,False,concept
+471,responsible ai design,3,0.0021,False,concept
+472,rubrics,3,0.0021,False,concept
+473,scenario-based learning,3,0.0021,False,concept
+474,scholarly publishing,3,0.0021,False,concept
+475,scientific writing,3,0.0021,False,concept
+476,secondary school teachers,3,0.0021,False,concept
+477,sensemaking,3,0.0021,False,concept
+478,social constructivism,3,0.0021,False,concept
+479,socially shared regulation,3,0.0021,False,concept
+480,socially shared regulation of learning,3,0.0021,False,concept
+481,socio-educational services,3,0.0021,False,concept
+482,socio-technical systems,3,0.0021,False,concept
+483,speaking anxiety,3,0.0021,False,concept
+484,special education,3,0.0021,False,concept
+485,student assessment,3,0.0021,False,concept
+486,student feedback,3,0.0021,False,concept
+487,student performance,3,0.0021,False,concept
+488,student reflection,3,0.0021,False,concept
+489,student use of ai,3,0.0021,False,concept
+490,students,3,0.0021,False,concept
+491,sustainability education,3,0.0021,False,concept
+492,task design,3,0.0021,False,concept
+493,task performance,3,0.0021,False,concept
+494,teacher competence,3,0.0021,False,concept
+495,teacher readiness,3,0.0021,False,concept
+496,teachers,3,0.0021,False,concept
+497,teaching assistants,3,0.0021,False,concept
+498,teaching practice,3,0.0021,False,concept
+499,technology adoption,3,0.0021,False,concept
+500,text-to-speech,3,0.0021,False,concept
+501,translanguaging,3,0.0021,False,concept
+502,universal design for learning,3,0.0021,False,concept
+503,university faculty,3,0.0021,False,concept
+504,user satisfaction,3,0.0021,False,concept
+505,vibe coding,3,0.0021,False,concept
+506,virtual reality,3,0.0021,False,concept
+507,virtue ethics,3,0.0021,False,concept
+508,vision-language models,3,0.0021,False,concept
+509,writing assessment,3,0.0021,False,concept
+510,writing confidence,3,0.0021,False,concept
+511,writing performance,3,0.0021,False,concept
+512,3d prototyping,2,0.0014,False,concept
+513,academic reading,2,0.0014,False,concept
+514,academic research,2,0.0014,False,concept
+515,academic support,2,0.0014,False,concept
+516,actor-network theory,2,0.0014,False,concept
+517,administrative automation,2,0.0014,False,concept
+518,adolescents,2,0.0014,False,concept
+519,ai adoption barriers,2,0.0014,False,concept
+520,ai adoption in healthcare,2,0.0014,False,concept
+521,ai adoption in medicine,2,0.0014,False,concept
+522,ai adoption in organizations,2,0.0014,False,concept
+523,ai as learning partner,2,0.0014,False,concept
+524,ai assistants,2,0.0014,False,concept
+525,ai evaluation,2,0.0014,False,concept
+526,ai integration in curriculum,2,0.0014,False,concept
+527,ai knowledge,2,0.0014,False,concept
+528,ai pedagogy,2,0.0014,False,concept
+529,ai personas,2,0.0014,False,concept
+530,ai prompting,2,0.0014,False,concept
+531,ai regulation,2,0.0014,False,concept
+532,ai risk management,2,0.0014,False,concept
+533,ai safety,2,0.0014,False,concept
+534,ai tools,2,0.0014,False,concept
+535,ai tools for teaching,2,0.0014,False,concept
+536,ai-assisted research,2,0.0014,False,concept
+537,ai-generated code,2,0.0014,False,concept
+538,ai-generated content evaluation,2,0.0014,False,concept
+539,ai-generated responses,2,0.0014,False,concept
+540,ai-generated text detection,2,0.0014,False,concept
+541,ai-tpack,2,0.0014,False,concept
+542,arabic grammar,2,0.0014,False,concept
+543,artificial intelligence in medical education,2,0.0014,False,concept
+544,assessment,2,0.0014,False,concept
+545,assessment methods,2,0.0014,False,concept
+546,assessment redesign,2,0.0014,False,concept
+547,authorial agency,2,0.0014,False,concept
+548,authorial identity,2,0.0014,False,concept
+549,autism spectrum disorder,2,0.0014,False,concept
+550,automated essay scoring,2,0.0014,False,concept
+551,automated reporting,2,0.0014,False,concept
+552,automatic item generation,2,0.0014,False,concept
+553,autonomous ai agents,2,0.0014,False,concept
+554,bakhtin,2,0.0014,False,concept
+555,behavioral intention,2,0.0014,False,concept
+556,boundary negotiation,2,0.0014,False,concept
+557,business simulation,2,0.0014,False,concept
+558,cancer care,2,0.0014,False,concept
+559,career development,2,0.0014,False,concept
+560,case-based learning,2,0.0014,False,concept
+561,chatbot usability,2,0.0014,False,concept
+562,children,2,0.0014,False,concept
+563,class imbalance,2,0.0014,False,concept
+564,clinical case analysis,2,0.0014,False,concept
+565,clinical judgment,2,0.0014,False,concept
+566,clinical notes,2,0.0014,False,concept
+567,clinical teaching,2,0.0014,False,concept
+568,clinical workflow integration,2,0.0014,False,concept
+569,clinician trust,2,0.0014,False,concept
+570,co-creative learning,2,0.0014,False,concept
+571,co-creativity,2,0.0014,False,concept
+572,co-design workshops,2,0.0014,False,concept
+573,co-intelligence,2,0.0014,False,concept
+574,code review,2,0.0014,False,concept
+575,cognitive enhancement,2,0.0014,False,concept
+576,collaborative decision-making,2,0.0014,False,concept
+577,collaborative inquiry,2,0.0014,False,concept
+578,college admissions essays,2,0.0014,False,concept
+579,college english teaching,2,0.0014,False,concept
+580,college writing,2,0.0014,False,concept
+581,common european framework of reference for languages,2,0.0014,False,concept
+582,communication modality,2,0.0014,False,concept
+583,community of inquiry,2,0.0014,False,concept
+584,company case study,2,0.0014,False,concept
+585,competency-based education,2,0.0014,False,concept
+586,computer vision,2,0.0014,False,concept
+587,computer-aided design,2,0.0014,False,concept
+588,concept selection,2,0.0014,False,concept
+589,conceptual combination,2,0.0014,False,concept
+590,conceptual framework,2,0.0014,False,concept
+591,conceptual model,2,0.0014,False,concept
+592,conceptual understanding,2,0.0014,False,concept
+593,confidence,2,0.0014,False,concept
+594,conservation of resources theory,2,0.0014,False,concept
+595,construct validity,2,0.0014,False,concept
+596,constructivist learning theory,2,0.0014,False,concept
+597,content creation,2,0.0014,False,concept
+598,conversational interfaces,2,0.0014,False,concept
+599,copyright,2,0.0014,False,concept
+600,corporate training,2,0.0014,False,concept
+601,covid-19 pandemic,2,0.0014,False,concept
+602,creative abilities,2,0.0014,False,concept
+603,creative cognition,2,0.0014,False,concept
+604,creative confidence,2,0.0014,False,concept
+605,creative control,2,0.0014,False,concept
+606,creative design process,2,0.0014,False,concept
+607,creative diversity,2,0.0014,False,concept
+608,creative ownership,2,0.0014,False,concept
+609,creative storytelling,2,0.0014,False,concept
+610,creative work,2,0.0014,False,concept
+611,creative workers,2,0.0014,False,concept
+612,creative writing,2,0.0014,False,concept
+613,creativity development,2,0.0014,False,concept
+614,creativity metrics,2,0.0014,False,concept
+615,creativity theory,2,0.0014,False,concept
+616,critical digital literacy,2,0.0014,False,concept
+617,critical literacy,2,0.0014,False,concept
+618,critical reasoning,2,0.0014,False,concept
+619,critical thinking disposition,2,0.0014,False,concept
+620,cultural representation,2,0.0014,False,concept
+621,curriculum adaptation,2,0.0014,False,concept
+622,curriculum reform,2,0.0014,False,concept
+623,data diversity,2,0.0014,False,concept
+624,data governance,2,0.0014,False,concept
+625,debugging,2,0.0014,False,concept
+626,debugging skills,2,0.0014,False,concept
+627,decision support,2,0.0014,False,concept
+628,decision-making,2,0.0014,False,concept
+629,decision-making framework,2,0.0014,False,concept
+630,depression,2,0.0014,False,concept
+631,design efficiency,2,0.0014,False,concept
+632,design experience,2,0.0014,False,concept
+633,design fixation,2,0.0014,False,concept
+634,design methodology,2,0.0014,False,concept
+635,design process stages,2,0.0014,False,concept
+636,design space exploration,2,0.0014,False,concept
+637,design tasks,2,0.0014,False,concept
+638,design teams,2,0.0014,False,concept
+639,developing countries,2,0.0014,False,concept
+640,dialogic feedback,2,0.0014,False,concept
+641,diary study,2,0.0014,False,concept
+642,differentiated instruction,2,0.0014,False,concept
+643,diffusion of innovations,2,0.0014,False,concept
+644,digital accessibility,2,0.0014,False,concept
+645,digital circuits,2,0.0014,False,concept
+646,digital citizenship,2,0.0014,False,concept
+647,digital education,2,0.0014,False,concept
+648,digital equity,2,0.0014,False,concept
+649,digital pathology,2,0.0014,False,concept
+650,digital readiness,2,0.0014,False,concept
+651,digital twin,2,0.0014,False,concept
+652,distributed agency,2,0.0014,False,concept
+653,divergent and convergent thinking,2,0.0014,False,concept
+654,division of labor,2,0.0014,False,concept
+655,domain adaptation,2,0.0014,False,concept
+656,educational challenges,2,0.0014,False,concept
+657,educational inequality,2,0.0014,False,concept
+658,educational intervention,2,0.0014,False,concept
+659,effort expectancy,2,0.0014,False,concept
+660,efl academic writing,2,0.0014,False,concept
+661,electronic health records,2,0.0014,False,concept
+662,embodied learning,2,0.0014,False,concept
+663,emergency department,2,0.0014,False,concept
+664,emerging technologies,2,0.0014,False,concept
+665,emotion recognition,2,0.0014,False,concept
+666,emotional arousal,2,0.0014,False,concept
+667,emotional support,2,0.0014,False,concept
+668,empathy in ai,2,0.0014,False,concept
+669,employee training,2,0.0014,False,concept
+670,engineering design,2,0.0014,False,concept
+671,english as a second language,2,0.0014,False,concept
+672,english for specific purposes,2,0.0014,False,concept
+673,epistemic accountability,2,0.0014,False,concept
+674,epistemic friction,2,0.0014,False,concept
+675,epistemic sovereignty,2,0.0014,False,concept
+676,epistemology,2,0.0014,False,concept
+677,essay writing,2,0.0014,False,concept
+678,ethical considerations,2,0.0014,False,concept
+679,ethical implications of ai,2,0.0014,False,concept
+680,ethical literacy,2,0.0014,False,concept
+681,evaluation framework,2,0.0014,False,concept
+682,evaluation metrics,2,0.0014,False,concept
+683,evidence-based medicine,2,0.0014,False,concept
+684,executive function,2,0.0014,False,concept
+685,exercise prescription,2,0.0014,False,concept
+686,expert validation,2,0.0014,False,concept
+687,expertise,2,0.0014,False,concept
+688,explainability,2,0.0014,False,concept
+689,exploratory learning,2,0.0014,False,concept
+690,external validation,2,0.0014,False,concept
+691,extraneous cognitive load,2,0.0014,False,concept
+692,face recognition,2,0.0014,False,concept
+693,fact-checking,2,0.0014,False,concept
+694,factual accuracy,2,0.0014,False,concept
+695,faculty readiness,2,0.0014,False,concept
+696,fairness,2,0.0014,False,concept
+697,fashion design,2,0.0014,False,concept
+698,feedback quality,2,0.0014,False,concept
+699,feedback uptake,2,0.0014,False,concept
+700,finite automata,2,0.0014,False,concept
+701,foundation models,2,0.0014,False,concept
+702,frustration,2,0.0014,False,concept
+703,functional dependence,2,0.0014,False,concept
+704,future research directions,2,0.0014,False,concept
+705,game mechanics,2,0.0014,False,concept
+706,generative ai in research,2,0.0014,False,concept
+707,german as a foreign language,2,0.0014,False,concept
+708,germane cognitive load,2,0.0014,False,concept
+709,github copilot,2,0.0014,False,concept
+710,goal setting,2,0.0014,False,concept
+711,gpt,2,0.0014,False,concept
+712,graduate education,2,0.0014,False,concept
+713,graduate employability,2,0.0014,False,concept
+714,grok 3,2,0.0014,False,concept
+715,habit formation,2,0.0014,False,concept
+716,health data sharing,2,0.0014,False,concept
+717,health professions education,2,0.0014,False,concept
+718,health sciences education,2,0.0014,False,concept
+719,healthcare education,2,0.0014,False,concept
+720,healthcare stakeholders,2,0.0014,False,concept
+721,healthcare workers,2,0.0014,False,concept
+722,hedonic motivation,2,0.0014,False,concept
+723,higher education assessment,2,0.0014,False,concept
+724,higher education teachers,2,0.0014,False,concept
+725,human autonomy,2,0.0014,False,concept
+726,human-ai dialogue,2,0.0014,False,concept
+727,human-centered ai design,2,0.0014,False,concept
+728,human-computer interaction in healthcare,2,0.0014,False,concept
+729,human-computer interaction research,2,0.0014,False,concept
+730,human-human collaboration,2,0.0014,False,concept
+731,human-in-the-loop systems,2,0.0014,False,concept
+732,humanized care,2,0.0014,False,concept
+733,idea refinement,2,0.0014,False,concept
+734,image-to-image generation,2,0.0014,False,concept
+735,immersive learning,2,0.0014,False,concept
+736,implementation barriers,2,0.0014,False,concept
+737,inclusive learning,2,0.0014,False,concept
+738,industrial design education,2,0.0014,False,concept
+739,industry 5.0,2,0.0014,False,concept
+740,informal learning,2,0.0014,False,concept
+741,information literacy,2,0.0014,False,concept
+742,initial teacher education,2,0.0014,False,concept
+743,innovation process,2,0.0014,False,concept
+744,innovative behavior,2,0.0014,False,concept
+745,institutional ai policies,2,0.0014,False,concept
+746,institutional governance,2,0.0014,False,concept
+747,instructional decision-making,2,0.0014,False,concept
+748,intellectual agency,2,0.0014,False,concept
+749,intellectual property,2,0.0014,False,concept
+750,intelligence enhancement,2,0.0014,False,concept
+751,intelligent assessment,2,0.0014,False,concept
+752,interaction profiles,2,0.0014,False,concept
+753,intercultural communication,2,0.0014,False,concept
+754,intercultural communicative competence,2,0.0014,False,concept
+755,intercultural competence,2,0.0014,False,concept
+756,interdisciplinary collaboration,2,0.0014,False,concept
+757,iterative prompting,2,0.0014,False,concept
+758,knowledge acquisition,2,0.0014,False,concept
+759,knowledge formation,2,0.0014,False,concept
+760,knowledge transfer,2,0.0014,False,concept
+761,knowledge work,2,0.0014,False,concept
+762,lag sequential analysis,2,0.0014,False,concept
+763,language assessment,2,0.0014,False,concept
+764,language barriers,2,0.0014,False,concept
+765,language teacher education,2,0.0014,False,concept
+766,large multimodal models,2,0.0014,False,concept
+767,latent profiles,2,0.0014,False,concept
+768,learner profiling,2,0.0014,False,concept
+769,learning and development,2,0.0014,False,concept
+770,learning companions,2,0.0014,False,concept
+771,learning performance,2,0.0014,False,concept
+772,lexical diversity,2,0.0014,False,concept
+773,linguistic insecurity,2,0.0014,False,concept
+774,literature teaching,2,0.0014,False,concept
+775,maker education,2,0.0014,False,concept
+776,mathematics learning,2,0.0014,False,concept
+777,meaning-making,2,0.0014,False,concept
+778,media literacy,2,0.0014,False,concept
+779,medical applications,2,0.0014,False,concept
+780,medical applications of ai,2,0.0014,False,concept
+781,mental health assessment,2,0.0014,False,concept
+782,mentoring,2,0.0014,False,concept
+783,meta ai,2,0.0014,False,concept
+784,metacognitive calibration,2,0.0014,False,concept
+785,metacognitive scaffolding,2,0.0014,False,concept
+786,metacognitive skills,2,0.0014,False,concept
+787,metacognitive strategies,2,0.0014,False,concept
+788,metadata extraction,2,0.0014,False,concept
+789,metalinguistic awareness,2,0.0014,False,concept
+790,mistral-7b,2,0.0014,False,concept
+791,model interpretability,2,0.0014,False,concept
+792,moral reasoning,2,0.0014,False,concept
+793,multi-agent architecture,2,0.0014,False,concept
+794,multi-agent llm systems,2,0.0014,False,concept
+795,multi-turn interaction,2,0.0014,False,concept
+796,multidisciplinary team,2,0.0014,False,concept
+797,multilingual education,2,0.0014,False,concept
+798,multilingual learners,2,0.0014,False,concept
+799,multimedia teaching,2,0.0014,False,concept
+800,multimodal data integration,2,0.0014,False,concept
+801,multimodal generative ai,2,0.0014,False,concept
+802,multimodal learning,2,0.0014,False,concept
+803,multimodal learning analytics,2,0.0014,False,concept
+804,multimodal literacy,2,0.0014,False,concept
+805,multiple-choice questions,2,0.0014,False,concept
+806,narrative generation,2,0.0014,False,concept
+807,narrative writing,2,0.0014,False,concept
+808,online higher education,2,0.0014,False,concept
+809,ontology engineering,2,0.0014,False,concept
+810,open and distance learning,2,0.0014,False,concept
+811,open-source llms,2,0.0014,False,concept
+812,openai,2,0.0014,False,concept
+813,ophthalmology,2,0.0014,False,concept
+814,overconfidence,2,0.0014,False,concept
+815,ownership,2,0.0014,False,concept
+816,patient communication,2,0.0014,False,concept
+817,patient engagement,2,0.0014,False,concept
+818,patient privacy,2,0.0014,False,concept
+819,patient trust,2,0.0014,False,concept
+820,pedagogical integration of ai,2,0.0014,False,concept
+821,pedagogical mediation,2,0.0014,False,concept
+822,pedagogical reasoning,2,0.0014,False,concept
+823,peer collaboration,2,0.0014,False,concept
+824,peer interaction,2,0.0014,False,concept
+825,perceived agency,2,0.0014,False,concept
+826,perceived creativity,2,0.0014,False,concept
+827,personalized education,2,0.0014,False,concept
+828,personas,2,0.0014,False,concept
+829,perspective taking,2,0.0014,False,concept
+830,pharmacovigilance,2,0.0014,False,concept
+831,philosophy of technology,2,0.0014,False,concept
+832,physics problem solving,2,0.0014,False,concept
+833,posthumanism,2,0.0014,False,concept
+834,precision medicine,2,0.0014,False,concept
+835,privacy preservation,2,0.0014,False,concept
+836,problem complexity,2,0.0014,False,concept
+837,procedural knowledge,2,0.0014,False,concept
+838,product representation,2,0.0014,False,concept
+839,productive failure,2,0.0014,False,concept
+840,professional accountability,2,0.0014,False,concept
+841,professional identity formation,2,0.0014,False,concept
+842,programming skills,2,0.0014,False,concept
+843,project performance,2,0.0014,False,concept
+844,prompt chaining,2,0.0014,False,concept
+845,prompt formulation,2,0.0014,False,concept
+846,prompt strategies,2,0.0014,False,concept
+847,prompting techniques,2,0.0014,False,concept
+848,provenance,2,0.0014,False,concept
+849,psychological impact,2,0.0014,False,concept
+850,purpose of education,2,0.0014,False,concept
+851,python programming education,2,0.0014,False,concept
+852,questioning strategies,2,0.0014,False,concept
+853,quillbot,2,0.0014,False,concept
+854,radiology,2,0.0014,False,concept
+855,rapid prototyping,2,0.0014,False,concept
+856,reading instruction,2,0.0014,False,concept
+857,recommender systems,2,0.0014,False,concept
+858,reflection,2,0.0014,False,concept
+859,reflective design,2,0.0014,False,concept
+860,reflective journals,2,0.0014,False,concept
+861,reflective judgment,2,0.0014,False,concept
+862,reflective thinking,2,0.0014,False,concept
+863,reflexivity,2,0.0014,False,concept
+864,reinforcement learning,2,0.0014,False,concept
+865,relatedness,2,0.0014,False,concept
+866,reproducibility,2,0.0014,False,concept
+867,requirements engineering,2,0.0014,False,concept
+868,research collaboration,2,0.0014,False,concept
+869,research gaps,2,0.0014,False,concept
+870,research lifecycle,2,0.0014,False,concept
+871,research question formulation,2,0.0014,False,concept
+872,research skills,2,0.0014,False,concept
+873,research transparency,2,0.0014,False,concept
+874,research workflows,2,0.0014,False,concept
+875,research-practice collaboration,2,0.0014,False,concept
+876,responsible ai adoption,2,0.0014,False,concept
+877,role assignment,2,0.0014,False,concept
+878,samr model,2,0.0014,False,concept
+879,scenario development,2,0.0014,False,concept
+880,screen recording,2,0.0014,False,concept
+881,second language acquisition,2,0.0014,False,concept
+882,self-explanation,2,0.0014,False,concept
+883,self-perceived creativity,2,0.0014,False,concept
+884,self-reflection,2,0.0014,False,concept
+885,sentiment analysis,2,0.0014,False,concept
+886,serious games,2,0.0014,False,concept
+887,shared decision-making,2,0.0014,False,concept
+888,shared mental models,2,0.0014,False,concept
+889,skill development,2,0.0014,False,concept
+890,small group collaboration,2,0.0014,False,concept
+891,smart education,2,0.0014,False,concept
+892,social influence,2,0.0014,False,concept
+893,social studies education,2,0.0014,False,concept
+894,socio-technical design,2,0.0014,False,concept
+895,sociomateriality,2,0.0014,False,concept
+896,socratic questioning,2,0.0014,False,concept
+897,source verification,2,0.0014,False,concept
+898,spatial design,2,0.0014,False,concept
+899,speaking proficiency,2,0.0014,False,concept
+900,speech synthesis,2,0.0014,False,concept
+901,spinal surgery,2,0.0014,False,concept
+902,stable diffusion,2,0.0014,False,concept
+903,steam education,2,0.0014,False,concept
+904,stigma,2,0.0014,False,concept
+905,structured prompting,2,0.0014,False,concept
+906,student anxiety,2,0.0014,False,concept
+907,student assignments,2,0.0014,False,concept
+908,student empowerment,2,0.0014,False,concept
+909,student innovation,2,0.0014,False,concept
+910,student self-confidence,2,0.0014,False,concept
+911,student voice,2,0.0014,False,concept
+912,student writing,2,0.0014,False,concept
+913,students with disabilities,2,0.0014,False,concept
+914,surgical robotics,2,0.0014,False,concept
+915,sustainable education,2,0.0014,False,concept
+916,sycophancy,2,0.0014,False,concept
+917,task allocation,2,0.0014,False,concept
+918,task delegation,2,0.0014,False,concept
+919,task-based learning,2,0.0014,False,concept
+920,teacher empowerment,2,0.0014,False,concept
+921,teacher responsibility,2,0.0014,False,concept
+922,teacher role transformation,2,0.0014,False,concept
+923,teacher workload,2,0.0014,False,concept
+924,teaching principles,2,0.0014,False,concept
+925,teaching reform,2,0.0014,False,concept
+926,teaching-learning process,2,0.0014,False,concept
+927,technical and vocational education and training,2,0.0014,False,concept
+928,text simplification,2,0.0014,False,concept
+929,text-to-3d generation,2,0.0014,False,concept
+930,text-to-image models,2,0.0014,False,concept
+931,therapeutic relationship,2,0.0014,False,concept
+932,thesis writing,2,0.0014,False,concept
+933,tpack framework,2,0.0014,False,concept
+934,traditional chinese medicine,2,0.0014,False,concept
+935,training needs,2,0.0014,False,concept
+936,transformative learning,2,0.0014,False,concept
+937,transformer models,2,0.0014,False,concept
+938,transversal competences,2,0.0014,False,concept
+939,uncertainty calibration,2,0.0014,False,concept
+940,university employees,2,0.0014,False,concept
+941,upper secondary school,2,0.0014,False,concept
+942,user engagement,2,0.0014,False,concept
+943,utaut,2,0.0014,False,concept
+944,utaut2,2,0.0014,False,concept
+945,verification of ai outputs,2,0.0014,False,concept
+946,video-based learning,2,0.0014,False,concept
+947,virtual companions,2,0.0014,False,concept
+948,visual literacy,2,0.0014,False,concept
+949,vygotsky,2,0.0014,False,concept
+950,weibo,2,0.0014,False,concept
+951,wicked problems,2,0.0014,False,concept
+952,willingness to pay,2,0.0014,False,concept
+953,workflow design,2,0.0014,False,concept
+954,writing behavior,2,0.0014,False,concept
+955,writing skills,2,0.0014,False,concept
+956,writing support,2,0.0014,False,concept
+957,writing tutors,2,0.0014,False,concept
+958,writing workshop,2,0.0014,False,concept
+959,21st-century pedagogy,1,0.0007,False,concept
+960,3d cad,1,0.0007,False,concept
+961,3d character animation,1,0.0007,False,concept
+962,3d learning environments,1,0.0007,False,concept
+963,4c skills,1,0.0007,False,concept
+964,4p framework,1,0.0007,False,concept
+965,5e instructional model,1,0.0007,False,concept
+966,ableism,1,0.0007,False,concept
+967,academic advising,1,0.0007,False,concept
+968,academic anxiety,1,0.0007,False,concept
+969,academic assessment,1,0.0007,False,concept
+970,academic behavior,1,0.0007,False,concept
+971,academic dependency,1,0.0007,False,concept
+972,academic identity,1,0.0007,False,concept
+973,academic plagiarism,1,0.0007,False,concept
+974,academic productivity,1,0.0007,False,concept
+975,academic research skills,1,0.0007,False,concept
+976,academic resilience,1,0.0007,False,concept
+977,academic responsibility,1,0.0007,False,concept
+978,academic socialization,1,0.0007,False,concept
+979,academic stress,1,0.0007,False,concept
+980,academic supervision,1,0.0007,False,concept
+981,academic theses,1,0.0007,False,concept
+982,academic writing proficiency,1,0.0007,False,concept
+983,access to education,1,0.0007,False,concept
+984,access to technology,1,0.0007,False,concept
+985,accessibility education,1,0.0007,False,concept
+986,accreditation requirements,1,0.0007,False,concept
+987,acute care,1,0.0007,False,concept
+988,acute kidney injury prediction,1,0.0007,False,concept
+989,adaptability,1,0.0007,False,concept
+990,adaptive challenges,1,0.0007,False,concept
+991,adaptive curriculum,1,0.0007,False,concept
+992,adaptive interaction,1,0.0007,False,concept
+993,adaptive interventions,1,0.0007,False,concept
+994,adaptive prompting,1,0.0007,False,concept
+995,adaptive structuration theory,1,0.0007,False,concept
+996,adaptive systems,1,0.0007,False,concept
+997,adaptive tutoring,1,0.0007,False,concept
+998,adaptive user interfaces,1,0.0007,False,concept
+999,addie model,1,0.0007,False,concept
+1000,additive manufacturing,1,0.0007,False,concept
+1001,administrative functions,1,0.0007,False,concept
+1002,administrative support,1,0.0007,False,concept
+1003,adoption intention,1,0.0007,False,concept
+1004,adult education,1,0.0007,False,concept
+1005,adult learning,1,0.0007,False,concept
+1006,adversarial robustness,1,0.0007,False,concept
+1007,advertising education,1,0.0007,False,concept
+1008,advertising imagery,1,0.0007,False,concept
+1009,advertising planning,1,0.0007,False,concept
+1010,aesthetic experience,1,0.0007,False,concept
+1011,aesthetic judgment,1,0.0007,False,concept
+1012,aesthetic quality,1,0.0007,False,concept
+1013,aesthetics,1,0.0007,False,concept
+1014,affect,1,0.0007,False,concept
+1015,affect in language learning,1,0.0007,False,concept
+1016,affective domain,1,0.0007,False,concept
+1017,affective labor,1,0.0007,False,concept
+1018,affective learning outcomes,1,0.0007,False,concept
+1019,affective trust,1,0.0007,False,concept
+1020,affordance theory,1,0.0007,False,concept
+1021,affordances,1,0.0007,False,concept
+1022,africa,1,0.0007,False,concept
+1023,age-related diabetes,1,0.0007,False,concept
+1024,agent architecture,1,0.0007,False,concept
+1025,agent interaction,1,0.0007,False,concept
+1026,agent orchestration,1,0.0007,False,concept
+1027,agent profiles,1,0.0007,False,concept
+1028,agent specification,1,0.0007,False,concept
+1029,agent-based modeling,1,0.0007,False,concept
+1030,agential realism,1,0.0007,False,concept
+1031,agentic workflows,1,0.0007,False,concept
+1032,agile practices,1,0.0007,False,concept
+1033,ai adoption factors,1,0.0007,False,concept
+1034,ai adoption in schools,1,0.0007,False,concept
+1035,ai affordances,1,0.0007,False,concept
+1036,ai agents in education,1,0.0007,False,concept
+1037,ai alignment,1,0.0007,False,concept
+1038,ai architecture,1,0.0007,False,concept
+1039,ai as a tool,1,0.0007,False,concept
+1040,ai as teaching assistant,1,0.0007,False,concept
+1041,ai augmentation,1,0.0007,False,concept
+1042,ai automation,1,0.0007,False,concept
+1043,ai autonomy,1,0.0007,False,concept
+1044,ai avatars,1,0.0007,False,concept
+1045,ai capabilities,1,0.0007,False,concept
+1046,ai confidence,1,0.0007,False,concept
+1047,ai detection software,1,0.0007,False,concept
+1048,ai ethics awareness,1,0.0007,False,concept
+1049,ai ethics in higher education,1,0.0007,False,concept
+1050,ai evaluation benchmarks,1,0.0007,False,concept
+1051,ai experience,1,0.0007,False,concept
+1052,ai factories,1,0.0007,False,concept
+1053,ai fluency,1,0.0007,False,concept
+1054,ai governance framework,1,0.0007,False,concept
+1055,ai hallucination mitigation,1,0.0007,False,concept
+1056,ai hype,1,0.0007,False,concept
+1057,ai implementation,1,0.0007,False,concept
+1058,ai in academic writing,1,0.0007,False,concept
+1059,ai in curriculum,1,0.0007,False,concept
+1060,ai in schools,1,0.0007,False,concept
+1061,ai in teaching and learning,1,0.0007,False,concept
+1062,ai integration challenges,1,0.0007,False,concept
+1063,ai integration in classrooms,1,0.0007,False,concept
+1064,ai integration in education,1,0.0007,False,concept
+1065,ai integration strategies,1,0.0007,False,concept
+1066,ai interface design,1,0.0007,False,concept
+1067,ai interfaces,1,0.0007,False,concept
+1068,ai leadership,1,0.0007,False,concept
+1069,ai lifecycle management,1,0.0007,False,concept
+1070,ai limitations,1,0.0007,False,concept
+1071,ai literacy training,1,0.0007,False,concept
+1072,ai maturity model,1,0.0007,False,concept
+1073,ai monitoring,1,0.0007,False,concept
+1074,ai ownership,1,0.0007,False,concept
+1075,ai perception,1,0.0007,False,concept
+1076,ai performance evaluation,1,0.0007,False,concept
+1077,ai policy in education,1,0.0007,False,concept
+1078,ai prompts,1,0.0007,False,concept
+1079,ai refusal,1,0.0007,False,concept
+1080,ai reliability,1,0.0007,False,concept
+1081,ai reliance,1,0.0007,False,concept
+1082,ai response accuracy,1,0.0007,False,concept
+1083,ai risks,1,0.0007,False,concept
+1084,ai safety architecture,1,0.0007,False,concept
+1085,ai scoring,1,0.0007,False,concept
+1086,ai teaching assistants,1,0.0007,False,concept
+1087,ai tool design,1,0.0007,False,concept
+1088,ai tool evaluation,1,0.0007,False,concept
+1089,ai tool selection,1,0.0007,False,concept
+1090,ai tool use,1,0.0007,False,concept
+1091,ai tools in education,1,0.0007,False,concept
+1092,ai tools in learning,1,0.0007,False,concept
+1093,ai transformation,1,0.0007,False,concept
+1094,ai understanding,1,0.0007,False,concept
+1095,ai use cases,1,0.0007,False,concept
+1096,ai winter,1,0.0007,False,concept
+1097,ai workflows,1,0.0007,False,concept
+1098,ai-assisted clinical decision-making,1,0.0007,False,concept
+1099,ai-assisted communication,1,0.0007,False,concept
+1100,ai-assisted documentation,1,0.0007,False,concept
+1101,ai-assisted lesson planning,1,0.0007,False,concept
+1102,ai-assisted peer review,1,0.0007,False,concept
+1103,ai-assisted therapy,1,0.0007,False,concept
+1104,ai-assisted verification,1,0.0007,False,concept
+1105,ai-augmented decision-making,1,0.0007,False,concept
+1106,ai-augmented learning,1,0.0007,False,concept
+1107,ai-based learning tools,1,0.0007,False,concept
+1108,ai-based tutoring,1,0.0007,False,concept
+1109,ai-driven assessment,1,0.0007,False,concept
+1110,ai-driven education,1,0.0007,False,concept
+1111,ai-driven personalization,1,0.0007,False,concept
+1112,ai-generated art,1,0.0007,False,concept
+1113,ai-generated code quality,1,0.0007,False,concept
+1114,ai-generated educational content,1,0.0007,False,concept
+1115,ai-generated information,1,0.0007,False,concept
+1116,ai-generated learning materials,1,0.0007,False,concept
+1117,ai-generated manuscripts,1,0.0007,False,concept
+1118,ai-generated misinformation,1,0.0007,False,concept
+1119,ai-generated references,1,0.0007,False,concept
+1120,ai-generated reviews,1,0.0007,False,concept
+1121,ai-generated text quality,1,0.0007,False,concept
+1122,ai-mediated learning environments,1,0.0007,False,concept
+1123,ai-powered learning tools,1,0.0007,False,concept
+1124,ai-supported decision-making,1,0.0007,False,concept
+1125,aleatoric uncertainty,1,0.0007,False,concept
+1126,algorithm development,1,0.0007,False,concept
+1127,algorithmic fairness,1,0.0007,False,concept
+1128,algorithmic gatekeeping,1,0.0007,False,concept
+1129,algorithmic literacy,1,0.0007,False,concept
+1130,algorithmic logic,1,0.0007,False,concept
+1131,algorithms,1,0.0007,False,concept
+1132,allergy,1,0.0007,False,concept
+1133,allied health,1,0.0007,False,concept
+1134,allyship,1,0.0007,False,concept
+1135,alternate reality games,1,0.0007,False,concept
+1136,alternative uses task,1,0.0007,False,concept
+1137,ambient intelligence,1,0.0007,False,concept
+1138,ambiguity detection,1,0.0007,False,concept
+1139,ambiguous questions,1,0.0007,False,concept
+1140,analog circuits,1,0.0007,False,concept
+1141,analytic rubrics,1,0.0007,False,concept
+1142,analytical writing,1,0.0007,False,concept
+1143,anatomical landmark detection,1,0.0007,False,concept
+1144,anatomy education,1,0.0007,False,concept
+1145,anchoring effect,1,0.0007,False,concept
+1146,ancient greek literature,1,0.0007,False,concept
+1147,animated pedagogical agents,1,0.0007,False,concept
+1148,anterior segment imaging,1,0.0007,False,concept
+1149,anthropomorphism,1,0.0007,False,concept
+1150,antibiotic discovery,1,0.0007,False,concept
+1151,anticipation,1,0.0007,False,concept
+1152,antimicrobial stewardship,1,0.0007,False,concept
+1153,antithrombotic management,1,0.0007,False,concept
+1154,applied learning,1,0.0007,False,concept
+1155,applied research,1,0.0007,False,concept
+1156,appointment scheduling,1,0.0007,False,concept
+1157,apprenticeship,1,0.0007,False,concept
+1158,approach motivation,1,0.0007,False,concept
+1159,arabert,1,0.0007,False,concept
+1160,arabic language,1,0.0007,False,concept
+1161,arabic language learning,1,0.0007,False,concept
+1162,arabic writing instruction,1,0.0007,False,concept
+1163,arabic-indonesian translation,1,0.0007,False,concept
+1164,architectural design studio,1,0.0007,False,concept
+1165,architectural education,1,0.0007,False,concept
+1166,architectural motifs,1,0.0007,False,concept
+1167,architectural theory,1,0.0007,False,concept
+1168,aristotle's four causes,1,0.0007,False,concept
+1169,art direction,1,0.0007,False,concept
+1170,art education students,1,0.0007,False,concept
+1171,art evaluation,1,0.0007,False,concept
+1172,art teachers,1,0.0007,False,concept
+1173,artificial emotional intelligence,1,0.0007,False,concept
+1174,artificial intelligence in academia,1,0.0007,False,concept
+1175,artificial intelligence in clinical trials,1,0.0007,False,concept
+1176,artificial intelligence in dermatology,1,0.0007,False,concept
+1177,artificial intelligence in epidemiology,1,0.0007,False,concept
+1178,artificial intelligence in management,1,0.0007,False,concept
+1179,artificial intelligence in marketing,1,0.0007,False,concept
+1180,artificial intelligence in mathematics education,1,0.0007,False,concept
+1181,artificial intelligence in mental health,1,0.0007,False,concept
+1182,artificial intelligence in neurology,1,0.0007,False,concept
+1183,artificial intelligence in oncology,1,0.0007,False,concept
+1184,artificial intelligence in ophthalmology,1,0.0007,False,concept
+1185,artificial intelligence in radiology,1,0.0007,False,concept
+1186,artificial intelligence in science,1,0.0007,False,concept
+1187,artificial intelligence in scientific writing,1,0.0007,False,concept
+1188,artificial intelligence in surgery,1,0.0007,False,concept
+1189,artificial intelligence in teacher education,1,0.0007,False,concept
+1190,artificial intelligence integration,1,0.0007,False,concept
+1191,artificial intelligence use,1,0.0007,False,concept
+1192,artificial neural networks,1,0.0007,False,concept
+1193,artistic agency,1,0.0007,False,concept
+1194,artistic creation,1,0.0007,False,concept
+1195,artistic legitimacy,1,0.0007,False,concept
+1196,assessment as learning,1,0.0007,False,concept
+1197,assessment instruments,1,0.0007,False,concept
+1198,assessment integrity,1,0.0007,False,concept
+1199,assessment materials,1,0.0007,False,concept
+1200,assessment reform,1,0.0007,False,concept
+1201,assessment reliability,1,0.0007,False,concept
+1202,assessment transparency,1,0.0007,False,concept
+1203,asteroids,1,0.0007,False,concept
+1204,astronomy education,1,0.0007,False,concept
+1205,asynchronous collaboration,1,0.0007,False,concept
+1206,asynchronous distance learning,1,0.0007,False,concept
+1207,at-risk student identification,1,0.0007,False,concept
+1208,attention deficit hyperactivity disorder,1,0.0007,False,concept
+1209,attention heatmaps,1,0.0007,False,concept
+1210,audience research,1,0.0007,False,concept
+1211,audiogram interpretation,1,0.0007,False,concept
+1212,audiology education,1,0.0007,False,concept
+1213,auditing,1,0.0007,False,concept
+1214,auditing education,1,0.0007,False,concept
+1215,auditory imagination,1,0.0007,False,concept
+1216,augmentation,1,0.0007,False,concept
+1217,augmented intelligence,1,0.0007,False,concept
+1218,augusto boal,1,0.0007,False,concept
+1219,authentic assessment,1,0.0007,False,concept
+1220,authentic learning,1,0.0007,False,concept
+1221,authorial intention,1,0.0007,False,concept
+1222,authorial position,1,0.0007,False,concept
+1223,authorial presence,1,0.0007,False,concept
+1224,authorship and originality,1,0.0007,False,concept
+1225,authorship verification,1,0.0007,False,concept
+1226,automated data analysis,1,0.0007,False,concept
+1227,automated instruction,1,0.0007,False,concept
+1228,automated response generation,1,0.0007,False,concept
+1229,automatic short answer grading,1,0.0007,False,concept
+1230,automation complacency,1,0.0007,False,concept
+1231,autonomous ai systems,1,0.0007,False,concept
+1232,autonomous data acquisition,1,0.0007,False,concept
+1233,autonomous inquiry,1,0.0007,False,concept
+1234,autoregressive forecasting,1,0.0007,False,concept
+1235,autosomal dominant polycystic kidney disease,1,0.0007,False,concept
+1236,avatars,1,0.0007,False,concept
+1237,azure openai,1,0.0007,False,concept
+1238,backcasting,1,0.0007,False,concept
+1239,backtracking,1,0.0007,False,concept
+1240,backward design,1,0.0007,False,concept
+1241,bangladesh,1,0.0007,False,concept
+1242,barriers and facilitators,1,0.0007,False,concept
+1243,barriers to collaboration,1,0.0007,False,concept
+1244,bayesian analysis,1,0.0007,False,concept
+1245,behavioral data,1,0.0007,False,concept
+1246,behavioral health,1,0.0007,False,concept
+1247,behavioral indicators,1,0.0007,False,concept
+1248,behavioral monitoring,1,0.0007,False,concept
+1249,behaviorism,1,0.0007,False,concept
+1250,behaviour change interventions,1,0.0007,False,concept
+1251,bell states,1,0.0007,False,concept
+1252,benchmark,1,0.0007,False,concept
+1253,benchmark design,1,0.0007,False,concept
+1254,benchmark evaluation,1,0.0007,False,concept
+1255,benefits and risks of ai,1,0.0007,False,concept
+1256,bertopic,1,0.0007,False,concept
+1257,bias,1,0.0007,False,concept
+1258,bias awareness,1,0.0007,False,concept
+1259,bias detection,1,0.0007,False,concept
+1260,big data,1,0.0007,False,concept
+1261,big data in education,1,0.0007,False,concept
+1262,big five personality traits,1,0.0007,False,concept
+1263,biofeedback,1,0.0007,False,concept
+1264,biographical reflection,1,0.0007,False,concept
+1265,biology research,1,0.0007,False,concept
+1266,biomedical engineering students,1,0.0007,False,concept
+1267,biomedical research,1,0.0007,False,concept
+1268,biomimetic design,1,0.0007,False,concept
+1269,bipoc students,1,0.0007,False,concept
+1270,black-box testing,1,0.0007,False,concept
+1271,blended learning,1,0.0007,False,concept
+1272,blind programmers,1,0.0007,False,concept
+1273,blind review,1,0.0007,False,concept
+1274,block-based programming,1,0.0007,False,concept
+1275,blockchain,1,0.0007,False,concept
+1276,bloom's revised taxonomy,1,0.0007,False,concept
+1277,book creator,1,0.0007,False,concept
+1278,boundary setting,1,0.0007,False,concept
+1279,boundary work,1,0.0007,False,concept
+1280,braille display,1,0.0007,False,concept
+1281,brain activation,1,0.0007,False,concept
+1282,brain mri,1,0.0007,False,concept
+1283,brain networks,1,0.0007,False,concept
+1284,brainwriting,1,0.0007,False,concept
+1285,brand strength,1,0.0007,False,concept
+1286,breakout rooms,1,0.0007,False,concept
+1287,breast cancer,1,0.0007,False,concept
+1288,breast cancer screening,1,0.0007,False,concept
+1289,breast self-examination,1,0.0007,False,concept
+1290,business and management education,1,0.0007,False,concept
+1291,business communication education,1,0.0007,False,concept
+1292,business school education,1,0.0007,False,concept
+1293,business schools,1,0.0007,False,concept
+1294,business strategy education,1,0.0007,False,concept
+1295,business students,1,0.0007,False,concept
+1296,calculation errors,1,0.0007,False,concept
+1297,calibration metrics,1,0.0007,False,concept
+1298,cambodia,1,0.0007,False,concept
+1299,campus placement,1,0.0007,False,concept
+1300,cancer research,1,0.0007,False,concept
+1301,cancer treatment decision-making,1,0.0007,False,concept
+1302,canvas lms,1,0.0007,False,concept
+1303,capacity building,1,0.0007,False,concept
+1304,capstone projects,1,0.0007,False,concept
+1305,cardiac rehabilitation,1,0.0007,False,concept
+1306,cardiac surgery,1,0.0007,False,concept
+1307,cardiovascular health,1,0.0007,False,concept
+1308,cardiovascular risk reduction,1,0.0007,False,concept
+1309,care communication,1,0.0007,False,concept
+1310,care ethics,1,0.0007,False,concept
+1311,care framework,1,0.0007,False,concept
+1312,career aspirations,1,0.0007,False,concept
+1313,career guidance,1,0.0007,False,concept
+1314,caribbean higher education,1,0.0007,False,concept
+1315,catechesis,1,0.0007,False,concept
+1316,catholic social teaching,1,0.0007,False,concept
+1317,causal factors,1,0.0007,False,concept
+1318,causal knowledge graphs,1,0.0007,False,concept
+1319,cefr proficiency levels,1,0.0007,False,concept
+1320,cerebrovascular health,1,0.0007,False,concept
+1321,change management,1,0.0007,False,concept
+1322,character.ai,1,0.0007,False,concept
+1323,chat history,1,0.0007,False,concept
+1324,chatbot interface,1,0.0007,False,concept
+1325,cheating,1,0.0007,False,concept
+1326,cheating detection,1,0.0007,False,concept
+1327,chemistry assessment,1,0.0007,False,concept
+1328,chief marketing officer,1,0.0007,False,concept
+1329,child development theory,1,0.0007,False,concept
+1330,children with autism,1,0.0007,False,concept
+1331,children's comics,1,0.0007,False,concept
+1332,china,1,0.0007,False,concept
+1333,chinese graduate students,1,0.0007,False,concept
+1334,chinese international students,1,0.0007,False,concept
+1335,chinese language processing,1,0.0007,False,concept
+1336,chinese language teachers,1,0.0007,False,concept
+1337,chinese language teaching,1,0.0007,False,concept
+1338,chinese learners,1,0.0007,False,concept
+1339,chinese learners of english,1,0.0007,False,concept
+1340,chinese universities,1,0.0007,False,concept
+1341,chinese writing instruction,1,0.0007,False,concept
+1342,chronic disease,1,0.0007,False,concept
+1343,chronic disease self-management,1,0.0007,False,concept
+1344,chronic kidney disease,1,0.0007,False,concept
+1345,chronic kidney disease progression,1,0.0007,False,concept
+1346,circuit visualization,1,0.0007,False,concept
+1347,citizen developers,1,0.0007,False,concept
+1348,citizenship education,1,0.0007,False,concept
+1349,class diagrams,1,0.0007,False,concept
+1350,classification of disorders,1,0.0007,False,concept
+1351,classroom debate,1,0.0007,False,concept
+1352,classroom design,1,0.0007,False,concept
+1353,classroom engagement,1,0.0007,False,concept
+1354,classroom procedures,1,0.0007,False,concept
+1355,claude 3.5,1,0.0007,False,concept
+1356,claude 3.5 sonnet,1,0.0007,False,concept
+1357,clinical algorithms,1,0.0007,False,concept
+1358,clinical competence,1,0.0007,False,concept
+1359,clinical data abstraction,1,0.0007,False,concept
+1360,clinical development,1,0.0007,False,concept
+1361,clinical diagnostics,1,0.0007,False,concept
+1362,clinical documentation burden,1,0.0007,False,concept
+1363,clinical efficiency,1,0.0007,False,concept
+1364,clinical expertise,1,0.0007,False,concept
+1365,clinical guidelines,1,0.0007,False,concept
+1366,clinical immunology,1,0.0007,False,concept
+1367,clinical language models,1,0.0007,False,concept
+1368,clinical management,1,0.0007,False,concept
+1369,clinical medicine,1,0.0007,False,concept
+1370,clinical pharmacy,1,0.0007,False,concept
+1371,clinical practice,1,0.0007,False,concept
+1372,clinical practice framework,1,0.0007,False,concept
+1373,clinical reasoning education,1,0.0007,False,concept
+1374,clinical reporting,1,0.0007,False,concept
+1375,clinical scenarios,1,0.0007,False,concept
+1376,clinical simulation,1,0.0007,False,concept
+1377,clinical trial recruitment,1,0.0007,False,concept
+1378,clinical trials,1,0.0007,False,concept
+1379,clinical utility,1,0.0007,False,concept
+1380,clinical vignettes,1,0.0007,False,concept
+1381,clinical workflow optimization,1,0.0007,False,concept
+1382,clinical workload reduction,1,0.0007,False,concept
+1383,clinicaltrials.gov,1,0.0007,False,concept
+1384,clinician burnout,1,0.0007,False,concept
+1385,clinician perspectives,1,0.0007,False,concept
+1386,clinician role,1,0.0007,False,concept
+1387,clinician trust in ai,1,0.0007,False,concept
+1388,clinician-ai collaboration,1,0.0007,False,concept
+1389,clinics,1,0.0007,False,concept
+1390,close reading,1,0.0007,False,concept
+1391,closed-loop decision-making,1,0.0007,False,concept
+1392,closed-loop design,1,0.0007,False,concept
+1393,cloze questions,1,0.0007,False,concept
+1394,co-learning,1,0.0007,False,concept
+1395,co-teaching,1,0.0007,False,concept
+1396,coaching framework,1,0.0007,False,concept
+1397,code quality,1,0.0007,False,concept
+1398,code style,1,0.0007,False,concept
+1399,coding assistance,1,0.0007,False,concept
+1400,coding interviews,1,0.0007,False,concept
+1401,coding practices,1,0.0007,False,concept
+1402,cognition,1,0.0007,False,concept
+1403,cognitive abstraction,1,0.0007,False,concept
+1404,cognitive accessibility,1,0.0007,False,concept
+1405,cognitive adaptation,1,0.0007,False,concept
+1406,cognitive alignment,1,0.0007,False,concept
+1407,cognitive artifacts,1,0.0007,False,concept
+1408,cognitive atrophy,1,0.0007,False,concept
+1409,cognitive authority,1,0.0007,False,concept
+1410,cognitive burden,1,0.0007,False,concept
+1411,cognitive complexity,1,0.0007,False,concept
+1412,cognitive conflict,1,0.0007,False,concept
+1413,cognitive debt,1,0.0007,False,concept
+1414,cognitive dissonance,1,0.0007,False,concept
+1415,cognitive dynamics,1,0.0007,False,concept
+1416,cognitive empathy,1,0.0007,False,concept
+1417,cognitive factors,1,0.0007,False,concept
+1418,cognitive fixation,1,0.0007,False,concept
+1419,cognitive friction,1,0.0007,False,concept
+1420,cognitive intelligence,1,0.0007,False,concept
+1421,cognitive interface,1,0.0007,False,concept
+1422,cognitive literacy,1,0.0007,False,concept
+1423,cognitive modeling,1,0.0007,False,concept
+1424,cognitive models of writing,1,0.0007,False,concept
+1425,cognitive networks,1,0.0007,False,concept
+1426,cognitive neural mechanisms,1,0.0007,False,concept
+1427,cognitive overload,1,0.0007,False,concept
+1428,cognitive practices,1,0.0007,False,concept
+1429,cognitive processes,1,0.0007,False,concept
+1430,cognitive psychology,1,0.0007,False,concept
+1431,cognitive resilience,1,0.0007,False,concept
+1432,cognitive rigidity,1,0.0007,False,concept
+1433,cognitive skills,1,0.0007,False,concept
+1434,cognitive structure,1,0.0007,False,concept
+1435,cognitive style,1,0.0007,False,concept
+1436,cognitive support,1,0.0007,False,concept
+1437,cognitive trust,1,0.0007,False,concept
+1438,cognitive types,1,0.0007,False,concept
+1439,cognitive walkthrough,1,0.0007,False,concept
+1440,cognitive work,1,0.0007,False,concept
+1441,collaboration engineering,1,0.0007,False,concept
+1442,collaborative ai,1,0.0007,False,concept
+1443,collaborative brainstorming,1,0.0007,False,concept
+1444,collaborative care,1,0.0007,False,concept
+1445,collaborative knowledge construction,1,0.0007,False,concept
+1446,collaborative language learning,1,0.0007,False,concept
+1447,collaborative learning model,1,0.0007,False,concept
+1448,collaborative online international learning,1,0.0007,False,concept
+1449,collaborative self-study,1,0.0007,False,concept
+1450,collaborative storytelling,1,0.0007,False,concept
+1451,collaborative teaching model,1,0.0007,False,concept
+1452,collective care,1,0.0007,False,concept
+1453,collective intelligence,1,0.0007,False,concept
+1454,collective knowledge production,1,0.0007,False,concept
+1455,collective memory,1,0.0007,False,concept
+1456,collective sensemaking,1,0.0007,False,concept
+1457,college choice,1,0.0007,False,concept
+1458,college physics,1,0.0007,False,concept
+1459,combinatorial creativity,1,0.0007,False,concept
+1460,comics,1,0.0007,False,concept
+1461,commemoration,1,0.0007,False,concept
+1462,communication and collaboration skills,1,0.0007,False,concept
+1463,communication development,1,0.0007,False,concept
+1464,communication effectiveness,1,0.0007,False,concept
+1465,communication norms,1,0.0007,False,concept
+1466,communication patterns,1,0.0007,False,concept
+1467,communication skills development,1,0.0007,False,concept
+1468,communication styles,1,0.0007,False,concept
+1469,communicative competence,1,0.0007,False,concept
+1470,community colleges,1,0.0007,False,concept
+1471,community health,1,0.0007,False,concept
+1472,community impact,1,0.0007,False,concept
+1473,community learning,1,0.0007,False,concept
+1474,community motivation,1,0.0007,False,concept
+1475,community of inquiry framework,1,0.0007,False,concept
+1476,community participation,1,0.0007,False,concept
+1477,community-driven design,1,0.0007,False,concept
+1478,competence-oriented assessment,1,0.0007,False,concept
+1479,competency acquisition,1,0.0007,False,concept
+1480,competency profile,1,0.0007,False,concept
+1481,competency-based curriculum,1,0.0007,False,concept
+1482,competency-based medical education,1,0.0007,False,concept
+1483,competition,1,0.0007,False,concept
+1484,complex clinical cases,1,0.0007,False,concept
+1485,complex product design,1,0.0007,False,concept
+1486,complex systems,1,0.0007,False,concept
+1487,compliance automation,1,0.0007,False,concept
+1488,computational modeling,1,0.0007,False,concept
+1489,computer education students,1,0.0007,False,concept
+1490,computer graphics education,1,0.0007,False,concept
+1491,computer networks course,1,0.0007,False,concept
+1492,computer science curriculum,1,0.0007,False,concept
+1493,computer science students,1,0.0007,False,concept
+1494,concept mapping,1,0.0007,False,concept
+1495,conceptual boundaries,1,0.0007,False,concept
+1496,conceptual change theory,1,0.0007,False,concept
+1497,conceptual networks,1,0.0007,False,concept
+1498,conceptual precision,1,0.0007,False,concept
+1499,conceptual representation,1,0.0007,False,concept
+1500,conditional knowledge,1,0.0007,False,concept
+1501,conference peer review,1,0.0007,False,concept
+1502,confidence estimation,1,0.0007,False,concept
+1503,confirmation bias,1,0.0007,False,concept
+1504,confucianism,1,0.0007,False,concept
+1505,consort-ai,1,0.0007,False,concept
+1506,constraint-driven design,1,0.0007,False,concept
+1507,constructionism,1,0.0007,False,concept
+1508,constructivist assessment,1,0.0007,False,concept
+1509,constructivist teaching,1,0.0007,False,concept
+1510,consumer research,1,0.0007,False,concept
+1511,content evaluation,1,0.0007,False,concept
+1512,content personalization,1,0.0007,False,concept
+1513,content recommendation,1,0.0007,False,concept
+1514,content summarization,1,0.0007,False,concept
+1515,context awareness,1,0.0007,False,concept
+1516,context sensitivity,1,0.0007,False,concept
+1517,context-aware decision support,1,0.0007,False,concept
+1518,context-aware models,1,0.0007,False,concept
+1519,context-aware prompting,1,0.0007,False,concept
+1520,context-aware responses,1,0.0007,False,concept
+1521,context-rich problems,1,0.0007,False,concept
+1522,contextual intelligence,1,0.0007,False,concept
+1523,continuance intention,1,0.0007,False,concept
+1524,continuing professional development,1,0.0007,False,concept
+1525,continuity of care,1,0.0007,False,concept
+1526,continuous feedback,1,0.0007,False,concept
+1527,continuous learning,1,0.0007,False,concept
+1528,contradiction matrix,1,0.0007,False,concept
+1529,controlled natural language,1,0.0007,False,concept
+1530,conversational ai agents,1,0.0007,False,concept
+1531,conversational ai assistant,1,0.0007,False,concept
+1532,conversational intelligence,1,0.0007,False,concept
+1533,conversational learning,1,0.0007,False,concept
+1534,convex hull area,1,0.0007,False,concept
+1535,convolutional neural networks,1,0.0007,False,concept
+1536,cooperative inquiry,1,0.0007,False,concept
+1537,coordination agent,1,0.0007,False,concept
+1538,coordination strategies,1,0.0007,False,concept
+1539,coping strategies,1,0.0007,False,concept
+1540,corneal refractive surgery,1,0.0007,False,concept
+1541,corporate innovation,1,0.0007,False,concept
+1542,corporate partnerships,1,0.0007,False,concept
+1543,cost efficiency,1,0.0007,False,concept
+1544,counters,1,0.0007,False,concept
+1545,course development,1,0.0007,False,concept
+1546,course redesign,1,0.0007,False,concept
+1547,covid-19 pandemic impact on education,1,0.0007,False,concept
+1548,creative block,1,0.0007,False,concept
+1549,creative coding,1,0.0007,False,concept
+1550,creative competence,1,0.0007,False,concept
+1551,creative competencies,1,0.0007,False,concept
+1552,creative decision-making,1,0.0007,False,concept
+1553,creative exploration,1,0.0007,False,concept
+1554,creative flow,1,0.0007,False,concept
+1555,creative identity,1,0.0007,False,concept
+1556,creative industries,1,0.0007,False,concept
+1557,creative learning,1,0.0007,False,concept
+1558,creative metacognition,1,0.0007,False,concept
+1559,creative originality,1,0.0007,False,concept
+1560,creative potential,1,0.0007,False,concept
+1561,creative practice,1,0.0007,False,concept
+1562,creative practitioners,1,0.0007,False,concept
+1563,creative process engagement,1,0.0007,False,concept
+1564,creative research,1,0.0007,False,concept
+1565,creative search,1,0.0007,False,concept
+1566,creative subjectivity,1,0.0007,False,concept
+1567,creative thinking development,1,0.0007,False,concept
+1568,creative workflows,1,0.0007,False,concept
+1569,creativity and innovation,1,0.0007,False,concept
+1570,credibility assessment,1,0.0007,False,concept
+1571,creole languages,1,0.0007,False,concept
+1572,criterion validity,1,0.0007,False,concept
+1573,critical agency,1,0.0007,False,concept
+1574,critical and creative thinking,1,0.0007,False,concept
+1575,critical attitude,1,0.0007,False,concept
+1576,critical competence,1,0.0007,False,concept
+1577,critical engagement,1,0.0007,False,concept
+1578,critical evaluation skills,1,0.0007,False,concept
+1579,critical fluctuations,1,0.0007,False,concept
+1580,critical information literacy,1,0.0007,False,concept
+1581,critical judgment,1,0.0007,False,concept
+1582,critical management studies,1,0.0007,False,concept
+1583,critical pedagogy,1,0.0007,False,concept
+1584,critical posthumanism,1,0.0007,False,concept
+1585,critical reflection,1,0.0007,False,concept
+1586,critical resistance,1,0.0007,False,concept
+1587,critical review,1,0.0007,False,concept
+1588,critical semiotics,1,0.0007,False,concept
+1589,critical thinking development,1,0.0007,False,concept
+1590,critical thinking skills,1,0.0007,False,concept
+1591,critical use of ai,1,0.0007,False,concept
+1592,critique of artificial intelligence,1,0.0007,False,concept
+1593,cross-border e-commerce,1,0.0007,False,concept
+1594,cross-cultural communication competence,1,0.0007,False,concept
+1595,cross-cultural comparison,1,0.0007,False,concept
+1596,cryospheric science,1,0.0007,False,concept
+1597,cultural adaptation,1,0.0007,False,concept
+1598,cultural and creative design,1,0.0007,False,concept
+1599,cultural appropriateness,1,0.0007,False,concept
+1600,cultural artifacts,1,0.0007,False,concept
+1601,cultural capital,1,0.0007,False,concept
+1602,cultural contextualization,1,0.0007,False,concept
+1603,cultural education,1,0.0007,False,concept
+1604,cultural heritage,1,0.0007,False,concept
+1605,cultural heritage revitalization,1,0.0007,False,concept
+1606,cultural identity,1,0.0007,False,concept
+1607,cultural preservation,1,0.0007,False,concept
+1608,cultural product design,1,0.0007,False,concept
+1609,cultural sensitivity,1,0.0007,False,concept
+1610,cultural taboos,1,0.0007,False,concept
+1611,culturally responsive assessment,1,0.0007,False,concept
+1612,culturally responsive education,1,0.0007,False,concept
+1613,culturally responsive teaching,1,0.0007,False,concept
+1614,curriculum innovation,1,0.0007,False,concept
+1615,curriculum integration,1,0.0007,False,concept
+1616,cursor,1,0.0007,False,concept
+1617,curvilinear relationship,1,0.0007,False,concept
+1618,custom gpts,1,0.0007,False,concept
+1619,customer journey map,1,0.0007,False,concept
+1620,cyber ethics,1,0.0007,False,concept
+1621,dall-e,1,0.0007,False,concept
+1622,dall-e 3,1,0.0007,False,concept
+1623,dashboard design,1,0.0007,False,concept
+1624,data analysis skills,1,0.0007,False,concept
+1625,data collection tools,1,0.0007,False,concept
+1626,data fabrication,1,0.0007,False,concept
+1627,data literacy,1,0.0007,False,concept
+1628,data organization,1,0.0007,False,concept
+1629,data ownership,1,0.0007,False,concept
+1630,data pipelining,1,0.0007,False,concept
+1631,data protection,1,0.0007,False,concept
+1632,data provenance,1,0.0007,False,concept
+1633,data quality,1,0.0007,False,concept
+1634,data science education,1,0.0007,False,concept
+1635,data sharing,1,0.0007,False,concept
+1636,data structures and algorithms education,1,0.0007,False,concept
+1637,data transmission delay,1,0.0007,False,concept
+1638,data visualization,1,0.0007,False,concept
+1639,data-driven decision making,1,0.0007,False,concept
+1640,database query generation,1,0.0007,False,concept
+1641,de novo molecular design,1,0.0007,False,concept
+1642,decentralized decision-making,1,0.0007,False,concept
+1643,decision support system,1,0.0007,False,concept
+1644,decision-making competencies,1,0.0007,False,concept
+1645,declarative knowledge,1,0.0007,False,concept
+1646,decodable texts,1,0.0007,False,concept
+1647,deep generative models,1,0.0007,False,concept
+1648,deep learning pedagogy,1,0.0007,False,concept
+1649,deep learning reconstruction,1,0.0007,False,concept
+1650,deep work,1,0.0007,False,concept
+1651,defect detection,1,0.0007,False,concept
+1652,deficit model critique,1,0.0007,False,concept
+1653,delegation,1,0.0007,False,concept
+1654,deliberate decision-making,1,0.0007,False,concept
+1655,deliberate practice,1,0.0007,False,concept
+1656,delphi method,1,0.0007,False,concept
+1657,dementia,1,0.0007,False,concept
+1658,density,1,0.0007,False,concept
+1659,dental education,1,0.0007,False,concept
+1660,dental educators,1,0.0007,False,concept
+1661,dental research,1,0.0007,False,concept
+1662,dental students,1,0.0007,False,concept
+1663,depth of interaction,1,0.0007,False,concept
+1664,dermatological diagnosis,1,0.0007,False,concept
+1665,dermatologists,1,0.0007,False,concept
+1666,dermatology education,1,0.0007,False,concept
+1667,dermatology research,1,0.0007,False,concept
+1668,dermoscopy,1,0.0007,False,concept
+1669,design,1,0.0007,False,concept
+1670,design and development research,1,0.0007,False,concept
+1671,design and technology education,1,0.0007,False,concept
+1672,design brief,1,0.0007,False,concept
+1673,design changes,1,0.0007,False,concept
+1674,design concept,1,0.0007,False,concept
+1675,design constraints,1,0.0007,False,concept
+1676,design criticism,1,0.0007,False,concept
+1677,design curriculum,1,0.0007,False,concept
+1678,design database,1,0.0007,False,concept
+1679,design decision-making,1,0.0007,False,concept
+1680,design decisions,1,0.0007,False,concept
+1681,design evaluation,1,0.0007,False,concept
+1682,design exploration,1,0.0007,False,concept
+1683,design fiction,1,0.0007,False,concept
+1684,design firms,1,0.0007,False,concept
+1685,design framework,1,0.0007,False,concept
+1686,design futures,1,0.0007,False,concept
+1687,design judgment,1,0.0007,False,concept
+1688,design literacy,1,0.0007,False,concept
+1689,design method selection,1,0.0007,False,concept
+1690,design outcomes,1,0.0007,False,concept
+1691,design performance,1,0.0007,False,concept
+1692,design problem solving,1,0.0007,False,concept
+1693,design process evaluation,1,0.0007,False,concept
+1694,design process model,1,0.0007,False,concept
+1695,design requirements,1,0.0007,False,concept
+1696,design science,1,0.0007,False,concept
+1697,design science research,1,0.0007,False,concept
+1698,design skills,1,0.0007,False,concept
+1699,design space analysis,1,0.0007,False,concept
+1700,design synthesis,1,0.0007,False,concept
+1701,design team collaboration,1,0.0007,False,concept
+1702,design tensions,1,0.0007,False,concept
+1703,design thinking education,1,0.0007,False,concept
+1704,design tools,1,0.0007,False,concept
+1705,design validation,1,0.0007,False,concept
+1706,designer creativity,1,0.0007,False,concept
+1707,designer experience,1,0.0007,False,concept
+1708,designer thinking,1,0.0007,False,concept
+1709,designers,1,0.0007,False,concept
+1710,detailed design,1,0.0007,False,concept
+1711,developer productivity,1,0.0007,False,concept
+1712,developmental learning,1,0.0007,False,concept
+1713,developmental psychology,1,0.0007,False,concept
+1714,devops,1,0.0007,False,concept
+1715,dewey pragmatism,1,0.0007,False,concept
+1716,diabetes mellitus,1,0.0007,False,concept
+1717,diabetes self-care,1,0.0007,False,concept
+1718,diagnostic decision support,1,0.0007,False,concept
+1719,diagnostic support,1,0.0007,False,concept
+1720,diagnostic test selection,1,0.0007,False,concept
+1721,diagnostic validity,1,0.0007,False,concept
+1722,dialogic inquiry,1,0.0007,False,concept
+1723,dialogic reflection,1,0.0007,False,concept
+1724,dialogic teaching,1,0.0007,False,concept
+1725,dialogic writing,1,0.0007,False,concept
+1726,dialogism,1,0.0007,False,concept
+1727,dialogue,1,0.0007,False,concept
+1728,dialogue agents,1,0.0007,False,concept
+1729,dialogue generation,1,0.0007,False,concept
+1730,dialogue systems,1,0.0007,False,concept
+1731,dialysis,1,0.0007,False,concept
+1732,diary writing,1,0.0007,False,concept
+1733,dietary assessment,1,0.0007,False,concept
+1734,dietary recommendations,1,0.0007,False,concept
+1735,differential equations,1,0.0007,False,concept
+1736,diffusion models,1,0.0007,False,concept
+1737,digital anxiety,1,0.0007,False,concept
+1738,digital art education,1,0.0007,False,concept
+1739,digital audio workstation,1,0.0007,False,concept
+1740,digital business education,1,0.0007,False,concept
+1741,digital capabilities,1,0.0007,False,concept
+1742,digital capacity,1,0.0007,False,concept
+1743,digital communication,1,0.0007,False,concept
+1744,digital content creation,1,0.0007,False,concept
+1745,digital darwinism,1,0.0007,False,concept
+1746,digital environment,1,0.0007,False,concept
+1747,digital ethics,1,0.0007,False,concept
+1748,digital fabrication,1,0.0007,False,concept
+1749,digital game-based learning,1,0.0007,False,concept
+1750,digital health,1,0.0007,False,concept
+1751,digital health technologies,1,0.0007,False,concept
+1752,digital healthcare,1,0.0007,False,concept
+1753,digital humanities education,1,0.0007,False,concept
+1754,digital leadership,1,0.0007,False,concept
+1755,digital libraries,1,0.0007,False,concept
+1756,digital media,1,0.0007,False,concept
+1757,digital networks,1,0.0007,False,concept
+1758,digital pedagogy,1,0.0007,False,concept
+1759,digital phenotyping,1,0.0007,False,concept
+1760,digital self-efficacy,1,0.0007,False,concept
+1761,digital skills gap,1,0.0007,False,concept
+1762,digital teachers,1,0.0007,False,concept
+1763,digital transformation,1,0.0007,False,concept
+1764,digital trust,1,0.0007,False,concept
+1765,digital well-being,1,0.0007,False,concept
+1766,directed acyclic graphs,1,0.0007,False,concept
+1767,discharge summaries,1,0.0007,False,concept
+1768,discourse complexity,1,0.0007,False,concept
+1769,disease prediction,1,0.0007,False,concept
+1770,disease surveillance,1,0.0007,False,concept
+1771,distractor generation,1,0.0007,False,concept
+1772,distribution shift,1,0.0007,False,concept
+1773,division of responsibilities,1,0.0007,False,concept
+1774,doctor of business administration,1,0.0007,False,concept
+1775,doctoral education,1,0.0007,False,concept
+1776,documentation,1,0.0007,False,concept
+1777,documentation efficiency,1,0.0007,False,concept
+1778,documentation quality,1,0.0007,False,concept
+1779,domain knowledge extraction,1,0.0007,False,concept
+1780,domestication theory,1,0.0007,False,concept
+1781,doubao,1,0.0007,False,concept
+1782,double diamond,1,0.0007,False,concept
+1783,drawing instruction,1,0.0007,False,concept
+1784,dream sharing,1,0.0007,False,concept
+1785,dreams,1,0.0007,False,concept
+1786,drug development,1,0.0007,False,concept
+1787,drug discovery,1,0.0007,False,concept
+1788,drug safety,1,0.0007,False,concept
+1789,dynamic time warping,1,0.0007,False,concept
+1790,e-commerce education,1,0.0007,False,concept
+1791,e-learning effectiveness,1,0.0007,False,concept
+1792,eap,1,0.0007,False,concept
+1793,eap writing,1,0.0007,False,concept
+1794,early adopters,1,0.0007,False,concept
+1795,early childhood,1,0.0007,False,concept
+1796,early childhood care and education,1,0.0007,False,concept
+1797,early elementary education,1,0.0007,False,concept
+1798,early english education,1,0.0007,False,concept
+1799,early language acquisition,1,0.0007,False,concept
+1800,early literacy,1,0.0007,False,concept
+1801,early-career researchers,1,0.0007,False,concept
+1802,early-stage product design,1,0.0007,False,concept
+1803,eating disorders,1,0.0007,False,concept
+1804,echo chambers,1,0.0007,False,concept
+1805,education policy,1,0.0007,False,concept
+1806,education-practice gap,1,0.0007,False,concept
+1807,educational achievement gap,1,0.0007,False,concept
+1808,educational administrators,1,0.0007,False,concept
+1809,educational assistance,1,0.0007,False,concept
+1810,educational attainment gap,1,0.0007,False,concept
+1811,educational bias,1,0.0007,False,concept
+1812,educational crisis,1,0.0007,False,concept
+1813,educational decision-making,1,0.0007,False,concept
+1814,educational design research,1,0.0007,False,concept
+1815,educational game design,1,0.0007,False,concept
+1816,educational guidance,1,0.0007,False,concept
+1817,educational outcomes,1,0.0007,False,concept
+1818,educational platforms,1,0.0007,False,concept
+1819,educational psychology,1,0.0007,False,concept
+1820,educational quality assessment,1,0.0007,False,concept
+1821,educational quality assurance,1,0.0007,False,concept
+1822,educational sciences,1,0.0007,False,concept
+1823,educational stratification,1,0.0007,False,concept
+1824,educational technology design,1,0.0007,False,concept
+1825,educational technology governance,1,0.0007,False,concept
+1826,educational transformation,1,0.0007,False,concept
+1827,effect size,1,0.0007,False,concept
+1828,efl assessment,1,0.0007,False,concept
+1829,efl pronunciation,1,0.0007,False,concept
+1830,efl speaking skills,1,0.0007,False,concept
+1831,efl teaching,1,0.0007,False,concept
+1832,efl writing proficiency,1,0.0007,False,concept
+1833,electrical engineering education,1,0.0007,False,concept
+1834,electrodermal activity,1,0.0007,False,concept
+1835,electromagnetic protection,1,0.0007,False,concept
+1836,electronic brainstorming,1,0.0007,False,concept
+1837,electronic common technical document,1,0.0007,False,concept
+1838,embedded systems education,1,0.0007,False,concept
+1839,embodied agents,1,0.0007,False,concept
+1840,embodied interaction,1,0.0007,False,concept
+1841,embodied practice,1,0.0007,False,concept
+1842,embodied skills,1,0.0007,False,concept
+1843,emergency care,1,0.0007,False,concept
+1844,emergency department diagnosis,1,0.0007,False,concept
+1845,emergency remote teaching,1,0.0007,False,concept
+1846,emergent bilingual students,1,0.0007,False,concept
+1847,emerging professionals,1,0.0007,False,concept
+1848,emerging research areas,1,0.0007,False,concept
+1849,emerging technologies in education,1,0.0007,False,concept
+1850,emotion modeling,1,0.0007,False,concept
+1851,emotional attachment,1,0.0007,False,concept
+1852,emotional design,1,0.0007,False,concept
+1853,emotional dynamics,1,0.0007,False,concept
+1854,emotional experience,1,0.0007,False,concept
+1855,emotional factors,1,0.0007,False,concept
+1856,emotional impact,1,0.0007,False,concept
+1857,emotional management,1,0.0007,False,concept
+1858,emotional sensitivity,1,0.0007,False,concept
+1859,emotional tone,1,0.0007,False,concept
+1860,emotional transitions,1,0.0007,False,concept
+1861,empathy map,1,0.0007,False,concept
+1862,empirical treatment,1,0.0007,False,concept
+1863,employee creativity,1,0.0007,False,concept
+1864,enculturation,1,0.0007,False,concept
+1865,end-user programming,1,0.0007,False,concept
+1866,endocrine emergencies,1,0.0007,False,concept
+1867,endocrinology,1,0.0007,False,concept
+1868,endolymphatic hydrops,1,0.0007,False,concept
+1869,endoscopic image analysis,1,0.0007,False,concept
+1870,endoscopic video,1,0.0007,False,concept
+1871,energy conservation (physics),1,0.0007,False,concept
+1872,energy estimates,1,0.0007,False,concept
+1873,engaged scholarship,1,0.0007,False,concept
+1874,engeström,1,0.0007,False,concept
+1875,engineering creativity,1,0.0007,False,concept
+1876,engineering design process,1,0.0007,False,concept
+1877,engineering feasibility,1,0.0007,False,concept
+1878,engineering geology,1,0.0007,False,concept
+1879,engineering literacy,1,0.0007,False,concept
+1880,engineering physics,1,0.0007,False,concept
+1881,engineering problem solving,1,0.0007,False,concept
+1882,engineering reasoning,1,0.0007,False,concept
+1883,engineers,1,0.0007,False,concept
+1884,english as a foreign language teaching,1,0.0007,False,concept
+1885,english as a lingua franca,1,0.0007,False,concept
+1886,english conversation teaching,1,0.0007,False,concept
+1887,english language training,1,0.0007,False,concept
+1888,english speaking instruction,1,0.0007,False,concept
+1889,english speaking skills,1,0.0007,False,concept
+1890,english teachers,1,0.0007,False,concept
+1891,english vocabulary,1,0.0007,False,concept
+1892,english writing,1,0.0007,False,concept
+1893,english writing instruction,1,0.0007,False,concept
+1894,english-medium instruction,1,0.0007,False,concept
+1895,ent surgery,1,0.0007,False,concept
+1896,entity recognition,1,0.0007,False,concept
+1897,entrepreneurial orientation,1,0.0007,False,concept
+1898,entrepreneurial spirit,1,0.0007,False,concept
+1899,entrepreneurship development,1,0.0007,False,concept
+1900,environmental communication,1,0.0007,False,concept
+1901,environmental context,1,0.0007,False,concept
+1902,environmental education,1,0.0007,False,concept
+1903,environmental ethics,1,0.0007,False,concept
+1904,environmental literacy,1,0.0007,False,concept
+1905,environmental science education,1,0.0007,False,concept
+1906,environmental trade-offs,1,0.0007,False,concept
+1907,epistemic anxiety,1,0.0007,False,concept
+1908,epistemic change,1,0.0007,False,concept
+1909,epistemic cognition,1,0.0007,False,concept
+1910,epistemic construction,1,0.0007,False,concept
+1911,epistemic diversity,1,0.0007,False,concept
+1912,epistemic engagement,1,0.0007,False,concept
+1913,epistemic gap,1,0.0007,False,concept
+1914,epistemic infrastructure,1,0.0007,False,concept
+1915,epistemic integrity,1,0.0007,False,concept
+1916,epistemic judgment,1,0.0007,False,concept
+1917,epistemic justice,1,0.0007,False,concept
+1918,epistemic opacity,1,0.0007,False,concept
+1919,epistemic reflection,1,0.0007,False,concept
+1920,epistemic verification,1,0.0007,False,concept
+1921,epistemology of ai,1,0.0007,False,concept
+1922,epistemology of writing,1,0.0007,False,concept
+1923,equitable access,1,0.0007,False,concept
+1924,equitable access to ai,1,0.0007,False,concept
+1925,equitable learning environments,1,0.0007,False,concept
+1926,equity in computing education,1,0.0007,False,concept
+1927,equity in language education,1,0.0007,False,concept
+1928,ernie bot,1,0.0007,False,concept
+1929,error analysis,1,0.0007,False,concept
+1930,error identification,1,0.0007,False,concept
+1931,error propagation,1,0.0007,False,concept
+1932,esl teacher education,1,0.0007,False,concept
+1933,essay quality,1,0.0007,False,concept
+1934,essay scoring,1,0.0007,False,concept
+1935,ethical accountability,1,0.0007,False,concept
+1936,ethical communication,1,0.0007,False,concept
+1937,ethical frameworks,1,0.0007,False,concept
+1938,ethical integration of ai,1,0.0007,False,concept
+1939,ethical reflection,1,0.0007,False,concept
+1940,ethical responsibility,1,0.0007,False,concept
+1941,ethics boards,1,0.0007,False,concept
+1942,ethics education,1,0.0007,False,concept
+1943,ethics framework,1,0.0007,False,concept
+1944,ethics in education,1,0.0007,False,concept
+1945,evaluation bias,1,0.0007,False,concept
+1946,evaluation system,1,0.0007,False,concept
+1947,evaluative feedback,1,0.0007,False,concept
+1948,evaluative judgments,1,0.0007,False,concept
+1949,evaluator bias,1,0.0007,False,concept
+1950,event graphs,1,0.0007,False,concept
+1951,evidence synthesis,1,0.0007,False,concept
+1952,evidence transfer,1,0.0007,False,concept
+1953,evidence-based decision making,1,0.0007,False,concept
+1954,evidence-centered design,1,0.0007,False,concept
+1955,evidentiary sufficiency,1,0.0007,False,concept
+1956,evolution education,1,0.0007,False,concept
+1957,exam preparation,1,0.0007,False,concept
+1958,exam question design,1,0.0007,False,concept
+1959,exercise generation,1,0.0007,False,concept
+1960,existential anxiety,1,0.0007,False,concept
+1961,expansive learning,1,0.0007,False,concept
+1962,expectancy-value theory,1,0.0007,False,concept
+1963,expectation confirmation theory,1,0.0007,False,concept
+1964,expectation disconfirmation,1,0.0007,False,concept
+1965,expectation-confirmation model,1,0.0007,False,concept
+1966,expected calibration error,1,0.0007,False,concept
+1967,experiential learning theory,1,0.0007,False,concept
+1968,experimental implementation,1,0.0007,False,concept
+1969,expert cognition,1,0.0007,False,concept
+1970,expert consensus,1,0.0007,False,concept
+1971,expert demonstrations,1,0.0007,False,concept
+1972,expert evaluation,1,0.0007,False,concept
+1973,expert feedback,1,0.0007,False,concept
+1974,expert models,1,0.0007,False,concept
+1975,expert opinion,1,0.0007,False,concept
+1976,expert review,1,0.0007,False,concept
+1977,expert systems,1,0.0007,False,concept
+1978,expert work,1,0.0007,False,concept
+1979,expert-novice differences,1,0.0007,False,concept
+1980,expertise reversal effect,1,0.0007,False,concept
+1981,explainable machine learning,1,0.0007,False,concept
+1982,explanation strategies,1,0.0007,False,concept
+1983,exploitative innovation,1,0.0007,False,concept
+1984,exploration,1,0.0007,False,concept
+1985,exploratory innovation,1,0.0007,False,concept
+1986,extended reality,1,0.0007,False,concept
+1987,externalization,1,0.0007,False,concept
+1988,extraneous load,1,0.0007,False,concept
+1989,eye disease diagnosis,1,0.0007,False,concept
+1990,fablab,1,0.0007,False,concept
+1991,face culture,1,0.0007,False,concept
+1992,face-to-face communication,1,0.0007,False,concept
+1993,facebook,1,0.0007,False,concept
+1994,facial animation,1,0.0007,False,concept
+1995,facial expression recognition,1,0.0007,False,concept
+1996,facial expressions,1,0.0007,False,concept
+1997,factual consistency,1,0.0007,False,concept
+1998,factual errors,1,0.0007,False,concept
+1999,factual knowledge,1,0.0007,False,concept
+2000,faculty professional development,1,0.0007,False,concept
+2001,faculty training,1,0.0007,False,concept
+2002,faculty workload,1,0.0007,False,concept
+2003,failure mode and effects analysis,1,0.0007,False,concept
+2004,false equivalence,1,0.0007,False,concept
+2005,family education,1,0.0007,False,concept
+2006,family learning,1,0.0007,False,concept
+2007,family planning,1,0.0007,False,concept
+2008,fantasy,1,0.0007,False,concept
+2009,fast fourier transform,1,0.0007,False,concept
+2010,feasibility assessment,1,0.0007,False,concept
+2011,feature selection,1,0.0007,False,concept
+2012,federated learning,1,0.0007,False,concept
+2013,feedback control design,1,0.0007,False,concept
+2014,feedback generation,1,0.0007,False,concept
+2015,feedback integration,1,0.0007,False,concept
+2016,feedback mechanisms,1,0.0007,False,concept
+2017,feedback reliability,1,0.0007,False,concept
+2018,feedback tools,1,0.0007,False,concept
+2019,few-shot learning,1,0.0007,False,concept
+2020,few-shot prompting,1,0.0007,False,concept
+2021,fifth industrial revolution,1,0.0007,False,concept
+2022,finance leasing,1,0.0007,False,concept
+2023,financial analysis,1,0.0007,False,concept
+2024,financial management education,1,0.0007,False,concept
+2025,finite element analysis,1,0.0007,False,concept
+2026,fiqh education,1,0.0007,False,concept
+2027,first language influence,1,0.0007,False,concept
+2028,first-order logic,1,0.0007,False,concept
+2029,first-year composition,1,0.0007,False,concept
+2030,first-year engineering students,1,0.0007,False,concept
+2031,first-year physics,1,0.0007,False,concept
+2032,first-year undergraduates,1,0.0007,False,concept
+2033,first-year university courses,1,0.0007,False,concept
+2034,fixation,1,0.0007,False,concept
+2035,flipped classroom,1,0.0007,False,concept
+2036,flora,1,0.0007,False,concept
+2037,fogg behavior model,1,0.0007,False,concept
+2038,folk psychology,1,0.0007,False,concept
+2039,follow-up question generation,1,0.0007,False,concept
+2040,foreign language classroom,1,0.0007,False,concept
+2041,foreign language learning,1,0.0007,False,concept
+2042,foreign language teachers,1,0.0007,False,concept
+2043,foreign language teaching,1,0.0007,False,concept
+2044,foreign language vocabulary teaching,1,0.0007,False,concept
+2045,forethought,1,0.0007,False,concept
+2046,forewarning,1,0.0007,False,concept
+2047,fourth industrial revolution,1,0.0007,False,concept
+2048,fracture detection,1,0.0007,False,concept
+2049,free ai tools,1,0.0007,False,concept
+2050,french language teaching,1,0.0007,False,concept
+2051,frequency division,1,0.0007,False,concept
+2052,functional connectivity,1,0.0007,False,concept
+2053,functional decomposition,1,0.0007,False,concept
+2054,functional interpretation,1,0.0007,False,concept
+2055,fundraising,1,0.0007,False,concept
+2056,further education,1,0.0007,False,concept
+2057,future classroom,1,0.0007,False,concept
+2058,future design,1,0.0007,False,concept
+2059,future of programming,1,0.0007,False,concept
+2060,future of universities,1,0.0007,False,concept
+2061,future scenarios,1,0.0007,False,concept
+2062,future thinking,1,0.0007,False,concept
+2063,future workforce,1,0.0007,False,concept
+2064,game authoring tools,1,0.0007,False,concept
+2065,game design,1,0.0007,False,concept
+2066,game design framework,1,0.0007,False,concept
+2067,game design workshop,1,0.0007,False,concept
+2068,gameful design,1,0.0007,False,concept
+2069,games with a purpose,1,0.0007,False,concept
+2070,gamified assessment,1,0.0007,False,concept
+2071,gan,1,0.0007,False,concept
+2072,gear train design,1,0.0007,False,concept
+2073,gemini 1.5 pro,1,0.0007,False,concept
+2074,gemini api,1,0.0007,False,concept
+2075,gender and diversity,1,0.0007,False,concept
+2076,gender bias,1,0.0007,False,concept
+2077,gender differences in ai use,1,0.0007,False,concept
+2078,gender underrepresentation,1,0.0007,False,concept
+2079,general education,1,0.0007,False,concept
+2080,generative ai in art,1,0.0007,False,concept
+2081,generative ai in healthcare,1,0.0007,False,concept
+2082,generative ai in medicine,1,0.0007,False,concept
+2083,generative ai in teaching,1,0.0007,False,concept
+2084,generative ai use,1,0.0007,False,concept
+2085,generative artificial intelligence adoption,1,0.0007,False,concept
+2086,generative design tools,1,0.0007,False,concept
+2087,generative image models,1,0.0007,False,concept
+2088,generative language models,1,0.0007,False,concept
+2089,generative learning,1,0.0007,False,concept
+2090,generative pre-trained transformer,1,0.0007,False,concept
+2091,genetic counseling,1,0.0007,False,concept
+2092,genomic databases,1,0.0007,False,concept
+2093,genomics,1,0.0007,False,concept
+2094,geogebra,1,0.0007,False,concept
+2095,geopolitical scenarios,1,0.0007,False,concept
+2096,german-speaking countries,1,0.0007,False,concept
+2097,gestational diabetes mellitus,1,0.0007,False,concept
+2098,ghz states,1,0.0007,False,concept
+2099,gifted education,1,0.0007,False,concept
+2100,global competence,1,0.0007,False,concept
+2101,global managers,1,0.0007,False,concept
+2102,glocalization,1,0.0007,False,concept
+2103,goal formulation,1,0.0007,False,concept
+2104,google bard,1,0.0007,False,concept
+2105,google docs,1,0.0007,False,concept
+2106,google gemini,1,0.0007,False,concept
+2107,gpt chatbots,1,0.0007,False,concept
+2108,gpt-3.5-turbo,1,0.0007,False,concept
+2109,gpt-5.5,1,0.0007,False,concept
+2110,gptzero,1,0.0007,False,concept
+2111,grade variability,1,0.0007,False,concept
+2112,grading,1,0.0007,False,concept
+2113,gradio interface,1,0.0007,False,concept
+2114,graduate nursing students,1,0.0007,False,concept
+2115,graduate preparedness,1,0.0007,False,concept
+2116,graduate research,1,0.0007,False,concept
+2117,grammatical accuracy,1,0.0007,False,concept
+2118,grammatical error correction,1,0.0007,False,concept
+2119,grant writing,1,0.0007,False,concept
+2120,graph-based retrieval-augmented generation,1,0.0007,False,concept
+2121,graphic design,1,0.0007,False,concept
+2122,graphic design education,1,0.0007,False,concept
+2123,graphic narrative,1,0.0007,False,concept
+2124,green hydrogen,1,0.0007,False,concept
+2125,grid-based path planning,1,0.0007,False,concept
+2126,group brainstorming,1,0.0007,False,concept
+2127,group decision making,1,0.0007,False,concept
+2128,group dynamics,1,0.0007,False,concept
+2129,group meetings,1,0.0007,False,concept
+2130,group performance,1,0.0007,False,concept
+2131,group projects,1,0.0007,False,concept
+2132,group regulation,1,0.0007,False,concept
+2133,group support systems,1,0.0007,False,concept
+2134,group work,1,0.0007,False,concept
+2135,growth mindset,1,0.0007,False,concept
+2136,gynecologic cancer,1,0.0007,False,concept
+2137,h-index,1,0.0007,False,concept
+2138,hackathons,1,0.0007,False,concept
+2139,hallucination risk,1,0.0007,False,concept
+2140,hardware debugging,1,0.0007,False,concept
+2141,hawaiian language education,1,0.0007,False,concept
+2142,hazard identification,1,0.0007,False,concept
+2143,hba1c,1,0.0007,False,concept
+2144,hci research,1,0.0007,False,concept
+2145,head and neck surgery,1,0.0007,False,concept
+2146,health and wellness,1,0.0007,False,concept
+2147,health applications,1,0.0007,False,concept
+2148,health behavior change,1,0.0007,False,concept
+2149,health care consumers,1,0.0007,False,concept
+2150,health data privacy,1,0.0007,False,concept
+2151,health education,1,0.0007,False,concept
+2152,health information,1,0.0007,False,concept
+2153,health information delivery,1,0.0007,False,concept
+2154,health information dissemination,1,0.0007,False,concept
+2155,health management,1,0.0007,False,concept
+2156,health self-management,1,0.0007,False,concept
+2157,health services,1,0.0007,False,concept
+2158,healthcare communication,1,0.0007,False,concept
+2159,healthcare ecosystem,1,0.0007,False,concept
+2160,healthcare leadership,1,0.0007,False,concept
+2161,healthcare performance evaluation,1,0.0007,False,concept
+2162,healthcare training,1,0.0007,False,concept
+2163,healthcare workforce,1,0.0007,False,concept
+2164,heart failure,1,0.0007,False,concept
+2165,heart rate variability,1,0.0007,False,concept
+2166,hegelian dialectic,1,0.0007,False,concept
+2167,hepatology,1,0.0007,False,concept
+2168,hereditary cancer,1,0.0007,False,concept
+2169,hernia repair,1,0.0007,False,concept
+2170,heuristic learning,1,0.0007,False,concept
+2171,hidden curriculum,1,0.0007,False,concept
+2172,hidden markov models,1,0.0007,False,concept
+2173,hidden states,1,0.0007,False,concept
+2174,hierarchical clustering,1,0.0007,False,concept
+2175,high school english teaching,1,0.0007,False,concept
+2176,high-order thinking,1,0.0007,False,concept
+2177,high-stakes decision making,1,0.0007,False,concept
+2178,higher education curriculum,1,0.0007,False,concept
+2179,higher education disruption,1,0.0007,False,concept
+2180,higher education institutions,1,0.0007,False,concept
+2181,higher education marketing,1,0.0007,False,concept
+2182,higher education policy,1,0.0007,False,concept
+2183,higher education research,1,0.0007,False,concept
+2184,higher education transformation,1,0.0007,False,concept
+2185,higher vocational college students,1,0.0007,False,concept
+2186,higher vocational colleges,1,0.0007,False,concept
+2187,higher-order cognition,1,0.0007,False,concept
+2188,higher-order learning,1,0.0007,False,concept
+2189,hipaa,1,0.0007,False,concept
+2190,history of computing,1,0.0007,False,concept
+2191,home language,1,0.0007,False,concept
+2192,home-based rehabilitation,1,0.0007,False,concept
+2193,homeschooling,1,0.0007,False,concept
+2194,homework,1,0.0007,False,concept
+2195,homogenization,1,0.0007,False,concept
+2196,hospital transformation,1,0.0007,False,concept
+2197,human accountability,1,0.0007,False,concept
+2198,human augmentation,1,0.0007,False,concept
+2199,human capabilities,1,0.0007,False,concept
+2200,human cognition,1,0.0007,False,concept
+2201,human control,1,0.0007,False,concept
+2202,human expert comparison,1,0.0007,False,concept
+2203,human factors engineering,1,0.0007,False,concept
+2204,human factors in decision making,1,0.0007,False,concept
+2205,human intelligence,1,0.0007,False,concept
+2206,human interaction,1,0.0007,False,concept
+2207,human oversight of ai,1,0.0007,False,concept
+2208,human potential,1,0.0007,False,concept
+2209,human tutors,1,0.0007,False,concept
+2210,human values in ai,1,0.0007,False,concept
+2211,human-ai augmentation,1,0.0007,False,concept
+2212,human-ai co-authorship,1,0.0007,False,concept
+2213,human-ai coexistence,1,0.0007,False,concept
+2214,human-ai communication,1,0.0007,False,concept
+2215,human-ai complementarity,1,0.0007,False,concept
+2216,human-ai governance,1,0.0007,False,concept
+2217,human-ai integration,1,0.0007,False,concept
+2218,human-ai synergy,1,0.0007,False,concept
+2219,human-centered evaluation,1,0.0007,False,concept
+2220,human-centered learning,1,0.0007,False,concept
+2221,human-chatbot interaction,1,0.0007,False,concept
+2222,human-computer collaboration,1,0.0007,False,concept
+2223,human-computer interaction design,1,0.0007,False,concept
+2224,human-in-the-loop decision support,1,0.0007,False,concept
+2225,human-in-the-loop evaluation,1,0.0007,False,concept
+2226,human-in-the-loop validation,1,0.0007,False,concept
+2227,human-in-the-loop verification,1,0.0007,False,concept
+2228,human-llm collaboration,1,0.0007,False,concept
+2229,human-machine co-creation,1,0.0007,False,concept
+2230,human-machine communication,1,0.0007,False,concept
+2231,human-machine interaction,1,0.0007,False,concept
+2232,human-machine symbiosis,1,0.0007,False,concept
+2233,human-machine synergy,1,0.0007,False,concept
+2234,human-technology coexistence,1,0.0007,False,concept
+2235,human-technology interaction,1,0.0007,False,concept
+2236,humanism,1,0.0007,False,concept
+2237,humanistic values,1,0.0007,False,concept
+2238,humanities and social sciences education,1,0.0007,False,concept
+2239,humor in teaching,1,0.0007,False,concept
+2240,hungarian higher education,1,0.0007,False,concept
+2241,hybrid human-ai systems,1,0.0007,False,concept
+2242,ibm watson for oncology,1,0.0007,False,concept
+2243,icap framework,1,0.0007,False,concept
+2244,idea fluency,1,0.0007,False,concept
+2245,idea novelty,1,0.0007,False,concept
+2246,idea originality,1,0.0007,False,concept
+2247,ideation methods,1,0.0007,False,concept
+2248,identity,1,0.0007,False,concept
+2249,identity conflict,1,0.0007,False,concept
+2250,identity reconfiguration,1,0.0007,False,concept
+2251,identity work,1,0.0007,False,concept
+2252,ielts preparation,1,0.0007,False,concept
+2253,ill-structured problems,1,0.0007,False,concept
+2254,illusion of understanding,1,0.0007,False,concept
+2255,image accuracy assessment,1,0.0007,False,concept
+2256,image annotation,1,0.0007,False,concept
+2257,image authenticity,1,0.0007,False,concept
+2258,image feature extraction,1,0.0007,False,concept
+2259,image-based questions,1,0.0007,False,concept
+2260,imagination,1,0.0007,False,concept
+2261,immediate feedback,1,0.0007,False,concept
+2262,immediate knowledge,1,0.0007,False,concept
+2263,immersive learning environments,1,0.0007,False,concept
+2264,immersive simulation,1,0.0007,False,concept
+2265,implementation science,1,0.0007,False,concept
+2266,improvement science,1,0.0007,False,concept
+2267,in-service teacher professional development,1,0.0007,False,concept
+2268,in-service teachers,1,0.0007,False,concept
+2269,inappropriate antibiotic use,1,0.0007,False,concept
+2270,inclusive mathematics education,1,0.0007,False,concept
+2271,inclusivity,1,0.0007,False,concept
+2272,independent thinking,1,0.0007,False,concept
+2273,independent verification,1,0.0007,False,concept
+2274,india,1,0.0007,False,concept
+2275,indian education policy,1,0.0007,False,concept
+2276,individual accountability,1,0.0007,False,concept
+2277,individual autonomy,1,0.0007,False,concept
+2278,individual creativity,1,0.0007,False,concept
+2279,individual differences,1,0.0007,False,concept
+2280,individual differences in creativity,1,0.0007,False,concept
+2281,individualized assessment,1,0.0007,False,concept
+2282,individualized care,1,0.0007,False,concept
+2283,individualized treatment decision-making,1,0.0007,False,concept
+2284,indonesian hospitals,1,0.0007,False,concept
+2285,indonesian students,1,0.0007,False,concept
+2286,inductive coding,1,0.0007,False,concept
+2287,industrial enterprises,1,0.0007,False,concept
+2288,industrial workers,1,0.0007,False,concept
+2289,industry professionals,1,0.0007,False,concept
+2290,infection surveillance,1,0.0007,False,concept
+2291,infectious disease management,1,0.0007,False,concept
+2292,infectious diseases,1,0.0007,False,concept
+2293,infectious diseases education,1,0.0007,False,concept
+2294,information accessibility,1,0.0007,False,concept
+2295,information behavior,1,0.0007,False,concept
+2296,information extraction,1,0.0007,False,concept
+2297,information flow,1,0.0007,False,concept
+2298,information needs,1,0.0007,False,concept
+2299,information quality,1,0.0007,False,concept
+2300,information retrieval,1,0.0007,False,concept
+2301,information search,1,0.0007,False,concept
+2302,information seeking,1,0.0007,False,concept
+2303,information systems,1,0.0007,False,concept
+2304,infrastructure,1,0.0007,False,concept
+2305,inguinal hernia repair,1,0.0007,False,concept
+2306,innovation,1,0.0007,False,concept
+2307,innovation ability,1,0.0007,False,concept
+2308,innovation ability cultivation,1,0.0007,False,concept
+2309,innovation management,1,0.0007,False,concept
+2310,innovation support,1,0.0007,False,concept
+2311,innovation workshops,1,0.0007,False,concept
+2312,inquisitiveness,1,0.0007,False,concept
+2313,inspiration,1,0.0007,False,concept
+2314,institutional capacity,1,0.0007,False,concept
+2315,institutional change,1,0.0007,False,concept
+2316,institutional design,1,0.0007,False,concept
+2317,institutional pressures,1,0.0007,False,concept
+2318,institutional readiness,1,0.0007,False,concept
+2319,institutional strategy,1,0.0007,False,concept
+2320,instruction execution,1,0.0007,False,concept
+2321,instructional coherence,1,0.0007,False,concept
+2322,instructional design model,1,0.0007,False,concept
+2323,instructional framework,1,0.0007,False,concept
+2324,instructional guidance,1,0.0007,False,concept
+2325,instructional materials development,1,0.0007,False,concept
+2326,instructional media,1,0.0007,False,concept
+2327,instructional module development,1,0.0007,False,concept
+2328,instructional patterns,1,0.0007,False,concept
+2329,instructional planning,1,0.0007,False,concept
+2330,instructor feedback,1,0.0007,False,concept
+2331,instructor interaction,1,0.0007,False,concept
+2332,instructor practices,1,0.0007,False,concept
+2333,instructor professional development,1,0.0007,False,concept
+2334,instructor resources,1,0.0007,False,concept
+2335,instrument validation,1,0.0007,False,concept
+2336,integrated approach,1,0.0007,False,concept
+2337,intellectual autonomy,1,0.0007,False,concept
+2338,intellectual capital,1,0.0007,False,concept
+2339,intellectual humility,1,0.0007,False,concept
+2340,intellectual productivity,1,0.0007,False,concept
+2341,intellectual virtues,1,0.0007,False,concept
+2342,intelligent diagnosis,1,0.0007,False,concept
+2343,intelligent learning systems,1,0.0007,False,concept
+2344,intelligent teaching assistant,1,0.0007,False,concept
+2345,intent alignment,1,0.0007,False,concept
+2346,intention to use ai,1,0.0007,False,concept
+2347,intention-behavior gap,1,0.0007,False,concept
+2348,inter-brain synchrony,1,0.0007,False,concept
+2349,inter-organizational collaboration,1,0.0007,False,concept
+2350,inter-rater reliability,1,0.0007,False,concept
+2351,interaction design,1,0.0007,False,concept
+2352,interaction design patterns,1,0.0007,False,concept
+2353,interaction logs,1,0.0007,False,concept
+2354,interaction modalities,1,0.0007,False,concept
+2355,interaction sequences,1,0.0007,False,concept
+2356,interaction taxonomy,1,0.0007,False,concept
+2357,interaction techniques,1,0.0007,False,concept
+2358,interactive design system,1,0.0007,False,concept
+2359,interactive devices,1,0.0007,False,concept
+2360,interactive experience,1,0.0007,False,concept
+2361,interactive learning,1,0.0007,False,concept
+2362,interactive learning materials,1,0.0007,False,concept
+2363,interactive learning platforms,1,0.0007,False,concept
+2364,interactive simulation,1,0.0007,False,concept
+2365,intercultural sensitivity,1,0.0007,False,concept
+2366,interdisciplinary curriculum development,1,0.0007,False,concept
+2367,interdisciplinary design teams,1,0.0007,False,concept
+2368,interface design,1,0.0007,False,concept
+2369,interior design,1,0.0007,False,concept
+2370,interior design education,1,0.0007,False,concept
+2371,international business education,1,0.0007,False,concept
+2372,international chinese language education,1,0.0007,False,concept
+2373,international chinese language teaching,1,0.0007,False,concept
+2374,internet as information source,1,0.0007,False,concept
+2375,internet of behavior,1,0.0007,False,concept
+2376,interobserver agreement,1,0.0007,False,concept
+2377,interpreting instruction,1,0.0007,False,concept
+2378,interpretive research,1,0.0007,False,concept
+2379,intersectionality,1,0.0007,False,concept
+2380,intertextuality,1,0.0007,False,concept
+2381,intervention timing,1,0.0007,False,concept
+2382,intonation,1,0.0007,False,concept
+2383,intrinsic motivation,1,0.0007,False,concept
+2384,introductory computing,1,0.0007,False,concept
+2385,introductory programming,1,0.0007,False,concept
+2386,introductory programming education,1,0.0007,False,concept
+2387,introductory psychology course,1,0.0007,False,concept
+2388,investigational new drug application,1,0.0007,False,concept
+2389,investment model,1,0.0007,False,concept
+2390,islamic education values,1,0.0007,False,concept
+2391,islamic values,1,0.0007,False,concept
+2392,item difficulty,1,0.0007,False,concept
+2393,item discrimination,1,0.0007,False,concept
+2394,item quality,1,0.0007,False,concept
+2395,item review,1,0.0007,False,concept
+2396,item validity,1,0.0007,False,concept
+2397,item-writing flaws,1,0.0007,False,concept
+2398,iterative evaluation,1,0.0007,False,concept
+2399,iterative prompt refinement,1,0.0007,False,concept
+2400,japanese as a second language,1,0.0007,False,concept
+2401,japanese language education,1,0.0007,False,concept
+2402,japanese language learning,1,0.0007,False,concept
+2403,job crafting,1,0.0007,False,concept
+2404,job displacement,1,0.0007,False,concept
+2405,job interview simulation,1,0.0007,False,concept
+2406,john dewey,1,0.0007,False,concept
+2407,joint knowledge construction,1,0.0007,False,concept
+2408,journal abstracts,1,0.0007,False,concept
+2409,journalism,1,0.0007,False,concept
+2410,junior high school english,1,0.0007,False,concept
+2411,junior high school mathematics,1,0.0007,False,concept
+2412,junior high school science,1,0.0007,False,concept
+2413,k-12 mathematics,1,0.0007,False,concept
+2414,k-12 students,1,0.0007,False,concept
+2415,k-12 teachers,1,0.0007,False,concept
+2416,k-means clustering,1,0.0007,False,concept
+2417,key performance indicators,1,0.0007,False,concept
+2418,kimi,1,0.0007,False,concept
+2419,knowledge accumulation,1,0.0007,False,concept
+2420,knowledge application ability,1,0.0007,False,concept
+2421,knowledge assembly,1,0.0007,False,concept
+2422,knowledge assessment,1,0.0007,False,concept
+2423,knowledge authority,1,0.0007,False,concept
+2424,knowledge building communities,1,0.0007,False,concept
+2425,knowledge context,1,0.0007,False,concept
+2426,knowledge domains,1,0.0007,False,concept
+2427,knowledge gaps,1,0.0007,False,concept
+2428,knowledge management,1,0.0007,False,concept
+2429,knowledge maps,1,0.0007,False,concept
+2430,knowledge negotiation,1,0.0007,False,concept
+2431,knowledge reconfiguration,1,0.0007,False,concept
+2432,knowledge representation,1,0.0007,False,concept
+2433,knowledge retrieval,1,0.0007,False,concept
+2434,knowledge reuse,1,0.0007,False,concept
+2435,knowledge sharing,1,0.0007,False,concept
+2436,knowledge transformation,1,0.0007,False,concept
+2437,knowledge updating,1,0.0007,False,concept
+2438,knowledge workers,1,0.0007,False,concept
+2439,knowledge-based view,1,0.0007,False,concept
+2440,korean as a foreign language,1,0.0007,False,concept
+2441,korean learners of japanese,1,0.0007,False,concept
+2442,kuwait,1,0.0007,False,concept
+2443,l2 academic writing,1,0.0007,False,concept
+2444,laboratory teaching,1,0.0007,False,concept
+2445,language acquisition,1,0.0007,False,concept
+2446,language competence development,1,0.0007,False,concept
+2447,language for specific purposes,1,0.0007,False,concept
+2448,language materials development,1,0.0007,False,concept
+2449,language model agents,1,0.0007,False,concept
+2450,language practices,1,0.0007,False,concept
+2451,language proficiency,1,0.0007,False,concept
+2452,language teacher beliefs,1,0.0007,False,concept
+2453,language teacher professional development,1,0.0007,False,concept
+2454,language teachers,1,0.0007,False,concept
+2455,lasik,1,0.0007,False,concept
+2456,latent factor structure,1,0.0007,False,concept
+2457,lateral reading,1,0.0007,False,concept
+2458,layering,1,0.0007,False,concept
+2459,lead users,1,0.0007,False,concept
+2460,learner behavior,1,0.0007,False,concept
+2461,learner behavior analysis,1,0.0007,False,concept
+2462,learner control,1,0.0007,False,concept
+2463,learner identity,1,0.0007,False,concept
+2464,learner interaction patterns,1,0.0007,False,concept
+2465,learner level differences,1,0.0007,False,concept
+2466,learner preferences,1,0.0007,False,concept
+2467,learner profiles,1,0.0007,False,concept
+2468,learner readiness,1,0.0007,False,concept
+2469,learner-ai interaction,1,0.0007,False,concept
+2470,learning assessment,1,0.0007,False,concept
+2471,learning attitude,1,0.0007,False,concept
+2472,learning behavior,1,0.0007,False,concept
+2473,learning by teaching,1,0.0007,False,concept
+2474,learning curve,1,0.0007,False,concept
+2475,learning data analysis,1,0.0007,False,concept
+2476,learning design,1,0.0007,False,concept
+2477,learning effort,1,0.0007,False,concept
+2478,learning environment,1,0.0007,False,concept
+2479,learning experience,1,0.0007,False,concept
+2480,learning experience design,1,0.0007,False,concept
+2481,learning facilitation,1,0.0007,False,concept
+2482,learning failure,1,0.0007,False,concept
+2483,learning framework,1,0.0007,False,concept
+2484,learning from mistakes,1,0.0007,False,concept
+2485,learning gains,1,0.0007,False,concept
+2486,learning health systems,1,0.0007,False,concept
+2487,learning immersion,1,0.0007,False,concept
+2488,learning mastery,1,0.0007,False,concept
+2489,learning monitoring,1,0.0007,False,concept
+2490,learning objectives,1,0.0007,False,concept
+2491,learning paradigms,1,0.0007,False,concept
+2492,learning process,1,0.0007,False,concept
+2493,learning progress,1,0.0007,False,concept
+2494,learning quality,1,0.0007,False,concept
+2495,learning self-efficacy,1,0.0007,False,concept
+2496,learning stability,1,0.0007,False,concept
+2497,learning stages,1,0.0007,False,concept
+2498,learning strategies,1,0.0007,False,concept
+2499,learning support,1,0.0007,False,concept
+2500,learning task design,1,0.0007,False,concept
+2501,learning theory,1,0.0007,False,concept
+2502,learning to teach,1,0.0007,False,concept
+2503,lecturer experiences,1,0.0007,False,concept
+2504,lecturers,1,0.0007,False,concept
+2505,legal challenges of ai,1,0.0007,False,concept
+2506,legal personhood of ai,1,0.0007,False,concept
+2507,leniency bias,1,0.0007,False,concept
+2508,lesion detection,1,0.0007,False,concept
+2509,lesson plan quality,1,0.0007,False,concept
+2510,lesson redesign,1,0.0007,False,concept
+2511,lexical accuracy,1,0.0007,False,concept
+2512,liberal arts colleges,1,0.0007,False,concept
+2513,life sciences education,1,0.0007,False,concept
+2514,limited internet connectivity,1,0.0007,False,concept
+2515,limited training data,1,0.0007,False,concept
+2516,linguistic diversity,1,0.0007,False,concept
+2517,linguistic identity,1,0.0007,False,concept
+2518,linkography,1,0.0007,False,concept
+2519,literacy education,1,0.0007,False,concept
+2520,literary analysis,1,0.0007,False,concept
+2521,literary education,1,0.0007,False,concept
+2522,literary narrative,1,0.0007,False,concept
+2523,literature review quality,1,0.0007,False,concept
+2524,literature search tools,1,0.0007,False,concept
+2525,live coding,1,0.0007,False,concept
+2526,live-action role-playing games,1,0.0007,False,concept
+2527,llama 2,1,0.0007,False,concept
+2528,llama 3,1,0.0007,False,concept
+2529,llama 4,1,0.0007,False,concept
+2530,llm adoption,1,0.0007,False,concept
+2531,llm alignment,1,0.0007,False,concept
+2532,llm hallucination,1,0.0007,False,concept
+2533,llm hallucination mitigation,1,0.0007,False,concept
+2534,llm prompting,1,0.0007,False,concept
+2535,llm reasoning,1,0.0007,False,concept
+2536,llm-as-a-judge,1,0.0007,False,concept
+2537,local anesthetic dosing,1,0.0007,False,concept
+2538,local epistemologies,1,0.0007,False,concept
+2539,logos,1,0.0007,False,concept
+2540,longitudinal cognitive change,1,0.0007,False,concept
+2541,lotka's law,1,0.0007,False,concept
+2542,low-latency inference,1,0.0007,False,concept
+2543,lung cancer,1,0.0007,False,concept
+2544,machine intelligence,1,0.0007,False,concept
+2545,machine learning models,1,0.0007,False,concept
+2546,macronutrient estimation,1,0.0007,False,concept
+2547,madrasah ibtidaiyah,1,0.0007,False,concept
+2548,maintainability,1,0.0007,False,concept
+2549,majority voting,1,0.0007,False,concept
+2550,management consulting,1,0.0007,False,concept
+2551,management information systems education,1,0.0007,False,concept
+2552,managerial agency,1,0.0007,False,concept
+2553,managerial creativity,1,0.0007,False,concept
+2554,manuscript revision,1,0.0007,False,concept
+2555,marine plastic pollution,1,0.0007,False,concept
+2556,marketing accountability,1,0.0007,False,concept
+2557,marketing education,1,0.0007,False,concept
+2558,marketing professionals,1,0.0007,False,concept
+2559,master-apprentice model,1,0.0007,False,concept
+2560,material ecology,1,0.0007,False,concept
+2561,maternal risk factors,1,0.0007,False,concept
+2562,mathematical games,1,0.0007,False,concept
+2563,mathematical modeling,1,0.0007,False,concept
+2564,mathematical modeling education,1,0.0007,False,concept
+2565,mathematical reasoning,1,0.0007,False,concept
+2566,mathematics achievement,1,0.0007,False,concept
+2567,mathematics and engineering,1,0.0007,False,concept
+2568,mathematics assessment,1,0.0007,False,concept
+2569,mathematics teacher education,1,0.0007,False,concept
+2570,matlab,1,0.0007,False,concept
+2571,maturity model,1,0.0007,False,concept
+2572,maurice halbwachs,1,0.0007,False,concept
+2573,media budgeting,1,0.0007,False,concept
+2574,media education,1,0.0007,False,concept
+2575,media scheduling,1,0.0007,False,concept
+2576,mediating effect,1,0.0007,False,concept
+2577,mediating effect of trust,1,0.0007,False,concept
+2578,mediation (cultural/media theory),1,0.0007,False,concept
+2579,medical abstracts,1,0.0007,False,concept
+2580,medical billing,1,0.0007,False,concept
+2581,medical diagnostics,1,0.0007,False,concept
+2582,medical digital twins,1,0.0007,False,concept
+2583,medical entity extraction,1,0.0007,False,concept
+2584,medical equipment financing,1,0.0007,False,concept
+2585,medical errors,1,0.0007,False,concept
+2586,medical faculty,1,0.0007,False,concept
+2587,medical image analysis,1,0.0007,False,concept
+2588,medical image diagnosis,1,0.0007,False,concept
+2589,medical image interpretation,1,0.0007,False,concept
+2590,medical interpreting,1,0.0007,False,concept
+2591,medical interview,1,0.0007,False,concept
+2592,medical knowledge graph,1,0.0007,False,concept
+2593,medical licensing examinations,1,0.0007,False,concept
+2594,medical records,1,0.0007,False,concept
+2595,medical research,1,0.0007,False,concept
+2596,medical students and residents,1,0.0007,False,concept
+2597,medical students' attitudes,1,0.0007,False,concept
+2598,medical subspecialties,1,0.0007,False,concept
+2599,medication adherence,1,0.0007,False,concept
+2600,medication reconciliation,1,0.0007,False,concept
+2601,medqa,1,0.0007,False,concept
+2602,meniere's disease,1,0.0007,False,concept
+2603,mental health chatbots,1,0.0007,False,concept
+2604,mental health interventions,1,0.0007,False,concept
+2605,mental health professional training,1,0.0007,False,concept
+2606,mental health services,1,0.0007,False,concept
+2607,mental health stigma,1,0.0007,False,concept
+2608,mental health support,1,0.0007,False,concept
+2609,mental health workforce shortage,1,0.0007,False,concept
+2610,mental imagery,1,0.0007,False,concept
+2611,mental models,1,0.0007,False,concept
+2612,mental workload,1,0.0007,False,concept
+2613,merdeka curriculum,1,0.0007,False,concept
+2614,message comprehensibility,1,0.0007,False,concept
+2615,meta-capability,1,0.0007,False,concept
+2616,meta-evaluation,1,0.0007,False,concept
+2617,metacognitive development,1,0.0007,False,concept
+2618,metacognitive prompting,1,0.0007,False,concept
+2619,metacognitive support,1,0.0007,False,concept
+2620,metacognitive training,1,0.0007,False,concept
+2621,metacomprehension,1,0.0007,False,concept
+2622,metaphorical language,1,0.0007,False,concept
+2623,metareflection,1,0.0007,False,concept
+2624,metaverse,1,0.0007,False,concept
+2625,methodological framework,1,0.0007,False,concept
+2626,methodological integrity,1,0.0007,False,concept
+2627,methodological quality,1,0.0007,False,concept
+2628,methodological transparency,1,0.0007,False,concept
+2629,microlearning,1,0.0007,False,concept
+2630,microsoft 365 copilot,1,0.0007,False,concept
+2631,middle-skill jobs,1,0.0007,False,concept
+2632,midwifery education,1,0.0007,False,concept
+2633,military english,1,0.0007,False,concept
+2634,mimic-iii,1,0.0007,False,concept
+2635,minecraft,1,0.0007,False,concept
+2636,minecraft education edition,1,0.0007,False,concept
+2637,minimalist design,1,0.0007,False,concept
+2638,minority-serving institutions,1,0.0007,False,concept
+2639,misrepresentation,1,0.0007,False,concept
+2640,mit app inventor,1,0.0007,False,concept
+2641,mixed logit model,1,0.0007,False,concept
+2642,mixed reality,1,0.0007,False,concept
+2643,mixed-signal circuits,1,0.0007,False,concept
+2644,mmlu,1,0.0007,False,concept
+2645,mobile application,1,0.0007,False,concept
+2646,mobile application design,1,0.0007,False,concept
+2647,mobile application development,1,0.0007,False,concept
+2648,mobile health,1,0.0007,False,concept
+2649,mobile health apps,1,0.0007,False,concept
+2650,mobile language learning apps,1,0.0007,False,concept
+2651,mobile learning,1,0.0007,False,concept
+2652,mobile web interface,1,0.0007,False,concept
+2653,model assumptions,1,0.0007,False,concept
+2654,model benchmarking,1,0.0007,False,concept
+2655,model disagreement,1,0.0007,False,concept
+2656,model failure modes,1,0.0007,False,concept
+2657,model reliability,1,0.0007,False,concept
+2658,model scale effects,1,0.0007,False,concept
+2659,model versioning,1,0.0007,False,concept
+2660,models of care,1,0.0007,False,concept
+2661,moderated mediation,1,0.0007,False,concept
+2662,moderating effect,1,0.0007,False,concept
+2663,molecular oncology,1,0.0007,False,concept
+2664,moral awareness,1,0.0007,False,concept
+2665,moral judgment,1,0.0007,False,concept
+2666,moral norms,1,0.0007,False,concept
+2667,more-than-human perspectives,1,0.0007,False,concept
+2668,morphological complexity,1,0.0007,False,concept
+2669,motivation,1,0.0007,False,concept
+2670,motor skill learning,1,0.0007,False,concept
+2671,mri grading,1,0.0007,False,concept
+2672,mri interpretation,1,0.0007,False,concept
+2673,mri-ultrasound fusion biopsy,1,0.0007,False,concept
+2674,multi-agent ai,1,0.0007,False,concept
+2675,multi-agent framework,1,0.0007,False,concept
+2676,multi-agent large language models,1,0.0007,False,concept
+2677,multi-agent orchestration,1,0.0007,False,concept
+2678,multi-stakeholder systems,1,0.0007,False,concept
+2679,multicultural classrooms,1,0.0007,False,concept
+2680,multidisciplinary learning,1,0.0007,False,concept
+2681,multilingual ai,1,0.0007,False,concept
+2682,multilingual healthcare,1,0.0007,False,concept
+2683,multilingual learning,1,0.0007,False,concept
+2684,multilingual users,1,0.0007,False,concept
+2685,multilingualism,1,0.0007,False,concept
+2686,multimedia educational resources,1,0.0007,False,concept
+2687,multimodal ai agents,1,0.0007,False,concept
+2688,multimodal analysis,1,0.0007,False,concept
+2689,multimodal assessment,1,0.0007,False,concept
+2690,multimodal cognition,1,0.0007,False,concept
+2691,multimodal composition,1,0.0007,False,concept
+2692,multimodal content,1,0.0007,False,concept
+2693,multimodal data,1,0.0007,False,concept
+2694,multimodal diffusion models,1,0.0007,False,concept
+2695,multimodal emotion recognition,1,0.0007,False,concept
+2696,multimodal foundation models,1,0.0007,False,concept
+2697,multimodal fusion,1,0.0007,False,concept
+2698,multimodal integration,1,0.0007,False,concept
+2699,multimodal interfaces,1,0.0007,False,concept
+2700,multimodal learning resources,1,0.0007,False,concept
+2701,multimodal prompting,1,0.0007,False,concept
+2702,multimodal texts,1,0.0007,False,concept
+2703,multimodal writing,1,0.0007,False,concept
+2704,multimodality,1,0.0007,False,concept
+2705,multiple intelligences,1,0.0007,False,concept
+2706,multiple-choice question answering,1,0.0007,False,concept
+2707,muraja'ah,1,0.0007,False,concept
+2708,myth analysis,1,0.0007,False,concept
+2709,mythology,1,0.0007,False,concept
+2710,narrative,1,0.0007,False,concept
+2711,narrative competence,1,0.0007,False,concept
+2712,narrative control,1,0.0007,False,concept
+2713,narrative creativity,1,0.0007,False,concept
+2714,narrative structure,1,0.0007,False,concept
+2715,nasa,1,0.0007,False,concept
+2716,national education policy,1,0.0007,False,concept
+2717,national education policy 2020,1,0.0007,False,concept
+2718,natural language dialogue,1,0.0007,False,concept
+2719,natural language feedback,1,0.0007,False,concept
+2720,natural language interaction,1,0.0007,False,concept
+2721,natural language interfaces,1,0.0007,False,concept
+2722,natural language programming,1,0.0007,False,concept
+2723,natural language to code translation,1,0.0007,False,concept
+2724,navigation planning,1,0.0007,False,concept
+2725,near-earth objects,1,0.0007,False,concept
+2726,need to belong,1,0.0007,False,concept
+2727,neil postman,1,0.0007,False,concept
+2728,neoliberalism,1,0.0007,False,concept
+2729,netlogo,1,0.0007,False,concept
+2730,networked learning,1,0.0007,False,concept
+2731,neural dynamics,1,0.0007,False,concept
+2732,neuro-symbolic reasoning,1,0.0007,False,concept
+2733,neuroimaging data,1,0.0007,False,concept
+2734,neurosurgical training,1,0.0007,False,concept
+2735,new engineering,1,0.0007,False,concept
+2736,new human rights,1,0.0007,False,concept
+2737,next generation science standards,1,0.0007,False,concept
+2738,nielsen's usability heuristics,1,0.0007,False,concept
+2739,node.js,1,0.0007,False,concept
+2740,non-english majors,1,0.0007,False,concept
+2741,non-expert programmers,1,0.0007,False,concept
+2742,non-expert users,1,0.0007,False,concept
+2743,non-human actors,1,0.0007,False,concept
+2744,non-player characters,1,0.0007,False,concept
+2745,non-professional users,1,0.0007,False,concept
+2746,non-programmers,1,0.0007,False,concept
+2747,non-routine problem solving,1,0.0007,False,concept
+2748,non-stem students,1,0.0007,False,concept
+2749,non-use,1,0.0007,False,concept
+2750,non-western contexts,1,0.0007,False,concept
+2751,nonverbal behavior,1,0.0007,False,concept
+2752,nonverbal cues,1,0.0007,False,concept
+2753,norm internalization,1,0.0007,False,concept
+2754,normal universities,1,0.0007,False,concept
+2755,nosocomial infections,1,0.0007,False,concept
+2756,noticing hypothesis,1,0.0007,False,concept
+2757,novice programmers,1,0.0007,False,concept
+2758,novice writers,1,0.0007,False,concept
+2759,nurses,1,0.0007,False,concept
+2760,nursing care planning,1,0.0007,False,concept
+2761,nursing decision-making,1,0.0007,False,concept
+2762,nursing ethics,1,0.0007,False,concept
+2763,nursing workflow,1,0.0007,False,concept
+2764,nutritional support,1,0.0007,False,concept
+2765,object-oriented ontology,1,0.0007,False,concept
+2766,observability,1,0.0007,False,concept
+2767,occupational safety training,1,0.0007,False,concept
+2768,occupational therapy practice framework,1,0.0007,False,concept
+2769,offline inference,1,0.0007,False,concept
+2770,older adults,1,0.0007,False,concept
+2771,omission errors,1,0.0007,False,concept
+2772,oncologists,1,0.0007,False,concept
+2773,online assessment,1,0.0007,False,concept
+2774,online collaborative learning,1,0.0007,False,concept
+2775,online english teaching,1,0.0007,False,concept
+2776,online learning modules,1,0.0007,False,concept
+2777,online quizzes,1,0.0007,False,concept
+2778,online whiteboard,1,0.0007,False,concept
+2779,online writing instruction,1,0.0007,False,concept
+2780,ontology (information science),1,0.0007,False,concept
+2781,ontology mapping,1,0.0007,False,concept
+2782,ontology of ai,1,0.0007,False,concept
+2783,open educational resources,1,0.0007,False,concept
+2784,open-ended assessment,1,0.0007,False,concept
+2785,open-ended tasks,1,0.0007,False,concept
+2786,open-source large language models,1,0.0007,False,concept
+2787,openai api,1,0.0007,False,concept
+2788,opera libretto,1,0.0007,False,concept
+2789,operating room nursing,1,0.0007,False,concept
+2790,operating systems,1,0.0007,False,concept
+2791,operations research,1,0.0007,False,concept
+2792,ophthalmology education,1,0.0007,False,concept
+2793,oral communication apprehension,1,0.0007,False,concept
+2794,oral defense,1,0.0007,False,concept
+2795,oral examination,1,0.0007,False,concept
+2796,oral fluency,1,0.0007,False,concept
+2797,oral language assessment,1,0.0007,False,concept
+2798,oral production assessment,1,0.0007,False,concept
+2799,oral tradition,1,0.0007,False,concept
+2800,orality,1,0.0007,False,concept
+2801,orchestration,1,0.0007,False,concept
+2802,organizational capabilities,1,0.0007,False,concept
+2803,organizational creativity,1,0.0007,False,concept
+2804,organizational culture,1,0.0007,False,concept
+2805,organizational integration,1,0.0007,False,concept
+2806,organizational learning,1,0.0007,False,concept
+2807,organizational structure,1,0.0007,False,concept
+2808,outcome mapping,1,0.0007,False,concept
+2809,outcome-based education,1,0.0007,False,concept
+2810,output aggregation,1,0.0007,False,concept
+2811,output monitoring,1,0.0007,False,concept
+2812,output quality,1,0.0007,False,concept
+2813,overfitting,1,0.0007,False,concept
+2814,packaging design education,1,0.0007,False,concept
+2815,padlet,1,0.0007,False,concept
+2816,paper writing,1,0.0007,False,concept
+2817,paraphrase,1,0.0007,False,concept
+2818,parasocial attachment,1,0.0007,False,concept
+2819,parent-child interaction,1,0.0007,False,concept
+2820,parental engagement,1,0.0007,False,concept
+2821,participant engagement,1,0.0007,False,concept
+2822,participatory ai,1,0.0007,False,concept
+2823,participatory governance,1,0.0007,False,concept
+2824,participatory workshops,1,0.0007,False,concept
+2825,partner perceptions,1,0.0007,False,concept
+2826,pathology,1,0.0007,False,concept
+2827,patient autonomy,1,0.0007,False,concept
+2828,patient care,1,0.0007,False,concept
+2829,patient data privacy,1,0.0007,False,concept
+2830,patient data processing,1,0.0007,False,concept
+2831,patient flow optimization,1,0.0007,False,concept
+2832,patient interaction,1,0.0007,False,concept
+2833,patient overcrowding,1,0.0007,False,concept
+2834,patient personas,1,0.0007,False,concept
+2835,patient portal messages,1,0.0007,False,concept
+2836,patient prioritization,1,0.0007,False,concept
+2837,patient rights,1,0.0007,False,concept
+2838,patient simulation,1,0.0007,False,concept
+2839,patient understanding,1,0.0007,False,concept
+2840,patient-clinician communication,1,0.0007,False,concept
+2841,patient-generated health data,1,0.0007,False,concept
+2842,patient-physician interaction,1,0.0007,False,concept
+2843,patient-provider communication,1,0.0007,False,concept
+2844,pedagogical alignment,1,0.0007,False,concept
+2845,pedagogical authority,1,0.0007,False,concept
+2846,pedagogical autonomy,1,0.0007,False,concept
+2847,pedagogical coherence,1,0.0007,False,concept
+2848,pedagogical content knowledge,1,0.0007,False,concept
+2849,pedagogical decision-making,1,0.0007,False,concept
+2850,pedagogical disciplines,1,0.0007,False,concept
+2851,pedagogical feedback,1,0.0007,False,concept
+2852,pedagogical judgment,1,0.0007,False,concept
+2853,pedagogical knowledge,1,0.0007,False,concept
+2854,pedagogical reflection,1,0.0007,False,concept
+2855,pedagogical reform,1,0.0007,False,concept
+2856,pedagogical role,1,0.0007,False,concept
+2857,pedagogical support,1,0.0007,False,concept
+2858,pediatric infection,1,0.0007,False,concept
+2859,pediatric orthopedics,1,0.0007,False,concept
+2860,peer assessment,1,0.0007,False,concept
+2861,peer critique,1,0.0007,False,concept
+2862,peer practice,1,0.0007,False,concept
+2863,peer reviewers,1,0.0007,False,concept
+2864,peer roles,1,0.0007,False,concept
+2865,peer-led learning,1,0.0007,False,concept
+2866,people-oriented education,1,0.0007,False,concept
+2867,perceived affordances,1,0.0007,False,concept
+2868,perceived control,1,0.0007,False,concept
+2869,perceived controllability,1,0.0007,False,concept
+2870,perceived cost,1,0.0007,False,concept
+2871,perceived ease of use,1,0.0007,False,concept
+2872,perceived educational value,1,0.0007,False,concept
+2873,perceived effort,1,0.0007,False,concept
+2874,perceived enjoyment,1,0.0007,False,concept
+2875,perceived fairness,1,0.0007,False,concept
+2876,perceived novelty,1,0.0007,False,concept
+2877,perceived responsiveness,1,0.0007,False,concept
+2878,perceived understanding,1,0.0007,False,concept
+2879,perceived usability,1,0.0007,False,concept
+2880,perceived usefulness and ease of use,1,0.0007,False,concept
+2881,perceived usefulness of ai,1,0.0007,False,concept
+2882,perceived value,1,0.0007,False,concept
+2883,perceptions of learning,1,0.0007,False,concept
+2884,performance anxiety,1,0.0007,False,concept
+2885,performance measurement systems,1,0.0007,False,concept
+2886,performance phase,1,0.0007,False,concept
+2887,performance-based assessment,1,0.0007,False,concept
+2888,perioperative care,1,0.0007,False,concept
+2889,peripheral universities,1,0.0007,False,concept
+2890,perplexity,1,0.0007,False,concept
+2891,personal health data,1,0.0007,False,concept
+2892,personal health management,1,0.0007,False,concept
+2893,personal interests,1,0.0007,False,concept
+2894,personalized career guidance,1,0.0007,False,concept
+2895,personalized coaching,1,0.0007,False,concept
+2896,personalized healthcare,1,0.0007,False,concept
+2897,personalized learning paths,1,0.0007,False,concept
+2898,personalized medicine,1,0.0007,False,concept
+2899,personalized reading,1,0.0007,False,concept
+2900,personalized treatment,1,0.0007,False,concept
+2901,personalized treatment planning,1,0.0007,False,concept
+2902,perspective shift,1,0.0007,False,concept
+2903,persuasion,1,0.0007,False,concept
+2904,pharmacy automation,1,0.0007,False,concept
+2905,phishing simulation,1,0.0007,False,concept
+2906,photorefractive keratectomy,1,0.0007,False,concept
+2907,physiatrists,1,0.0007,False,concept
+2908,physical activity planning,1,0.0007,False,concept
+2909,physical education,1,0.0007,False,concept
+2910,physical education teacher training,1,0.0007,False,concept
+2911,physical education teaching,1,0.0007,False,concept
+2912,physical inactivity,1,0.0007,False,concept
+2913,physician assistants,1,0.0007,False,concept
+2914,physician supervision,1,0.0007,False,concept
+2915,physicians,1,0.0007,False,concept
+2916,physiological adaptation,1,0.0007,False,concept
+2917,piazza,1,0.0007,False,concept
+2918,picture books,1,0.0007,False,concept
+2919,picture description,1,0.0007,False,concept
+2920,pituitary apoplexy,1,0.0007,False,concept
+2921,place-based design,1,0.0007,False,concept
+2922,place-based education,1,0.0007,False,concept
+2923,plagiarism risk,1,0.0007,False,concept
+2924,plastic packaging,1,0.0007,False,concept
+2925,platform design,1,0.0007,False,concept
+2926,player modeling,1,0.0007,False,concept
+2927,playful learning,1,0.0007,False,concept
+2928,poetry,1,0.0007,False,concept
+2929,politeness,1,0.0007,False,concept
+2930,political science education,1,0.0007,False,concept
+2931,positioning,1,0.0007,False,concept
+2932,positive interdependence,1,0.0007,False,concept
+2933,positron emission tomography,1,0.0007,False,concept
+2934,possible selves,1,0.0007,False,concept
+2935,post-deployment monitoring,1,0.0007,False,concept
+2936,post-editing,1,0.0007,False,concept
+2937,post-method pedagogy,1,0.0007,False,concept
+2938,post-primary education,1,0.0007,False,concept
+2939,postdigital,1,0.0007,False,concept
+2940,postdigital pedagogy,1,0.0007,False,concept
+2941,postphenomenology,1,0.0007,False,concept
+2942,practical skills training,1,0.0007,False,concept
+2943,practical wisdom,1,0.0007,False,concept
+2944,practitioner role,1,0.0007,False,concept
+2945,pragmatics,1,0.0007,False,concept
+2946,pre-production,1,0.0007,False,concept
+2947,pre-service biology teachers,1,0.0007,False,concept
+2948,pre-trained language models,1,0.0007,False,concept
+2949,precision oncology,1,0.0007,False,concept
+2950,preconceptions,1,0.0007,False,concept
+2951,prediction model,1,0.0007,False,concept
+2952,predictive modeling,1,0.0007,False,concept
+2953,preference heterogeneity,1,0.0007,False,concept
+2954,prefrontal cortex,1,0.0007,False,concept
+2955,preliminary design,1,0.0007,False,concept
+2956,premature convergence,1,0.0007,False,concept
+2957,preschool and primary education,1,0.0007,False,concept
+2958,preschool children,1,0.0007,False,concept
+2959,prescription generation,1,0.0007,False,concept
+2960,preventive child health care,1,0.0007,False,concept
+2961,primary care,1,0.0007,False,concept
+2962,primary ciliary dyskinesia,1,0.0007,False,concept
+2963,primary teacher education,1,0.0007,False,concept
+2964,prior domain knowledge,1,0.0007,False,concept
+2965,prior knowledge,1,0.0007,False,concept
+2966,privacy and transparency,1,0.0007,False,concept
+2967,privacy boundaries,1,0.0007,False,concept
+2968,privacy by design,1,0.0007,False,concept
+2969,privacy concerns,1,0.0007,False,concept
+2970,privacy constraints,1,0.0007,False,concept
+2971,privacy-performance trade-off,1,0.0007,False,concept
+2972,private hospitals,1,0.0007,False,concept
+2973,probability sampling,1,0.0007,False,concept
+2974,problem decomposition,1,0.0007,False,concept
+2975,problem exploration,1,0.0007,False,concept
+2976,problem formulation,1,0.0007,False,concept
+2977,problem redefinition,1,0.0007,False,concept
+2978,problem reformulation,1,0.0007,False,concept
+2979,problem-solving phases,1,0.0007,False,concept
+2980,problem-solving skills,1,0.0007,False,concept
+2981,procedural competence,1,0.0007,False,concept
+2982,process documentation,1,0.0007,False,concept
+2983,process evaluation,1,0.0007,False,concept
+2984,process mining,1,0.0007,False,concept
+2985,process transparency,1,0.0007,False,concept
+2986,process writing,1,0.0007,False,concept
+2987,process-based assessment,1,0.0007,False,concept
+2988,process-oriented learning,1,0.0007,False,concept
+2989,process-oriented writing,1,0.0007,False,concept
+2990,product data management,1,0.0007,False,concept
+2991,product design education,1,0.0007,False,concept
+2992,product development,1,0.0007,False,concept
+2993,product development process,1,0.0007,False,concept
+2994,product evaluation,1,0.0007,False,concept
+2995,product ideation,1,0.0007,False,concept
+2996,production-oriented approach,1,0.0007,False,concept
+2997,professional agency,1,0.0007,False,concept
+2998,professional communication,1,0.0007,False,concept
+2999,professional credentials,1,0.0007,False,concept
+3000,professional digital competence,1,0.0007,False,concept
+3001,professional education,1,0.0007,False,concept
+3002,professional ethics,1,0.0007,False,concept
+3003,professional expertise,1,0.0007,False,concept
+3004,professional foreign language teaching,1,0.0007,False,concept
+3005,professional oversight,1,0.0007,False,concept
+3006,professional practice preparation,1,0.0007,False,concept
+3007,professional reputation,1,0.0007,False,concept
+3008,professional responsibility,1,0.0007,False,concept
+3009,program evaluation,1,0.0007,False,concept
+3010,programming assistance,1,0.0007,False,concept
+3011,programming competition,1,0.0007,False,concept
+3012,programming instruction,1,0.0007,False,concept
+3013,programming knowledge,1,0.0007,False,concept
+3014,programming languages,1,0.0007,False,concept
+3015,project documentation,1,0.0007,False,concept
+3016,project management,1,0.0007,False,concept
+3017,project management education,1,0.0007,False,concept
+3018,projection,1,0.0007,False,concept
+3019,prompt construction,1,0.0007,False,concept
+3020,prompt evaluation,1,0.0007,False,concept
+3021,prompt fine-tuning,1,0.0007,False,concept
+3022,prompt generation,1,0.0007,False,concept
+3023,prompt management,1,0.0007,False,concept
+3024,prompt quality,1,0.0007,False,concept
+3025,prompt writing,1,0.0007,False,concept
+3026,pronunciation correction,1,0.0007,False,concept
+3027,pronunciation feedback,1,0.0007,False,concept
+3028,prostate cancer,1,0.0007,False,concept
+3029,protective buffering,1,0.0007,False,concept
+3030,protein estimation,1,0.0007,False,concept
+3031,prototype,1,0.0007,False,concept
+3032,proxy agency,1,0.0007,False,concept
+3033,psychiatric diagnosis,1,0.0007,False,concept
+3034,psychological change,1,0.0007,False,concept
+3035,psychological distress,1,0.0007,False,concept
+3036,psychological empowerment,1,0.0007,False,concept
+3037,psychological needs,1,0.0007,False,concept
+3038,psychological outcomes,1,0.0007,False,concept
+3039,psychological symptoms,1,0.0007,False,concept
+3040,psychology students,1,0.0007,False,concept
+3041,psychometric assessment,1,0.0007,False,concept
+3042,psychometric properties,1,0.0007,False,concept
+3043,psychometric reliability,1,0.0007,False,concept
+3044,psychometric validity,1,0.0007,False,concept
+3045,psychopathology classification,1,0.0007,False,concept
+3046,public engagement with science,1,0.0007,False,concept
+3047,public hospitals,1,0.0007,False,concept
+3048,public libraries,1,0.0007,False,concept
+3049,public management education,1,0.0007,False,concept
+3050,public perception,1,0.0007,False,concept
+3051,public perception of ai,1,0.0007,False,concept
+3052,python code generation,1,0.0007,False,concept
+3053,python programming,1,0.0007,False,concept
+3054,python programming course,1,0.0007,False,concept
+3055,q&a system,1,0.0007,False,concept
+3056,qiskit,1,0.0007,False,concept
+3057,quality function deployment,1,0.0007,False,concept
+3058,quality of life,1,0.0007,False,concept
+3059,quantum circuit learning,1,0.0007,False,concept
+3060,quantum computing education,1,0.0007,False,concept
+3061,quantum model,1,0.0007,False,concept
+3062,query formulation,1,0.0007,False,concept
+3063,question answering,1,0.0007,False,concept
+3064,question generation,1,0.0007,False,concept
+3065,quran memorization,1,0.0007,False,concept
+3066,qwen,1,0.0007,False,concept
+3067,r package,1,0.0007,False,concept
+3068,racialized students,1,0.0007,False,concept
+3069,raciolinguistics,1,0.0007,False,concept
+3070,radical innovation,1,0.0007,False,concept
+3071,radiographic interpretation,1,0.0007,False,concept
+3072,radiology education,1,0.0007,False,concept
+3073,radiology information systems,1,0.0007,False,concept
+3074,radiology reporting,1,0.0007,False,concept
+3075,radiology residents,1,0.0007,False,concept
+3076,random biopsy,1,0.0007,False,concept
+3077,random walks,1,0.0007,False,concept
+3078,randomized controlled trials,1,0.0007,False,concept
+3079,rare disease diagnosis,1,0.0007,False,concept
+3080,rare diseases,1,0.0007,False,concept
+3081,reading,1,0.0007,False,concept
+3082,reading comprehension assessment,1,0.0007,False,concept
+3083,reading strategies,1,0.0007,False,concept
+3084,real-time character animation,1,0.0007,False,concept
+3085,real-world applications,1,0.0007,False,concept
+3086,real-world data integration,1,0.0007,False,concept
+3087,reasoning llms,1,0.0007,False,concept
+3088,reasoning models,1,0.0007,False,concept
+3089,reasoning transparency,1,0.0007,False,concept
+3090,reddit discussions,1,0.0007,False,concept
+3091,rednote,1,0.0007,False,concept
+3092,reference quality,1,0.0007,False,concept
+3093,reflection prompts,1,0.0007,False,concept
+3094,reflection-in-action,1,0.0007,False,concept
+3095,reflective writing,1,0.0007,False,concept
+3096,reflexive writing,1,0.0007,False,concept
+3097,refugees,1,0.0007,False,concept
+3098,regional identity,1,0.0007,False,concept
+3099,register,1,0.0007,False,concept
+3100,registered dietitians,1,0.0007,False,concept
+3101,regulatory challenges,1,0.0007,False,concept
+3102,regulatory compliance,1,0.0007,False,concept
+3103,regulatory process,1,0.0007,False,concept
+3104,rehabilitation,1,0.0007,False,concept
+3105,rehabilitation medicine,1,0.0007,False,concept
+3106,rehearsal rooms,1,0.0007,False,concept
+3107,reinforcement learning fine-tuning,1,0.0007,False,concept
+3108,relational agency,1,0.0007,False,concept
+3109,relational learning,1,0.0007,False,concept
+3110,relational roles,1,0.0007,False,concept
+3111,relationship-centered care,1,0.0007,False,concept
+3112,religious education,1,0.0007,False,concept
+3113,remote care,1,0.0007,False,concept
+3114,remote patient monitoring,1,0.0007,False,concept
+3115,rent calculation,1,0.0007,False,concept
+3116,repair sequences,1,0.0007,False,concept
+3117,repetition,1,0.0007,False,concept
+3118,replication study,1,0.0007,False,concept
+3119,reporting checklist,1,0.0007,False,concept
+3120,reporting completeness,1,0.0007,False,concept
+3121,reporting guidelines,1,0.0007,False,concept
+3122,reporting quality,1,0.0007,False,concept
+3123,reproductive health,1,0.0007,False,concept
+3124,requirements engineering framework,1,0.0007,False,concept
+3125,research agenda,1,0.0007,False,concept
+3126,research anxiety,1,0.0007,False,concept
+3127,research assignments,1,0.0007,False,concept
+3128,research assistants,1,0.0007,False,concept
+3129,research authorship,1,0.0007,False,concept
+3130,research collaboration networks,1,0.0007,False,concept
+3131,research design,1,0.0007,False,concept
+3132,research design decisions,1,0.0007,False,concept
+3133,research equity,1,0.0007,False,concept
+3134,research evaluation,1,0.0007,False,concept
+3135,research experience,1,0.0007,False,concept
+3136,research governance,1,0.0007,False,concept
+3137,research hotspots,1,0.0007,False,concept
+3138,research paper writing,1,0.0007,False,concept
+3139,research posters,1,0.0007,False,concept
+3140,research reporting,1,0.0007,False,concept
+3141,research students,1,0.0007,False,concept
+3142,research support systems,1,0.0007,False,concept
+3143,research through design,1,0.0007,False,concept
+3144,research training,1,0.0007,False,concept
+3145,researcher identity,1,0.0007,False,concept
+3146,resistance to ai,1,0.0007,False,concept
+3147,resistance to change,1,0.0007,False,concept
+3148,resource competition,1,0.0007,False,concept
+3149,resource constraints,1,0.0007,False,concept
+3150,response-ability,1,0.0007,False,concept
+3151,responsibility,1,0.0007,False,concept
+3152,responsible ai governance,1,0.0007,False,concept
+3153,responsible technology adoption,1,0.0007,False,concept
+3154,responsible technology use,1,0.0007,False,concept
+3155,rest's four-component model,1,0.0007,False,concept
+3156,review generation,1,0.0007,False,concept
+3157,review quality,1,0.0007,False,concept
+3158,reviewer bias,1,0.0007,False,concept
+3159,reviewer guidelines,1,0.0007,False,concept
+3160,rework reduction,1,0.0007,False,concept
+3161,rhetorical practice,1,0.0007,False,concept
+3162,rhetorical strategies,1,0.0007,False,concept
+3163,rhetorical structure,1,0.0007,False,concept
+3164,rheumatology diagnosis,1,0.0007,False,concept
+3165,risk management,1,0.0007,False,concept
+3166,risk mitigation,1,0.0007,False,concept
+3167,risk prioritization,1,0.0007,False,concept
+3168,robot-assisted radical prostatectomy,1,0.0007,False,concept
+3169,robotic surgery,1,0.0007,False,concept
+3170,robotics,1,0.0007,False,concept
+3171,roland barthes,1,0.0007,False,concept
+3172,role adaptation,1,0.0007,False,concept
+3173,role boundaries,1,0.0007,False,concept
+3174,role design,1,0.0007,False,concept
+3175,role negotiation,1,0.0007,False,concept
+3176,role rotation,1,0.0007,False,concept
+3177,role-playing games,1,0.0007,False,concept
+3178,rubric development,1,0.0007,False,concept
+3179,rubric-based assessment,1,0.0007,False,concept
+3180,rule-based ai,1,0.0007,False,concept
+3181,rules,1,0.0007,False,concept
+3182,safety design,1,0.0007,False,concept
+3183,sam model,1,0.0007,False,concept
+3184,sampling temperature,1,0.0007,False,concept
+3185,satisfiability modulo theories,1,0.0007,False,concept
+3186,saturation,1,0.0007,False,concept
+3187,saudi university students,1,0.0007,False,concept
+3188,saudi vision 2030,1,0.0007,False,concept
+3189,scalable assessment,1,0.0007,False,concept
+3190,scale validity,1,0.0007,False,concept
+3191,scanning,1,0.0007,False,concept
+3192,scenario management,1,0.0007,False,concept
+3193,schema theory,1,0.0007,False,concept
+3194,schizophrenia,1,0.0007,False,concept
+3195,scholar-practitioners,1,0.0007,False,concept
+3196,school decision-making,1,0.0007,False,concept
+3197,school improvement,1,0.0007,False,concept
+3198,school improvement teams,1,0.0007,False,concept
+3199,school leadership,1,0.0007,False,concept
+3200,school principals,1,0.0007,False,concept
+3201,school support,1,0.0007,False,concept
+3202,school-community partnership,1,0.0007,False,concept
+3203,science communication,1,0.0007,False,concept
+3204,science fiction narrative,1,0.0007,False,concept
+3205,science of learning,1,0.0007,False,concept
+3206,scientific authorship,1,0.0007,False,concept
+3207,scientific concept understanding,1,0.0007,False,concept
+3208,scientific creativity,1,0.0007,False,concept
+3209,scientific observation,1,0.0007,False,concept
+3210,scientific problem solving,1,0.0007,False,concept
+3211,scientific review,1,0.0007,False,concept
+3212,scientific thinking,1,0.0007,False,concept
+3213,scientific visualization,1,0.0007,False,concept
+3214,scispace,1,0.0007,False,concept
+3215,scoring reliability,1,0.0007,False,concept
+3216,scoring validity,1,0.0007,False,concept
+3217,screen readers,1,0.0007,False,concept
+3218,screenwriting,1,0.0007,False,concept
+3219,second language academic writing,1,0.0007,False,concept
+3220,second language reading,1,0.0007,False,concept
+3221,secondary analysis,1,0.0007,False,concept
+3222,secondary stakeholders,1,0.0007,False,concept
+3223,self-assessment,1,0.0007,False,concept
+3224,self-confidence,1,0.0007,False,concept
+3225,self-education,1,0.0007,False,concept
+3226,self-evolving systems,1,0.0007,False,concept
+3227,self-experimentation,1,0.0007,False,concept
+3228,self-expression,1,0.0007,False,concept
+3229,self-learning,1,0.0007,False,concept
+3230,self-perception,1,0.0007,False,concept
+3231,self-policing,1,0.0007,False,concept
+3232,self-rated confidence,1,0.0007,False,concept
+3233,self-regulated strategy development,1,0.0007,False,concept
+3234,self-supervised learning,1,0.0007,False,concept
+3235,self-triage,1,0.0007,False,concept
+3236,selfishness,1,0.0007,False,concept
+3237,semantic annotation,1,0.0007,False,concept
+3238,semantic divergence,1,0.0007,False,concept
+3239,semantic diversity,1,0.0007,False,concept
+3240,semantic field,1,0.0007,False,concept
+3241,semantic search,1,0.0007,False,concept
+3242,semantic similarity,1,0.0007,False,concept
+3243,semantic understanding,1,0.0007,False,concept
+3244,semi-structured decision making,1,0.0007,False,concept
+3245,semi-structured interviews,1,0.0007,False,concept
+3246,semiotic criticism,1,0.0007,False,concept
+3247,sense of agency,1,0.0007,False,concept
+3248,sense of belonging,1,0.0007,False,concept
+3249,sense of ownership,1,0.0007,False,concept
+3250,sensitive topics,1,0.0007,False,concept
+3251,sentiment,1,0.0007,False,concept
+3252,sentiment classification,1,0.0007,False,concept
+3253,sequence diagrams,1,0.0007,False,concept
+3254,serendipitous discovery,1,0.0007,False,concept
+3255,service recovery,1,0.0007,False,concept
+3256,sexual and reproductive health education,1,0.0007,False,concept
+3257,seymour papert,1,0.0007,False,concept
+3258,sglt2 inhibitors,1,0.0007,False,concept
+3259,shared agency,1,0.0007,False,concept
+3260,shared purpose,1,0.0007,False,concept
+3261,shiny app,1,0.0007,False,concept
+3262,side-channel analysis,1,0.0007,False,concept
+3263,signaling theory,1,0.0007,False,concept
+3264,significant learning,1,0.0007,False,concept
+3265,similarity,1,0.0007,False,concept
+3266,similarity check,1,0.0007,False,concept
+3267,simulation-based medical education,1,0.0007,False,concept
+3268,situated knowledge,1,0.0007,False,concept
+3269,situational interest,1,0.0007,False,concept
+3270,situational judgment tests,1,0.0007,False,concept
+3271,six thinking hats,1,0.0007,False,concept
+3272,skill acquisition,1,0.0007,False,concept
+3273,skill practice,1,0.0007,False,concept
+3274,skin conductance,1,0.0007,False,concept
+3275,skin tone bias,1,0.0007,False,concept
+3276,sleep health,1,0.0007,False,concept
+3277,sleep medicine,1,0.0007,False,concept
+3278,slit-lamp images,1,0.0007,False,concept
+3279,small and medium-sized enterprises,1,0.0007,False,concept
+3280,small business,1,0.0007,False,concept
+3281,small datasets,1,0.0007,False,concept
+3282,small group projects,1,0.0007,False,concept
+3283,small incision lenticule extraction,1,0.0007,False,concept
+3284,small language models,1,0.0007,False,concept
+3285,smart learning systems,1,0.0007,False,concept
+3286,smart textiles,1,0.0007,False,concept
+3287,smartphone-based diagnostics,1,0.0007,False,concept
+3288,social anxiety,1,0.0007,False,concept
+3289,social cohesion,1,0.0007,False,concept
+3290,social comparison,1,0.0007,False,concept
+3291,social computing,1,0.0007,False,concept
+3292,social context of education,1,0.0007,False,concept
+3293,social data,1,0.0007,False,concept
+3294,social identity theory,1,0.0007,False,concept
+3295,social interaction,1,0.0007,False,concept
+3296,social interdependence theory,1,0.0007,False,concept
+3297,social loafing,1,0.0007,False,concept
+3298,social media,1,0.0007,False,concept
+3299,social media discourse,1,0.0007,False,concept
+3300,social media sentiment,1,0.0007,False,concept
+3301,social network analysis,1,0.0007,False,concept
+3302,social network sites,1,0.0007,False,concept
+3303,social presence theory,1,0.0007,False,concept
+3304,social pressure,1,0.0007,False,concept
+3305,social problem solving,1,0.0007,False,concept
+3306,social referents,1,0.0007,False,concept
+3307,social robots,1,0.0007,False,concept
+3308,social science research practice,1,0.0007,False,concept
+3309,social-emotional learning,1,0.0007,False,concept
+3310,socio-technical framework,1,0.0007,False,concept
+3311,socio-technical innovation,1,0.0007,False,concept
+3312,socio-technical integration,1,0.0007,False,concept
+3313,socio-technical systems theory,1,0.0007,False,concept
+3314,socioeconomic inequality in education,1,0.0007,False,concept
+3315,socioemotional skills,1,0.0007,False,concept
+3316,sociomaterial perspective,1,0.0007,False,concept
+3317,sociotechnical practices,1,0.0007,False,concept
+3318,socratic dialogue,1,0.0007,False,concept
+3319,socratic tutoring,1,0.0007,False,concept
+3320,soft skills,1,0.0007,False,concept
+3321,software architecture,1,0.0007,False,concept
+3322,software as a medical device,1,0.0007,False,concept
+3323,software development kit,1,0.0007,False,concept
+3324,software development tools,1,0.0007,False,concept
+3325,software testing,1,0.0007,False,concept
+3326,solution diversity,1,0.0007,False,concept
+3327,solution space,1,0.0007,False,concept
+3328,solution verification,1,0.0007,False,concept
+3329,soundwalks,1,0.0007,False,concept
+3330,source effects,1,0.0007,False,concept
+3331,source evaluation,1,0.0007,False,concept
+3332,source grounding,1,0.0007,False,concept
+3333,source use,1,0.0007,False,concept
+3334,south-east nigeria,1,0.0007,False,concept
+3335,southeast asia,1,0.0007,False,concept
+3336,speaker intention,1,0.0007,False,concept
+3337,speaking assessment,1,0.0007,False,concept
+3338,speaking confidence,1,0.0007,False,concept
+3339,speaking practice,1,0.0007,False,concept
+3340,speaking skills,1,0.0007,False,concept
+3341,special educational needs,1,0.0007,False,concept
+3342,special schools,1,0.0007,False,concept
+3343,speech assessment,1,0.0007,False,concept
+3344,speech fluency,1,0.0007,False,concept
+3345,speech technology,1,0.0007,False,concept
+3346,speech-to-text,1,0.0007,False,concept
+3347,spss,1,0.0007,False,concept
+3348,stakeholder agency,1,0.0007,False,concept
+3349,stakeholder communication,1,0.0007,False,concept
+3350,stakeholder engagement,1,0.0007,False,concept
+3351,state transitions,1,0.0007,False,concept
+3352,statistical power,1,0.0007,False,concept
+3353,statistics education,1,0.0007,False,concept
+3354,stem fields,1,0.0007,False,concept
+3355,stem learning,1,0.0007,False,concept
+3356,stepping-stone model,1,0.0007,False,concept
+3357,stereotypes,1,0.0007,False,concept
+3358,story creation,1,0.0007,False,concept
+3359,story writing,1,0.0007,False,concept
+3360,strategic adaptation,1,0.0007,False,concept
+3361,strategic control,1,0.0007,False,concept
+3362,strategic decision-making,1,0.0007,False,concept
+3363,strategic guidance,1,0.0007,False,concept
+3364,strategic intent,1,0.0007,False,concept
+3365,strategic judgment,1,0.0007,False,concept
+3366,strategic planning,1,0.0007,False,concept
+3367,structural accountability,1,0.0007,False,concept
+3368,structural recognition,1,0.0007,False,concept
+3369,structural topic modeling,1,0.0007,False,concept
+3370,structured data extraction,1,0.0007,False,concept
+3371,structured learning,1,0.0007,False,concept
+3372,student achievement levels,1,0.0007,False,concept
+3373,student activity monitoring,1,0.0007,False,concept
+3374,student authorship,1,0.0007,False,concept
+3375,student cognition,1,0.0007,False,concept
+3376,student competencies,1,0.0007,False,concept
+3377,student data protection,1,0.0007,False,concept
+3378,student decision factors,1,0.0007,False,concept
+3379,student decision-making,1,0.0007,False,concept
+3380,student development,1,0.0007,False,concept
+3381,student emotions,1,0.0007,False,concept
+3382,student expectations,1,0.0007,False,concept
+3383,student help-seeking,1,0.0007,False,concept
+3384,student identity development,1,0.0007,False,concept
+3385,student imagination,1,0.0007,False,concept
+3386,student intention,1,0.0007,False,concept
+3387,student knowledge mastery,1,0.0007,False,concept
+3388,student learning,1,0.0007,False,concept
+3389,student learning experience,1,0.0007,False,concept
+3390,student learning needs,1,0.0007,False,concept
+3391,student mental health,1,0.0007,False,concept
+3392,student misconceptions,1,0.0007,False,concept
+3393,student modeling,1,0.0007,False,concept
+3394,student partnership,1,0.0007,False,concept
+3395,student perceptions of feedback,1,0.0007,False,concept
+3396,student performance differences,1,0.0007,False,concept
+3397,student privacy,1,0.0007,False,concept
+3398,student productivity,1,0.0007,False,concept
+3399,student profile,1,0.0007,False,concept
+3400,student reasoning,1,0.0007,False,concept
+3401,student recruitment and retention,1,0.0007,False,concept
+3402,student reliance on ai,1,0.0007,False,concept
+3403,student response,1,0.0007,False,concept
+3404,student retention,1,0.0007,False,concept
+3405,student role,1,0.0007,False,concept
+3406,student subjectivity,1,0.0007,False,concept
+3407,student success,1,0.0007,False,concept
+3408,student teams,1,0.0007,False,concept
+3409,student thinking processes,1,0.0007,False,concept
+3410,student vulnerability,1,0.0007,False,concept
+3411,student workload,1,0.0007,False,concept
+3412,student writing feedback,1,0.0007,False,concept
+3413,student written responses,1,0.0007,False,concept
+3414,student-centered learning,1,0.0007,False,concept
+3415,student-student interaction,1,0.0007,False,concept
+3416,student-teacher interaction,1,0.0007,False,concept
+3417,students as partners,1,0.0007,False,concept
+3418,studio practice,1,0.0007,False,concept
+3419,studio-based learning,1,0.0007,False,concept
+3420,sub-saharan africa,1,0.0007,False,concept
+3421,subjectivity,1,0.0007,False,concept
+3422,sudoku,1,0.0007,False,concept
+3423,support needs,1,0.0007,False,concept
+3424,surgeon decision-making,1,0.0007,False,concept
+3425,surgical decision-making,1,0.0007,False,concept
+3426,surgical performance assessment,1,0.0007,False,concept
+3427,surgical planning,1,0.0007,False,concept
+3428,survey data interpretation,1,0.0007,False,concept
+3429,sustainability awareness,1,0.0007,False,concept
+3430,sustainability literacy,1,0.0007,False,concept
+3431,sustainable decision-making,1,0.0007,False,concept
+3432,sustainable development,1,0.0007,False,concept
+3433,sustainable development goals,1,0.0007,False,concept
+3434,sustainable entrepreneurship,1,0.0007,False,concept
+3435,swarm intelligence,1,0.0007,False,concept
+3436,swebok,1,0.0007,False,concept
+3437,swot analysis,1,0.0007,False,concept
+3438,syllabus design,1,0.0007,False,concept
+3439,symbiosis theory,1,0.0007,False,concept
+3440,symbiotic intelligence,1,0.0007,False,concept
+3441,symptom analysis,1,0.0007,False,concept
+3442,symptom reporting,1,0.0007,False,concept
+3443,synapse models,1,0.0007,False,concept
+3444,synchronous collaboration,1,0.0007,False,concept
+3445,syndrome differentiation,1,0.0007,False,concept
+3446,synergetics,1,0.0007,False,concept
+3447,synthetic data,1,0.0007,False,concept
+3448,synthetic images,1,0.0007,False,concept
+3449,system 2 thinking,1,0.0007,False,concept
+3450,system design,1,0.0007,False,concept
+3451,system design framework,1,0.0007,False,concept
+3452,system usability scale,1,0.0007,False,concept
+3453,tacit knowledge,1,0.0007,False,concept
+3454,tahfidz,1,0.0007,False,concept
+3455,taiwan higher education,1,0.0007,False,concept
+3456,tangible interaction,1,0.0007,False,concept
+3457,targeted biopsy,1,0.0007,False,concept
+3458,task automation,1,0.0007,False,concept
+3459,task complexity,1,0.0007,False,concept
+3460,task constraints,1,0.0007,False,concept
+3461,task crafting,1,0.0007,False,concept
+3462,task framing,1,0.0007,False,concept
+3463,task orchestration,1,0.0007,False,concept
+3464,task planning,1,0.0007,False,concept
+3465,task success rate,1,0.0007,False,concept
+3466,task-based assessment,1,0.0007,False,concept
+3467,task-based language teaching,1,0.0007,False,concept
+3468,task-oriented dialogue,1,0.0007,False,concept
+3469,task-technology fit,1,0.0007,False,concept
+3470,taste,1,0.0007,False,concept
+3471,taxonomy (general classification scheme),1,0.0007,False,concept
+3472,teacher ai competence,1,0.0007,False,concept
+3473,teacher anxiety,1,0.0007,False,concept
+3474,teacher as facilitator,1,0.0007,False,concept
+3475,teacher attitudes toward technology,1,0.0007,False,concept
+3476,teacher authority,1,0.0007,False,concept
+3477,teacher autonomy,1,0.0007,False,concept
+3478,teacher capacity building,1,0.0007,False,concept
+3479,teacher confidence,1,0.0007,False,concept
+3480,teacher creativity,1,0.0007,False,concept
+3481,teacher educators,1,0.0007,False,concept
+3482,teacher emotions,1,0.0007,False,concept
+3483,teacher engagement,1,0.0007,False,concept
+3484,teacher evaluation,1,0.0007,False,concept
+3485,teacher experiences,1,0.0007,False,concept
+3486,teacher judgment,1,0.0007,False,concept
+3487,teacher knowledge assessment,1,0.0007,False,concept
+3488,teacher leadership,1,0.0007,False,concept
+3489,teacher learning communities,1,0.0007,False,concept
+3490,teacher orchestration,1,0.0007,False,concept
+3491,teacher participation,1,0.0007,False,concept
+3492,teacher preparation,1,0.0007,False,concept
+3493,teacher professional judgment,1,0.0007,False,concept
+3494,teacher professionalism,1,0.0007,False,concept
+3495,teacher self-directed learning,1,0.0007,False,concept
+3496,teacher support,1,0.0007,False,concept
+3497,teacher teaching practices,1,0.0007,False,concept
+3498,teacher training in ai,1,0.0007,False,concept
+3499,teacher well-being,1,0.0007,False,concept
+3500,teaching effectiveness,1,0.0007,False,concept
+3501,teaching efficiency,1,0.0007,False,concept
+3502,teaching evaluation,1,0.0007,False,concept
+3503,teaching materials,1,0.0007,False,concept
+3504,teaching presence,1,0.0007,False,concept
+3505,teaching strategy optimization,1,0.0007,False,concept
+3506,teaching support,1,0.0007,False,concept
+3507,team coaching,1,0.0007,False,concept
+3508,team collaboration,1,0.0007,False,concept
+3509,team composition,1,0.0007,False,concept
+3510,team coordination,1,0.0007,False,concept
+3511,team dynamics,1,0.0007,False,concept
+3512,team-based learning,1,0.0007,False,concept
+3513,teamwork,1,0.0007,False,concept
+3514,technical debt,1,0.0007,False,concept
+3515,technical evaluation,1,0.0007,False,concept
+3516,technological determinism,1,0.0007,False,concept
+3517,technological infrastructure,1,0.0007,False,concept
+3518,technological literacy,1,0.0007,False,concept
+3519,technological mediation,1,0.0007,False,concept
+3520,technological pedagogical content knowledge,1,0.0007,False,concept
+3521,technological unemployment,1,0.0007,False,concept
+3522,technology adoption in education,1,0.0007,False,concept
+3523,technology adoption model,1,0.0007,False,concept
+3524,technology affordances,1,0.0007,False,concept
+3525,technology appropriation,1,0.0007,False,concept
+3526,technology dependence,1,0.0007,False,concept
+3527,technology expectations,1,0.0007,False,concept
+3528,technology governance,1,0.0007,False,concept
+3529,technology support,1,0.0007,False,concept
+3530,technology-mediated learning,1,0.0007,False,concept
+3531,technology-organization-environment framework,1,0.0007,False,concept
+3532,technophobia,1,0.0007,False,concept
+3533,teledermatology,1,0.0007,False,concept
+3534,telemedicine,1,0.0007,False,concept
+3535,temporal coherence,1,0.0007,False,concept
+3536,temporal trends,1,0.0007,False,concept
+3537,term extraction,1,0.0007,False,concept
+3538,tertiary students,1,0.0007,False,concept
+3539,test anxiety,1,0.0007,False,concept
+3540,test item generation,1,0.0007,False,concept
+3541,text coherence,1,0.0007,False,concept
+3542,text embeddings,1,0.0007,False,concept
+3543,text generation models,1,0.0007,False,concept
+3544,text-to-video generation,1,0.0007,False,concept
+3545,text-to-video models,1,0.0007,False,concept
+3546,textual revision,1,0.0007,False,concept
+3547,theatre of the oppressed,1,0.0007,False,concept
+3548,thematic learning,1,0.0007,False,concept
+3549,theoretical computer science,1,0.0007,False,concept
+3550,theoretical foundations,1,0.0007,False,concept
+3551,theoretical framework,1,0.0007,False,concept
+3552,theory of planned behavior,1,0.0007,False,concept
+3553,therapeutic drug monitoring,1,0.0007,False,concept
+3554,thermodynamics,1,0.0007,False,concept
+3555,thesis proposal writing,1,0.0007,False,concept
+3556,thesis topic selection,1,0.0007,False,concept
+3557,thick data,1,0.0007,False,concept
+3558,thinking skills assessment,1,0.0007,False,concept
+3559,third sector,1,0.0007,False,concept
+3560,third space,1,0.0007,False,concept
+3561,tiered teaching,1,0.0007,False,concept
+3562,time constraints,1,0.0007,False,concept
+3563,time efficiency,1,0.0007,False,concept
+3564,time pressure,1,0.0007,False,concept
+3565,time series clustering,1,0.0007,False,concept
+3566,timestamp alignment,1,0.0007,False,concept
+3567,timing diagrams,1,0.0007,False,concept
+3568,tokenization,1,0.0007,False,concept
+3569,tolerance and withdrawal,1,0.0007,False,concept
+3570,tolerance education,1,0.0007,False,concept
+3571,tool reliability,1,0.0007,False,concept
+3572,tool use,1,0.0007,False,concept
+3573,topology optimization,1,0.0007,False,concept
+3574,toulmin model,1,0.0007,False,concept
+3575,tourism communication,1,0.0007,False,concept
+3576,traditional medicine education,1,0.0007,False,concept
+3577,traditional teaching methods,1,0.0007,False,concept
+3578,training program design,1,0.0007,False,concept
+3579,training simulation,1,0.0007,False,concept
+3580,transaction cost economics,1,0.0007,False,concept
+3581,transfer effects,1,0.0007,False,concept
+3582,transfer learning,1,0.0007,False,concept
+3583,transferable skills,1,0.0007,False,concept
+3584,transformational creativity,1,0.0007,False,concept
+3585,transition systems,1,0.0007,False,concept
+3586,translation assistance,1,0.0007,False,concept
+3587,transnational education,1,0.0007,False,concept
+3588,transparency and accountability,1,0.0007,False,concept
+3589,treatment guidelines,1,0.0007,False,concept
+3590,treatment optimization,1,0.0007,False,concept
+3591,treatment planning,1,0.0007,False,concept
+3592,trend detection,1,0.0007,False,concept
+3593,triage,1,0.0007,False,concept
+3594,trial records,1,0.0007,False,concept
+3595,trigger identification,1,0.0007,False,concept
+3596,triple planetary crisis,1,0.0007,False,concept
+3597,triz,1,0.0007,False,concept
+3598,trust,1,0.0007,False,concept
+3599,trust and transparency,1,0.0007,False,concept
+3600,trust barriers,1,0.0007,False,concept
+3601,trust in ai outputs,1,0.0007,False,concept
+3602,trustworthy ai,1,0.0007,False,concept
+3603,turkey,1,0.0007,False,concept
+3604,turn-taking,1,0.0007,False,concept
+3605,tutoring,1,0.0007,False,concept
+3606,twi,1,0.0007,False,concept
+3607,two-stage model,1,0.0007,False,concept
+3608,u-shaped relationship,1,0.0007,False,concept
+3609,ubiquitous computing,1,0.0007,False,concept
+3610,ultrasonic transducers,1,0.0007,False,concept
+3611,uml diagram generation,1,0.0007,False,concept
+3612,uncanny valley,1,0.0007,False,concept
+3613,uncertainty,1,0.0007,False,concept
+3614,uncertainty detection,1,0.0007,False,concept
+3615,uncertainty estimation,1,0.0007,False,concept
+3616,uncertainty measures,1,0.0007,False,concept
+3617,uncertainty reduction,1,0.0007,False,concept
+3618,uncertainty reduction theory,1,0.0007,False,concept
+3619,uncertainty resolution,1,0.0007,False,concept
+3620,undergraduate computing students,1,0.0007,False,concept
+3621,undergraduate course design,1,0.0007,False,concept
+3622,undergraduate design education,1,0.0007,False,concept
+3623,undergraduate engineering education,1,0.0007,False,concept
+3624,undergraduate engineering students,1,0.0007,False,concept
+3625,undergraduate mathematics education,1,0.0007,False,concept
+3626,undergraduate research courses,1,0.0007,False,concept
+3627,undergraduate student projects,1,0.0007,False,concept
+3628,undergraduate teaching,1,0.0007,False,concept
+3629,underserved women,1,0.0007,False,concept
+3630,unethical behavior,1,0.0007,False,concept
+3631,unintended consequences,1,0.0007,False,concept
+3632,universities of applied sciences,1,0.0007,False,concept
+3633,university administration,1,0.0007,False,concept
+3634,university advancement,1,0.0007,False,concept
+3635,university development strategy,1,0.0007,False,concept
+3636,university general education,1,0.0007,False,concept
+3637,university governance,1,0.0007,False,concept
+3638,university lecturers,1,0.0007,False,concept
+3639,university policy,1,0.0007,False,concept
+3640,university recruitment,1,0.0007,False,concept
+3641,university-industry collaboration,1,0.0007,False,concept
+3642,unplugged activities,1,0.0007,False,concept
+3643,unstructured data,1,0.0007,False,concept
+3644,upper gastrointestinal bleeding,1,0.0007,False,concept
+3645,upstaging,1,0.0007,False,concept
+3646,usability testing,1,0.0007,False,concept
+3647,usefulness,1,0.0007,False,concept
+3648,user acceptance,1,0.0007,False,concept
+3649,user behavior,1,0.0007,False,concept
+3650,user behavior analysis,1,0.0007,False,concept
+3651,user choice,1,0.0007,False,concept
+3652,user data analysis,1,0.0007,False,concept
+3653,user data collection,1,0.0007,False,concept
+3654,user empathy,1,0.0007,False,concept
+3655,user experience design,1,0.0007,False,concept
+3656,user frustration,1,0.0007,False,concept
+3657,user heterogeneity,1,0.0007,False,concept
+3658,user interaction,1,0.0007,False,concept
+3659,user interface,1,0.0007,False,concept
+3660,user modeling,1,0.0007,False,concept
+3661,user needs,1,0.0007,False,concept
+3662,user perception,1,0.0007,False,concept
+3663,user profiles,1,0.0007,False,concept
+3664,user research,1,0.0007,False,concept
+3665,user satisfaction prediction,1,0.0007,False,concept
+3666,user testing,1,0.0007,False,concept
+3667,user trust,1,0.0007,False,concept
+3668,user-generated content,1,0.0007,False,concept
+3669,vaccine education,1,0.0007,False,concept
+3670,vagueness,1,0.0007,False,concept
+3671,value co-creation,1,0.0007,False,concept
+3672,value of information,1,0.0007,False,concept
+3673,value proposition,1,0.0007,False,concept
+3674,value-based adoption model,1,0.0007,False,concept
+3675,value-based decision making,1,0.0007,False,concept
+3676,value-sensitive design,1,0.0007,False,concept
+3677,values,1,0.0007,False,concept
+3678,variant interpretation,1,0.0007,False,concept
+3679,variational autoencoder,1,0.0007,False,concept
+3680,vark learning styles,1,0.0007,False,concept
+3681,vendor lock-in,1,0.0007,False,concept
+3682,verb morphology,1,0.0007,False,concept
+3683,verbal discourse,1,0.0007,False,concept
+3684,verbalized confidence,1,0.0007,False,concept
+3685,verifiability,1,0.0007,False,concept
+3686,verification,1,0.0007,False,concept
+3687,veterinary education,1,0.0007,False,concept
+3688,video design,1,0.0007,False,concept
+3689,vietnam,1,0.0007,False,concept
+3690,vietnamese higher education,1,0.0007,False,concept
+3691,vietnamese university students,1,0.0007,False,concept
+3692,viksit bharat 2047,1,0.0007,False,concept
+3693,virtual humans,1,0.0007,False,concept
+3694,virtual patients,1,0.0007,False,concept
+3695,virtual reality in language learning,1,0.0007,False,concept
+3696,virtual reality simulation,1,0.0007,False,concept
+3697,virtual simulation,1,0.0007,False,concept
+3698,virtual simulation environment,1,0.0007,False,concept
+3699,virtual standardized patients,1,0.0007,False,concept
+3700,virtual teaching assistants,1,0.0007,False,concept
+3701,virtual teams,1,0.0007,False,concept
+3702,virtual therapists,1,0.0007,False,concept
+3703,virtual tutors,1,0.0007,False,concept
+3704,viscosity,1,0.0007,False,concept
+3705,visual analysis,1,0.0007,False,concept
+3706,visual arts,1,0.0007,False,concept
+3707,visual arts education,1,0.0007,False,concept
+3708,visual communication,1,0.0007,False,concept
+3709,visual design education,1,0.0007,False,concept
+3710,visual development,1,0.0007,False,concept
+3711,visual hallucinations,1,0.0007,False,concept
+3712,visual language,1,0.0007,False,concept
+3713,visual logic,1,0.0007,False,concept
+3714,visual representation,1,0.0007,False,concept
+3715,visualization,1,0.0007,False,concept
+3716,visualization research,1,0.0007,False,concept
+3717,vocabulary acquisition,1,0.0007,False,concept
+3718,vocabulary development,1,0.0007,False,concept
+3719,vocabulary learning strategies,1,0.0007,False,concept
+3720,vocabulary teaching,1,0.0007,False,concept
+3721,vocational colleges,1,0.0007,False,concept
+3722,vocational education teachers,1,0.0007,False,concept
+3723,water conservation,1,0.0007,False,concept
+3724,watermarking,1,0.0007,False,concept
+3725,wearable device design,1,0.0007,False,concept
+3726,wearable devices,1,0.0007,False,concept
+3727,wearable sensors,1,0.0007,False,concept
+3728,web 3.0,1,0.0007,False,concept
+3729,web-based learning,1,0.0007,False,concept
+3730,webgl,1,0.0007,False,concept
+3731,webquest,1,0.0007,False,concept
+3732,willingness to communicate,1,0.0007,False,concept
+3733,wing model,1,0.0007,False,concept
+3734,wireframe design,1,0.0007,False,concept
+3735,wizard of oz evaluation,1,0.0007,False,concept
+3736,women in cybersecurity,1,0.0007,False,concept
+3737,work-based learning,1,0.0007,False,concept
+3738,workforce development,1,0.0007,False,concept
+3739,workforce transformation,1,0.0007,False,concept
+3740,workforce upskilling,1,0.0007,False,concept
+3741,working memory,1,0.0007,False,concept
+3742,working memory capacity,1,0.0007,False,concept
+3743,workload,1,0.0007,False,concept
+3744,workload distribution,1,0.0007,False,concept
+3745,workplace collaboration,1,0.0007,False,concept
+3746,workplace communication,1,0.0007,False,concept
+3747,workplace inclusion,1,0.0007,False,concept
+3748,workplace learning,1,0.0007,False,concept
+3749,workshop design,1,0.0007,False,concept
+3750,writing anxiety,1,0.0007,False,concept
+3751,writing as social practice,1,0.0007,False,concept
+3752,writing assignments,1,0.0007,False,concept
+3753,writing complexity,1,0.0007,False,concept
+3754,writing courses,1,0.0007,False,concept
+3755,writing effectiveness,1,0.0007,False,concept
+3756,writing efficiency,1,0.0007,False,concept
+3757,writing quality,1,0.0007,False,concept
+3758,writing scaffolding,1,0.0007,False,concept
+3759,writing strategies,1,0.0007,False,concept
+3760,writing time,1,0.0007,False,concept
+3761,written examinations,1,0.0007,False,concept
+3762,written justification,1,0.0007,False,concept
+3763,young learners,1,0.0007,False,concept
+3764,youth entrepreneurship,1,0.0007,False,concept
+3765,youtube,1,0.0007,False,concept
+3766,zero-shot prompting,1,0.0007,False,concept
+3767,zhejiang,1,0.0007,False,concept
+3768,zimbabwe higher education,1,0.0007,False,concept

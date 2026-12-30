@@ -1,0 +1,251 @@
+{
+  "package": "genaiedu",
+  "version": "1.0.0",
+  "generated_at": "2026-12-30T09:19:19+00:00",
+  "config": "config.example.yaml",
+  "seed": 42,
+  "raw": {
+    "file": "works_openalex_hai_2026-11-23.csv.gz",
+    "sha256": "2544d8e01a5139e3c8f18a02c4ef9b71520a03105ec635eab1698bfee8fcc4fe",
+    "records": 16443
+  },
+  "screening": {
+    "stages": [
+      {
+        "stage": "year_window",
+        "n_in": 16443,
+        "n_out": 15517,
+        "n_excluded": 926
+      },
+      {
+        "stage": "genai_x_education",
+        "n_in": 15517,
+        "n_out": 1517,
+        "n_excluded": 14000
+      },
+      {
+        "stage": "document_type",
+        "n_in": 1517,
+        "n_out": 1424,
+        "n_excluded": 93
+      }
+    ],
+    "duplicates_removed": 20,
+    "final_corpus": 1404
+  },
+  "corpus": {
+    "n_papers": 1404,
+    "by_year": {
+      "2023": 49,
+      "2024": 143,
+      "2025": 366,
+      "2026": 846
+    },
+    "by_type": {
+      "article": 798,
+      "conference-paper": 320,
+      "preprint": 156,
+      "review": 66,
+      "book-chapter": 64
+    },
+    "n_venues": 740
+  },
+  "keywords": {
+    "n_unique": 3768,
+    "min_df": 20,
+    "n_at_min_df": 55,
+    "top10": [
+      {
+        "keyword": "Generative AI",
+        "df": 680
+      },
+      {
+        "keyword": "Human-AI collaboration",
+        "df": 533
+      },
+      {
+        "keyword": "Large language models",
+        "df": 374
+      },
+      {
+        "keyword": "AI in education",
+        "df": 329
+      },
+      {
+        "keyword": "ChatGPT / GPT",
+        "df": 277
+      },
+      {
+        "keyword": "human-ai interaction",
+        "df": 200
+      },
+      {
+        "keyword": "AI literacy",
+        "df": 159
+      },
+      {
+        "keyword": "AI ethics",
+        "df": 125
+      },
+      {
+        "keyword": "Higher education",
+        "df": 123
+      },
+      {
+        "keyword": "Chatbots",
+        "df": 113
+      }
+    ]
+  },
+  "network": {
+    "nodes": 47,
+    "edges": 101,
+    "min_count": 3,
+    "min_association": 0.08,
+    "resolution": 1.0,
+    "metric": "cosine",
+    "communities": 9,
+    "substantive_communities": 6,
+    "isolates": [
+      "trust in ai",
+      "cooperative learning",
+      "clinical reasoning"
+    ],
+    "modularity": 0.463
+  },
+  "thematic_map": [
+    {
+      "cluster": 1,
+      "label": "Chatbots / Personalized learning",
+      "quadrant": "Emerging or declining"
+    },
+    {
+      "cluster": 2,
+      "label": "AI literacy / Higher education",
+      "quadrant": "Basic / transversal"
+    },
+    {
+      "cluster": 3,
+      "label": "Academic integrity / prompt engineering",
+      "quadrant": "Motor themes"
+    },
+    {
+      "cluster": 4,
+      "label": "Teacher professional development / Student perceptions",
+      "quadrant": "Niche themes"
+    },
+    {
+      "cluster": 5,
+      "label": "AI ethics / Algorithmic bias",
+      "quadrant": "Basic / transversal"
+    },
+    {
+      "cluster": 6,
+      "label": "human-ai co-creation / creativity",
+      "quadrant": "Niche themes"
+    }
+  ],
+  "period": {
+    "early": [
+      2023,
+      2024
+    ],
+    "late": [
+      2025,
+      2026
+    ],
+    "n_early": 192,
+    "n_late": 1212,
+    "top_gainers": [
+      {
+        "keyword": "Human-AI collaboration",
+        "diff_pp": 9.59
+      },
+      {
+        "keyword": "AI literacy",
+        "diff_pp": 7.69
+      },
+      {
+        "keyword": "Generative AI",
+        "diff_pp": 7.23
+      },
+      {
+        "keyword": "critical thinking",
+        "diff_pp": 4.32
+      },
+      {
+        "keyword": "Student self-regulation",
+        "diff_pp": 3.55
+      }
+    ],
+    "top_decliners": [
+      {
+        "keyword": "ChatGPT / GPT",
+        "diff_pp": -32.05
+      },
+      {
+        "keyword": "human-computer interaction",
+        "diff_pp": -9.09
+      },
+      {
+        "keyword": "Large language models",
+        "diff_pp": -5.95
+      },
+      {
+        "keyword": "Data privacy",
+        "diff_pp": -3.53
+      },
+      {
+        "keyword": "Academic integrity",
+        "diff_pp": -3.08
+      }
+    ]
+  },
+  "robustness": {
+    "sensitivity_runs": 27,
+    "ari_vs_base_min": 0.3005,
+    "ari_vs_base_median": 0.5415,
+    "ari_vs_base_max": 1.0,
+    "negative_control": {
+      "n_permutations": 200,
+      "n_keywords": 47,
+      "observed_mean_abs_pp": 1.778,
+      "observed_max_abs_pp": 7.689,
+      "null_mean_of_mean_abs_pp": 1.033,
+      "null_p95_mean_abs_pp": 1.254,
+      "null_p95_max_abs_pp": 6.09,
+      "permutation_p": 0.005
+    }
+  },
+  "outputs": {
+    "tables_dir": "E:\\GAMES\\work\\研一上作业\\Python学习\\期末作业\\genai-edu-biblio\\results\\tables",
+    "figures_dir": "E:\\GAMES\\work\\研一上作业\\Python学习\\期末作业\\genai-edu-biblio\\results\\figures",
+    "run_log": "E:\\GAMES\\work\\研一上作业\\Python学习\\期末作业\\genai-edu-biblio\\results\\run.log",
+    "figures": {
+      "fig1": {
+        "png": "E:\\GAMES\\work\\研一上作业\\Python学习\\期末作业\\genai-edu-biblio\\results\\figures\\fig1_corpus_overview.png",
+        "pdf": "E:\\GAMES\\work\\研一上作业\\Python学习\\期末作业\\genai-edu-biblio\\results\\figures\\fig1_corpus_overview.pdf"
+      },
+      "fig2": {
+        "png": "E:\\GAMES\\work\\研一上作业\\Python学习\\期末作业\\genai-edu-biblio\\results\\figures\\fig2_top_keywords.png",
+        "pdf": "E:\\GAMES\\work\\研一上作业\\Python学习\\期末作业\\genai-edu-biblio\\results\\figures\\fig2_top_keywords.pdf"
+      },
+      "fig3": {
+        "png": "E:\\GAMES\\work\\研一上作业\\Python学习\\期末作业\\genai-edu-biblio\\results\\figures\\fig3_cooccurrence_network.png",
+        "pdf": "E:\\GAMES\\work\\研一上作业\\Python学习\\期末作业\\genai-edu-biblio\\results\\figures\\fig3_cooccurrence_network.pdf"
+      },
+      "fig4": {
+        "png": "E:\\GAMES\\work\\研一上作业\\Python学习\\期末作业\\genai-edu-biblio\\results\\figures\\fig4_thematic_map.png",
+        "pdf": "E:\\GAMES\\work\\研一上作业\\Python学习\\期末作业\\genai-edu-biblio\\results\\figures\\fig4_thematic_map.pdf"
+      },
+      "fig5": {
+        "png": "E:\\GAMES\\work\\研一上作业\\Python学习\\期末作业\\genai-edu-biblio\\results\\figures\\fig5_concept_evolution_heatmap.png",
+        "pdf": "E:\\GAMES\\work\\研一上作业\\Python学习\\期末作业\\genai-edu-biblio\\results\\figures\\fig5_concept_evolution_heatmap.pdf"
+      },
+      "fig6": {
+        "png": "E:\\GAMES\\work\\研一上作业\\Python学习\\期末作业\\genai-edu-biblio\\results\\figures\\fig6_period_change.png",
+        "pdf": "E:\\GAMES\\work\\研一上作业\\Python学习\\期末作业\\genai-edu-biblio\\results\\figures\\fig6_period_change.pdf"
+      }
+    }
+  }
+}

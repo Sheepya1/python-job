@@ -1,0 +1,7 @@
+﻿cluster,n_concepts,df_sum,density,centrality,top_concepts,label,centrality_median,density_median,quadrant
+1,10,482,0.1358,1.3276,Chatbots; Personalized learning; Intelligent tutoring systems,Chatbots / Personalized learning,1.4888,0.1525,Emerging or declining
+2,9,591,0.1303,2.5753,AI literacy; Higher education; critical thinking,AI literacy / Higher education,1.4888,0.1525,Basic / transversal
+3,8,309,0.1596,1.6499,Academic integrity; prompt engineering; academic writing,Academic integrity / prompt engineering,1.4888,0.1525,Motor themes
+4,7,215,0.1762,1.1625,Teacher professional development; Student perceptions; K-12 education,Teacher professional development / Student perceptions,1.4888,0.1525,Niche themes
+5,6,278,0.1487,2.3937,AI ethics; Algorithmic bias; clinical decision support,AI ethics / Algorithmic bias,1.4888,0.1525,Basic / transversal
+6,4,143,0.1562,0.2469,human-ai co-creation; creativity; idea generation,human-ai co-creation / creativity,1.4888,0.1525,Niche themes

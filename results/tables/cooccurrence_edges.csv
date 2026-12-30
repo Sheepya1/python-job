@@ -1,0 +1,102 @@
+﻿keyword_a,keyword_b,cooccurrence,association
+Personalized learning,Intelligent tutoring systems,25,0.334495
+Teacher professional development,Pre-service teachers,13,0.316979
+Pre-service teachers,instructional design,8,0.316723
+AI literacy,AI ethics,40,0.283731
+Student self-regulation,metacognition,15,0.274319
+Algorithmic bias,Data privacy,9,0.270868
+creativity,idea generation,9,0.243332
+academic writing,ai-assisted writing,7,0.241523
+Personalized learning,Automated assessment,11,0.213844
+Student self-regulation,cognitive offloading,10,0.206725
+Intelligent tutoring systems,Automated assessment,8,0.203925
+Student perceptions,Teacher perceptions,5,0.186339
+Academic integrity,academic writing,10,0.18122
+AI ethics,Algorithmic bias,14,0.180739
+AI literacy,Teacher professional development,17,0.177026
+clinical decision support,artificial intelligence in healthcare,5,0.176998
+AI ethics,Teacher professional development,15,0.176166
+AI ethics,Academic integrity,18,0.172607
+AI literacy,Higher education,24,0.171617
+Chatbots,Intelligent tutoring systems,13,0.161982
+Chatbots,Personalized learning,17,0.161546
+prompt engineering,prompt literacy,6,0.159957
+AI governance,agentic ai,4,0.158362
+AI literacy,Student self-regulation,16,0.157386
+Academic integrity,critical thinking,12,0.157175
+AI literacy,critical thinking,16,0.155019
+Academic integrity,Algorithmic bias,10,0.154746
+Academic integrity,authorship,7,0.153191
+Chatbots,Student engagement,12,0.152216
+metacognition,cognitive offloading,6,0.147442
+idea generation,design education,4,0.142134
+human-ai co-creation,creativity,6,0.141975
+Higher education,Self-efficacy,7,0.141134
+Teacher professional development,instructional design,5,0.139973
+Academic integrity,AI governance,7,0.13936
+ai-assisted writing,prompt literacy,3,0.133631
+programming education,scaffolding,3,0.133631
+creativity,authorship,4,0.132453
+AI ethics,Data privacy,7,0.130551
+AI ethics,Higher education,16,0.129036
+Personalized learning,Data privacy,6,0.126379
+Student self-regulation,academic writing,6,0.125794
+Higher education,Academic integrity,13,0.12567
+Pre-service teachers,Self-efficacy,3,0.124568
+critical thinking,ai-assisted learning,6,0.122169
+critical thinking,cognitive offloading,6,0.122169
+Higher education,critical thinking,11,0.121172
+AI ethics,academic writing,8,0.120949
+Higher education,ai-assisted learning,8,0.120223
+Teacher professional development,K-12 education,5,0.119866
+AI literacy,Academic integrity,14,0.119034
+Higher education,prompt literacy,6,0.118056
+Chatbots,Data privacy,6,0.117692
+Teacher professional development,Self-efficacy,4,0.117444
+Personalized learning,Algorithmic bias,8,0.116642
+Student self-regulation,Pre-service teachers,5,0.115163
+AI ethics,design education,6,0.114416
+Algorithmic bias,Automated assessment,4,0.111111
+Intelligent tutoring systems,Data privacy,4,0.110474
+Academic integrity,ai-assisted writing,5,0.109422
+AI ethics,critical thinking,10,0.109272
+Chatbots,Automated assessment,6,0.108625
+Intelligent tutoring systems,Learner autonomy,4,0.108148
+AI literacy,metacognition,9,0.105236
+metacognition,Student agency,4,0.102665
+Chatbots,artificial intelligence in healthcare,5,0.102641
+AI literacy,K-12 education,7,0.101354
+Higher education,Personalized learning,11,0.100191
+AI ethics,Teacher perceptions,5,0.1
+Student engagement,K-12 education,4,0.098473
+AI feedback,cognitive load,3,0.098058
+cognitive offloading,student motivation,3,0.098058
+human-ai co-creation,idea generation,4,0.097243
+Intelligent tutoring systems,Algorithmic bias,5,0.09559
+Algorithmic bias,artificial intelligence in healthcare,3,0.094491
+Algorithmic bias,clinical decision support,4,0.093659
+AI ethics,curriculum development,5,0.09325
+AI literacy,Student perceptions,7,0.092523
+Higher education,Learner autonomy,5,0.092026
+critical thinking,Student self-regulation,6,0.09092
+Higher education,cognitive offloading,6,0.090167
+critical thinking,metacognition,5,0.090065
+Student engagement,ai-assisted learning,4,0.089893
+Academic integrity,Data privacy,4,0.08942
+Teacher professional development,Teacher perceptions,3,0.088083
+AI literacy,prompt engineering,9,0.087198
+ai-assisted learning,Student agency,3,0.087039
+Student engagement,AI feedback,4,0.086367
+Higher education,AI governance,5,0.083718
+Student self-regulation,Student engagement,5,0.083624
+Intelligent tutoring systems,curriculum development,3,0.082855
+AI literacy,Student agency,6,0.082832
+critical thinking,academic writing,4,0.082602
+Student engagement,cognitive load,3,0.082572
+Student engagement,programming education,3,0.082572
+Personalized learning,Learner autonomy,4,0.082479
+Personalized learning,Student engagement,6,0.081725
+Personalized learning,AI feedback,5,0.080877
+Higher education,Teacher perceptions,4,0.080648
+AI literacy,academic writing,6,0.08043
+AI ethics,Self-efficacy,4,0.08

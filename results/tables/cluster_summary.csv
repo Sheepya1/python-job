@@ -1,0 +1,10 @@
+﻿cluster,n_concepts,df_sum,density,centrality,concepts,top_concepts,label
+1,10,482,0.1358,1.3276,Chatbots; Personalized learning; Intelligent tutoring systems; Student engagement; AI feedback; Automated assessment; cognitive load; Learner autonomy; programming education; scaffolding,Chatbots; Personalized learning; Intelligent tutoring systems,Chatbots / Personalized learning
+2,9,591,0.1303,2.5753,AI literacy; Higher education; critical thinking; Student self-regulation; metacognition; ai-assisted learning; cognitive offloading; Student agency; student motivation,AI literacy; Higher education; critical thinking,AI literacy / Higher education
+3,8,309,0.1596,1.6499,Academic integrity; prompt engineering; academic writing; AI governance; ai-assisted writing; authorship; agentic ai; prompt literacy,Academic integrity; prompt engineering; academic writing,Academic integrity / prompt engineering
+4,7,215,0.1762,1.1625,Teacher professional development; Student perceptions; K-12 education; Pre-service teachers; instructional design; Self-efficacy; Teacher perceptions,Teacher professional development; Student perceptions; K-12 education,Teacher professional development / Student perceptions
+5,6,278,0.1487,2.3937,AI ethics; Algorithmic bias; clinical decision support; curriculum development; Data privacy; artificial intelligence in healthcare,AI ethics; Algorithmic bias; clinical decision support,AI ethics / Algorithmic bias
+6,4,143,0.1562,0.2469,human-ai co-creation; creativity; idea generation; design education,human-ai co-creation; creativity; idea generation,human-ai co-creation / creativity
+7,1,20,0.0,0.0,clinical reasoning,clinical reasoning,clinical reasoning
+8,1,21,0.0,0.0,cooperative learning,cooperative learning,cooperative learning
+9,1,35,0.0,0.0,trust in ai,trust in ai,trust in ai

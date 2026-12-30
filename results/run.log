@@ -1,0 +1,13 @@
+2026-12-30 17:19:19,604 INFO genaiedu 1.0.0 | python 3.13.14 | Windows-11-10.0.26100-SP0
+2026-12-30 17:19:19,605 INFO config: config.example.yaml | seed: 42
+2026-12-30 17:19:19,605 INFO raw snapshot: works_openalex_hai_2026-11-23.csv.gz | sha256=2544d8e01a5139e3c8f18a02c4ef9b71520a03105ec635eab1698bfee8fcc4fe
+2026-12-30 17:19:20,269 INFO loaded 16443 raw records
+2026-12-30 17:19:20,882 INFO stage year_window           16443 ->  15517 (-926)
+2026-12-30 17:19:20,882 INFO stage genai_x_education     15517 ->   1517 (-14000)
+2026-12-30 17:19:20,882 INFO stage document_type          1517 ->   1424 (-93)
+2026-12-30 17:19:20,903 INFO dedup: 1424 -> 1404 (-20 duplicates)
+2026-12-30 17:19:20,929 INFO final corpus: 1404 papers | by year {2023: 49, 2024: 143, 2025: 366, 2026: 846}
+2026-12-30 17:19:21,085 INFO network: 47 nodes, 101 edges, 9 communities (6 with >=2 concepts), modularity=0.4630
+2026-12-30 17:19:22,003 INFO negative control: observed mean |Δ|=1.78 pp vs null p95=1.25 pp (p=0.0050)
+2026-12-30 17:19:31,406 INFO wrote 6 figures to E:\GAMES\work\研一上作业\Python学习\期末作业\genai-edu-biblio\results\figures
+2026-12-30 17:19:31,415 INFO done in 11.9 s; summary: E:\GAMES\work\研一上作业\Python学习\期末作业\genai-edu-biblio\results\tables\run_summary.json
