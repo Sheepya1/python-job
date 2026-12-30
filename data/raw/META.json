@@ -1,0 +1,13 @@
+{
+  "dataset": "rajandasguptaml/human-ai-interaction-research-2015-2026-openalex",
+  "kaggle_url": "https://www.kaggle.com/datasets/rajandasguptaml/human-ai-interaction-research-2015-2026-openalex",
+  "source_file": "works.csv",
+  "source_build_date": "2026-11-23",
+  "downloaded_at": "2026-12-30",
+  "rows": 16443,
+  "columns": 44,
+  "license": "CC0 1.0 (OpenAlex metadata and Kaggle compilation)",
+  "sha256_source_csv": "d9ce5d87971015d68386a21e5be71452250d5522716997ba9f7a338d1ac6e154",
+  "sha256_snapshot_gz": "2544d8e01a5139e3c8f18a02c4ef9b71520a03105ec635eab1698bfee8fcc4fe",
+  "snapshot_gz": "works_openalex_hai_2026-11-23.csv.gz"
+}
