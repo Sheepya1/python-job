@@ -1,0 +1,221 @@
+﻿keyword,year,n_papers,count,share
+Generative AI,2023,49,21,0.4286
+Generative AI,2024,143,60,0.4196
+Generative AI,2025,366,166,0.4536
+Generative AI,2026,846,433,0.5118
+Human-AI collaboration,2023,49,12,0.2449
+Human-AI collaboration,2024,143,45,0.3147
+Human-AI collaboration,2025,366,147,0.4016
+Human-AI collaboration,2026,846,329,0.3889
+Large language models,2023,49,18,0.3673
+Large language models,2024,143,43,0.3007
+Large language models,2025,366,99,0.2705
+Large language models,2026,846,214,0.253
+AI in education,2023,49,13,0.2653
+AI in education,2024,143,30,0.2098
+AI in education,2025,366,81,0.2213
+AI in education,2026,846,205,0.2423
+ChatGPT / GPT,2023,49,32,0.6531
+ChatGPT / GPT,2024,143,59,0.4126
+ChatGPT / GPT,2025,366,92,0.2514
+ChatGPT / GPT,2026,846,94,0.1111
+human-ai interaction,2023,49,10,0.2041
+human-ai interaction,2024,143,17,0.1189
+human-ai interaction,2025,366,50,0.1366
+human-ai interaction,2026,846,123,0.1454
+AI literacy,2023,49,3,0.0612
+AI literacy,2024,143,6,0.042
+AI literacy,2025,366,32,0.0874
+AI literacy,2026,846,118,0.1395
+AI ethics,2023,49,5,0.102
+AI ethics,2024,143,15,0.1049
+AI ethics,2025,366,37,0.1011
+AI ethics,2026,846,68,0.0804
+Higher education,2023,49,5,0.102
+Higher education,2024,143,8,0.0559
+Higher education,2025,366,27,0.0738
+Higher education,2026,846,83,0.0981
+Chatbots,2023,49,8,0.1633
+Chatbots,2024,143,12,0.0839
+Chatbots,2025,366,40,0.1093
+Chatbots,2026,846,53,0.0626
+Personalized learning,2023,49,1,0.0204
+Personalized learning,2024,143,9,0.0629
+Personalized learning,2025,366,32,0.0874
+Personalized learning,2026,846,56,0.0662
+Academic integrity,2023,49,6,0.1224
+Academic integrity,2024,143,11,0.0769
+Academic integrity,2025,366,22,0.0601
+Academic integrity,2026,846,48,0.0567
+critical thinking,2023,49,1,0.0204
+critical thinking,2024,143,1,0.007
+critical thinking,2025,366,20,0.0546
+critical thinking,2026,846,45,0.0532
+prompt engineering,2023,49,3,0.0612
+prompt engineering,2024,143,6,0.042
+prompt engineering,2025,366,31,0.0847
+prompt engineering,2026,846,27,0.0319
+human-centered ai,2023,49,2,0.0408
+human-centered ai,2024,143,5,0.035
+human-centered ai,2025,366,14,0.0383
+human-centered ai,2026,846,45,0.0532
+Student self-regulation,2023,49,0,0.0
+Student self-regulation,2024,143,3,0.021
+Student self-regulation,2025,366,11,0.0301
+Student self-regulation,2026,846,51,0.0603
+human-computer interaction,2023,49,6,0.1224
+human-computer interaction,2024,143,17,0.1189
+human-computer interaction,2025,366,14,0.0383
+human-computer interaction,2026,846,21,0.0248
+Teacher professional development,2023,49,0,0.0
+Teacher professional development,2024,143,3,0.021
+Teacher professional development,2025,366,17,0.0464
+Teacher professional development,2026,846,38,0.0449
+Intelligent tutoring systems,2023,49,2,0.0408
+Intelligent tutoring systems,2024,143,0,0.0
+Intelligent tutoring systems,2025,366,13,0.0355
+Intelligent tutoring systems,2026,846,42,0.0496
+Student engagement,2023,49,0,0.0
+Student engagement,2024,143,4,0.028
+Student engagement,2025,366,19,0.0519
+Student engagement,2026,846,32,0.0378
+Algorithmic bias,2023,49,1,0.0204
+Algorithmic bias,2024,143,10,0.0699
+Algorithmic bias,2025,366,12,0.0328
+Algorithmic bias,2026,846,25,0.0296
+human-ai co-creation,2023,49,3,0.0612
+human-ai co-creation,2024,143,3,0.021
+human-ai co-creation,2025,366,13,0.0355
+human-ai co-creation,2026,846,28,0.0331
+metacognition,2023,49,1,0.0204
+metacognition,2024,143,2,0.014
+metacognition,2025,366,13,0.0355
+metacognition,2026,846,30,0.0355
+AI feedback,2023,49,0,0.0
+AI feedback,2024,143,3,0.021
+AI feedback,2025,366,10,0.0273
+AI feedback,2026,846,26,0.0307
+clinical decision support,2023,49,3,0.0612
+clinical decision support,2024,143,6,0.042
+clinical decision support,2025,366,7,0.0191
+clinical decision support,2026,846,22,0.026
+creativity,2023,49,0,0.0
+creativity,2024,143,5,0.035
+creativity,2025,366,10,0.0273
+creativity,2026,846,23,0.0272
+ai-assisted learning,2023,49,2,0.0408
+ai-assisted learning,2024,143,2,0.014
+ai-assisted learning,2025,366,7,0.0191
+ai-assisted learning,2026,846,25,0.0296
+cognitive offloading,2023,49,0,0.0
+cognitive offloading,2024,143,0,0.0
+cognitive offloading,2025,366,1,0.0027
+cognitive offloading,2026,846,35,0.0414
+idea generation,2023,49,0,0.0
+idea generation,2024,143,3,0.021
+idea generation,2025,366,13,0.0355
+idea generation,2026,846,20,0.0236
+Student perceptions,2023,49,0,0.0
+Student perceptions,2024,143,10,0.0699
+Student perceptions,2025,366,6,0.0164
+Student perceptions,2026,846,20,0.0236
+academic writing,2023,49,0,0.0
+academic writing,2024,143,7,0.049
+academic writing,2025,366,13,0.0355
+academic writing,2026,846,15,0.0177
+trust in ai,2023,49,2,0.0408
+trust in ai,2024,143,5,0.035
+trust in ai,2025,366,6,0.0164
+trust in ai,2026,846,22,0.026
+Student agency,2023,49,0,0.0
+Student agency,2024,143,0,0.0
+Student agency,2025,366,8,0.0219
+Student agency,2026,846,25,0.0296
+K-12 education,2023,49,1,0.0204
+K-12 education,2024,143,3,0.021
+K-12 education,2025,366,4,0.0109
+K-12 education,2026,846,22,0.026
+AI governance,2023,49,0,0.0
+AI governance,2024,143,1,0.007
+AI governance,2025,366,1,0.0027
+AI governance,2026,846,27,0.0319
+Pre-service teachers,2023,49,0,0.0
+Pre-service teachers,2024,143,2,0.014
+Pre-service teachers,2025,366,6,0.0164
+Pre-service teachers,2026,846,21,0.0248
+Automated assessment,2023,49,1,0.0204
+Automated assessment,2024,143,0,0.0
+Automated assessment,2025,366,13,0.0355
+Automated assessment,2026,846,13,0.0154
+student motivation,2023,49,1,0.0204
+student motivation,2024,143,3,0.021
+student motivation,2025,366,9,0.0246
+student motivation,2026,846,13,0.0154
+ai-assisted writing,2023,49,0,0.0
+ai-assisted writing,2024,143,4,0.028
+ai-assisted writing,2025,366,9,0.0246
+ai-assisted writing,2026,846,11,0.013
+authorship,2023,49,1,0.0204
+authorship,2024,143,0,0.0
+authorship,2025,366,5,0.0137
+authorship,2026,846,18,0.0213
+cognitive load,2023,49,0,0.0
+cognitive load,2024,143,0,0.0
+cognitive load,2025,366,10,0.0273
+cognitive load,2026,846,14,0.0165
+Learner autonomy,2023,49,2,0.0408
+Learner autonomy,2024,143,0,0.0
+Learner autonomy,2025,366,3,0.0082
+Learner autonomy,2026,846,19,0.0225
+programming education,2023,49,2,0.0408
+programming education,2024,143,1,0.007
+programming education,2025,366,7,0.0191
+programming education,2026,846,14,0.0165
+curriculum development,2023,49,0,0.0
+curriculum development,2024,143,1,0.007
+curriculum development,2025,366,10,0.0273
+curriculum development,2026,846,12,0.0142
+Data privacy,2023,49,2,0.0408
+Data privacy,2024,143,7,0.049
+Data privacy,2025,366,7,0.0191
+Data privacy,2026,846,7,0.0083
+agentic ai,2023,49,0,0.0
+agentic ai,2024,143,0,0.0
+agentic ai,2025,366,4,0.0109
+agentic ai,2026,846,18,0.0213
+design education,2023,49,0,0.0
+design education,2024,143,4,0.028
+design education,2025,366,9,0.0246
+design education,2026,846,9,0.0106
+instructional design,2023,49,0,0.0
+instructional design,2024,143,1,0.007
+instructional design,2025,366,6,0.0164
+instructional design,2026,846,15,0.0177
+artificial intelligence in healthcare,2023,49,2,0.0408
+artificial intelligence in healthcare,2024,143,5,0.035
+artificial intelligence in healthcare,2025,366,3,0.0082
+artificial intelligence in healthcare,2026,846,11,0.013
+cooperative learning,2023,49,0,0.0
+cooperative learning,2024,143,3,0.021
+cooperative learning,2025,366,7,0.0191
+cooperative learning,2026,846,11,0.013
+prompt literacy,2023,49,1,0.0204
+prompt literacy,2024,143,0,0.0
+prompt literacy,2025,366,3,0.0082
+prompt literacy,2026,846,17,0.0201
+scaffolding,2023,49,0,0.0
+scaffolding,2024,143,1,0.007
+scaffolding,2025,366,3,0.0082
+scaffolding,2026,846,17,0.0201
+clinical reasoning,2023,49,0,0.0
+clinical reasoning,2024,143,0,0.0
+clinical reasoning,2025,366,1,0.0027
+clinical reasoning,2026,846,19,0.0225
+Self-efficacy,2023,49,0,0.0
+Self-efficacy,2024,143,2,0.014
+Self-efficacy,2025,366,2,0.0055
+Self-efficacy,2026,846,16,0.0189
+Teacher perceptions,2023,49,0,0.0
+Teacher perceptions,2024,143,2,0.014
+Teacher perceptions,2025,366,3,0.0082
+Teacher perceptions,2026,846,15,0.0177

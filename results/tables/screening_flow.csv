@@ -1,0 +1,6 @@
+﻿stage,step,criterion,n_in,n_out,n_excluded
+raw_snapshot,0. Raw snapshot,all records in the Kaggle/OpenAlex snapshot,16443,16443,0
+year_window,1. Year 2023–2026,"publication_year in [2023, 2026]",16443,15517,926
+genai_x_education,2. GenAI × education,GenAI term in (title or keywords) AND education term in primary_topic,15517,1517,14000
+document_type,3. Document types,"type in {article, book-chapter, conference-paper, preprint, review}",1517,1424,93
+dedup,4. DOI/title deduplicated,drop duplicates by normalised DOI or normalised title (keep most cited),1424,1404,20

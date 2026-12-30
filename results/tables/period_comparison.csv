@@ -1,0 +1,56 @@
+﻿keyword,df_total,n_early,n_late,count_early,share_early,count_late,share_late,diff_pp
+Human-AI collaboration,533,192,1212,57,0.2969,476,0.3927,9.59
+AI literacy,159,192,1212,9,0.0469,150,0.1238,7.69
+Generative AI,680,192,1212,81,0.4219,599,0.4942,7.23
+critical thinking,67,192,1212,2,0.0104,65,0.0536,4.32
+Student self-regulation,65,192,1212,3,0.0156,62,0.0512,3.55
+Intelligent tutoring systems,57,192,1212,2,0.0104,55,0.0454,3.5
+Teacher professional development,58,192,1212,3,0.0156,55,0.0454,2.98
+cognitive offloading,36,192,1212,0,0.0,36,0.0297,2.97
+Student agency,33,192,1212,0,0.0,33,0.0272,2.72
+Higher education,123,192,1212,13,0.0677,110,0.0908,2.31
+Student engagement,55,192,1212,4,0.0208,51,0.0421,2.12
+Personalized learning,98,192,1212,10,0.0521,88,0.0726,2.05
+metacognition,46,192,1212,3,0.0156,43,0.0355,1.99
+cognitive load,24,192,1212,0,0.0,24,0.0198,1.98
+agentic ai,22,192,1212,0,0.0,22,0.0182,1.82
+AI governance,29,192,1212,1,0.0052,28,0.0231,1.79
+clinical reasoning,20,192,1212,0,0.0,20,0.0165,1.65
+Automated assessment,27,192,1212,1,0.0052,26,0.0215,1.62
+AI feedback,39,192,1212,3,0.0156,36,0.0297,1.41
+authorship,24,192,1212,1,0.0052,23,0.019,1.38
+curriculum development,23,192,1212,1,0.0052,22,0.0182,1.29
+human-centered ai,66,192,1212,7,0.0365,59,0.0487,1.22
+instructional design,22,192,1212,1,0.0052,21,0.0173,1.21
+AI in education,329,192,1212,43,0.224,286,0.236,1.2
+Pre-service teachers,29,192,1212,2,0.0104,27,0.0223,1.19
+idea generation,36,192,1212,3,0.0156,33,0.0272,1.16
+prompt literacy,21,192,1212,1,0.0052,20,0.0165,1.13
+scaffolding,21,192,1212,1,0.0052,20,0.0165,1.13
+Learner autonomy,24,192,1212,2,0.0104,22,0.0182,0.77
+ai-assisted learning,36,192,1212,4,0.0208,32,0.0264,0.56
+Self-efficacy,20,192,1212,2,0.0104,18,0.0149,0.44
+Teacher perceptions,20,192,1212,2,0.0104,18,0.0149,0.44
+human-ai co-creation,47,192,1212,6,0.0312,41,0.0338,0.26
+human-ai interaction,200,192,1212,27,0.1406,173,0.1427,0.21
+programming education,24,192,1212,3,0.0156,21,0.0173,0.17
+creativity,38,192,1212,5,0.026,33,0.0272,0.12
+prompt engineering,67,192,1212,9,0.0469,58,0.0479,0.1
+K-12 education,30,192,1212,4,0.0208,26,0.0215,0.06
+cooperative learning,21,192,1212,3,0.0156,18,0.0149,-0.08
+student motivation,26,192,1212,4,0.0208,22,0.0182,-0.27
+ai-assisted writing,24,192,1212,4,0.0208,20,0.0165,-0.43
+design education,22,192,1212,4,0.0208,18,0.0149,-0.6
+academic writing,35,192,1212,7,0.0365,28,0.0231,-1.34
+trust in ai,35,192,1212,7,0.0365,28,0.0231,-1.34
+AI ethics,125,192,1212,20,0.1042,105,0.0866,-1.75
+clinical decision support,38,192,1212,9,0.0469,29,0.0239,-2.29
+artificial intelligence in healthcare,21,192,1212,7,0.0365,14,0.0116,-2.49
+Algorithmic bias,48,192,1212,11,0.0573,37,0.0305,-2.68
+Chatbots,113,192,1212,20,0.1042,93,0.0767,-2.74
+Student perceptions,36,192,1212,10,0.0521,26,0.0215,-3.06
+Academic integrity,87,192,1212,17,0.0885,70,0.0578,-3.08
+Data privacy,23,192,1212,9,0.0469,14,0.0116,-3.53
+Large language models,374,192,1212,61,0.3177,313,0.2583,-5.95
+human-computer interaction,58,192,1212,23,0.1198,35,0.0289,-9.09
+ChatGPT / GPT,277,192,1212,91,0.474,186,0.1535,-32.05
