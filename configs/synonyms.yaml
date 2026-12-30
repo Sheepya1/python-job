@@ -1,0 +1,117 @@
+version: 1
+description: >-
+  Curated synonym groups for OpenAlex keywords (lower-cased on load).
+  Each group maps aliases to one canonical label. Groups were designed after
+  inspecting the 1,404-paper corpus keyword list; see docs/report.md and
+  data/DATA.md for the rationale.
+
+groups:
+  - canonical: "Generative AI"
+    aliases: ["genai", "generative artificial intelligence"]
+
+  - canonical: "Large language models"
+    aliases: ["large language model", "llm", "llms", "generative large language models"]
+
+  - canonical: "ChatGPT / GPT"
+    aliases: ["chatgpt", "chatgpt-4", "chatgpt-3.5", "gpt-4", "gpt-4o", "gpt-3.5", "gpt-3", "gpt-4.1", "gpt-5"]
+
+  - canonical: "AI in education"
+    aliases:
+      - "generative ai in education"
+      - "artificial intelligence in education"
+      - "ai in teaching"
+      - "generative ai in higher education"
+      - "artificial intelligence in higher education"
+      - "generative ai in assessment"
+      - "generative ai in language learning"
+      - "generative ai in language teaching"
+      - "generative ai in writing"
+      - "generative ai in design"
+
+  - canonical: "AI literacy"
+    aliases:
+      - "generative ai literacy"
+      - "genai literacy"
+      - "critical ai literacy"
+      - "teacher ai literacy"
+      - "ai literacy education"
+
+  - canonical: "Personalized learning"
+    aliases: ["adaptive learning", "adaptive learning systems"]
+
+  - canonical: "Student self-regulation"
+    aliases: ["self-regulation", "self-regulated learning", "metacognitive self-regulation"]
+
+  - canonical: "Learner autonomy"
+    aliases: ["self-directed learning"]
+
+  - canonical: "Academic integrity"
+    aliases: ["academic dishonesty", "plagiarism", "plagiarism detection", "academic honesty", "academic misconduct"]
+
+  - canonical: "AI ethics"
+    aliases:
+      - "ai ethics in education"
+      - "ai ethics education"
+      - "ethical ai"
+      - "ethical ai use"
+      - "ethical use of ai"
+      - "responsible ai"
+      - "responsible ai use"
+      - "generative ai ethics"
+
+  - canonical: "AI governance"
+    aliases: ["ai governance in education", "ethical ai governance"]
+
+  - canonical: "Algorithmic bias"
+    aliases: ["data bias", "training data bias", "cultural bias in ai", "ai bias"]
+
+  - canonical: "Data privacy"
+    aliases: ["privacy", "privacy risks"]
+
+  - canonical: "Teacher professional development"
+    aliases: ["faculty development", "professional development", "teacher learning", "teacher professional practice"]
+
+  - canonical: "Pre-service teachers"
+    aliases: ["pre-service science teachers", "pre-service efl teachers", "student teachers"]
+
+  - canonical: "Teacher perceptions"
+    aliases: ["faculty perspectives", "instructor perceptions", "lecturer perceptions", "teacher perceptions of ai"]
+
+  - canonical: "Student perceptions"
+    aliases: ["student perceptions of ai", "student attitudes toward ai", "attitudes toward ai", "learner perceptions"]
+
+  - canonical: "Student engagement"
+    aliases: ["cognitive engagement", "emotional engagement", "agentic engagement", "reflective engagement"]
+
+  - canonical: "Self-efficacy"
+    aliases: ["academic self-efficacy", "ai self-efficacy", "teacher self-efficacy"]
+
+  - canonical: "Chatbots"
+    aliases:
+      - "ai chatbots"
+      - "educational chatbots"
+      - "generative ai chatbots"
+      - "large language model chatbots"
+      - "llm chatbots"
+      - "conversational ai"
+
+  - canonical: "Intelligent tutoring systems"
+    aliases: ["intelligent tutoring", "ai tutors", "ai tutoring", "personalized tutoring"]
+
+  - canonical: "AI feedback"
+    aliases: ["ai-generated feedback", "automated feedback", "llm-generated feedback", "automated writing feedback", "intelligent feedback"]
+
+  - canonical: "Automated assessment"
+    aliases: ["automated grading", "ai-assisted assessment"]
+
+  - canonical: "Higher education"
+    aliases: ["university students", "undergraduate students", "graduate students", "higher education students", "universities"]
+
+  - canonical: "K-12 education"
+    aliases: ["k-12", "k12 education", "high school students", "secondary school students", "secondary education"]
+
+  - canonical: "Student agency"
+    aliases: ["learner agency"]
+
+  - canonical: "Human-AI collaboration"
+    aliases: ["human-ai teaming"]

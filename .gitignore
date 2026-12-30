@@ -1,0 +1,26 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local configuration / secrets (never commit tokens or keys)
+.env
+.env.*
+kaggle.json
+*.local.yaml
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Downloaded raw files larger than the shipped snapshot
+data/raw/*
+!data/raw/META.json
+!data/raw/works_openalex_hai_2026-11-23.csv.gz

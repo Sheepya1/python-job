@@ -1,0 +1,45 @@
+version: 1
+source:
+  dataset: "rajandasguptaml/human-ai-interaction-research-2015-2026-openalex"
+  url: "https://www.kaggle.com/datasets/rajandasguptaml/human-ai-interaction-research-2015-2026-openalex"
+  licence: "CC0 1.0 (OpenAlex metadata; Kaggle compilation)"
+  snapshot_date: "2026-11-23"
+  rows: 16443
+  note: >-
+    Filtered snapshot of OpenAlex works on human-AI interaction, human-centered AI
+    and HCI x LLM. The source dataset README notes that the human_ai_interaction
+    query contains the 10,000 most-cited works of 19,512 matches (coverage gap).
+
+source_queries:
+  - id: human_ai_interaction
+    expression: '"human-AI interaction" OR "human-AI collaboration" OR "human-AI teaming" OR "human-AI co-creation"'
+    works: 10000
+    note: "10,000 most-cited of 19,512 OpenAlex matches"
+  - id: human_centered_ai
+    expression: '"human-centered AI" OR "human-centred AI" OR "human-centered artificial intelligence" OR "human-centred artificial intelligence"'
+    works: 4383
+    note: "complete"
+  - id: hci_llm
+    expression: '("human-computer interaction" OR "human computer interaction" OR HCI) AND ("large language model(s)" OR LLM(s) OR "generative AI" OR ChatGPT)'
+    works: 2469
+    note: "complete"
+
+filters:
+  min_year: 2023
+  max_year: 2026
+  keep_types:
+    - article
+    - conference-paper
+    - preprint
+    - review
+    - book-chapter
+  # A paper is relevant iff (a) its keywords or title match this pattern AND
+  # (b) its primary OpenAlex topic matches the education pattern below.
+  genai_regex: '(generative\s+(ai|artificial\s+intelligence)|\bgenai\b|large\s+language\s+models?|\bllms?\b|chatgpt|\bgpt-?[1-5][\w.\-]*|\bgemini\b|\bclaude\b|\bcopilot\b|\bllama\b|chatbots?)'
+  # Deliberately excludes bare "learning" so that "Machine Learning" topics
+  # (e.g. "Multimodal Machine Learning Applications") do not leak in.
+  education_topic_regex: '(educat|teaching|teacher|tutor|curricul|pedagog|classroom|academic|EFL|ESL|school|universit|MOOC|student)'
+  dedup:
+    doi: true
+    title: true
+    keep: "most_cited_then_latest_year"

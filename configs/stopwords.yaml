@@ -1,0 +1,26 @@
+version: 1
+description: >-
+  Keywords never used for analysis (too generic or out of scope) and
+  high-frequency search/context terms that are reported in the frequency table
+  but excluded from the co-occurrence network. Matching is case-insensitive
+  and is applied AFTER synonym merging.
+
+removed:
+  - "artificial intelligence"
+  - "machine learning"
+  - "natural language processing"
+  - "research trends"
+  - "usability"
+  - "user experience"
+  - "technology acceptance"
+  - "artificial intelligence adoption"
+
+context_terms:
+  - "generative ai"
+  - "large language models"
+  - "chatgpt / gpt"
+  - "ai in education"
+  - "human-ai collaboration"
+  - "human-ai interaction"
+  - "human-centered ai"
+  - "human-computer interaction"

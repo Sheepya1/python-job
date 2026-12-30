@@ -1,0 +1,38 @@
+# Example configuration for the reproducible GenAI x education bibliometric pipeline.
+# Copy to config.yaml and edit if needed; config.example.yaml itself is the
+# configuration used for all reported results.
+
+seed: 42
+
+paths:
+  raw: data/raw/works_openalex_hai_2026-11-23.csv.gz   # snapshot shipped in repo (gzip, 3.9 MB)
+  queries: configs/queries.yaml                        # source queries + screening regex + type rules
+  synonyms: configs/synonyms.yaml                      # synonym groups for OpenAlex keywords
+  stopwords: configs/stopwords.yaml                    # removed terms + context terms
+  outputs: results                                     # tables/, figures/, run.log, run_summary.json
+
+keywords:
+  min_df: 20            # concepts need >= 20 papers to enter trend and network analyses
+  top_heatmap: 15       # rows in the concept-by-year heatmap
+  top_frequency_plot: 20
+
+cooccurrence:
+  metric: cosine        # cosine (Salton) association on document frequencies
+  min_count: 3          # minimum raw co-occurrence count for an edge
+  min_association: 0.08 # minimum cosine association for an edge
+  resolution: 1.0       # Louvain resolution
+  seed: 42
+  context_terms_excluded: true
+
+analysis:
+  early_period: [2023, 2024]
+  late_period: [2025, 2026]
+  sensitivity:
+    min_df: [15, 20, 25]
+    min_association: [0.06, 0.08, 0.10]
+    resolution: [0.8, 1.0, 1.2]
+  negative_control_permutations: 200
+
+figures:
+  dpi: 300
+  formats: [png, pdf]
