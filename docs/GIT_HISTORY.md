@@ -1,9 +1,9 @@
 # GIT_HISTORY.md — Git 过程记录
 
 - 项目：`genai-edu-biblio`（方向 B：生成式 AI 教育研究的文献计量分析）
-- 生成时间：2026-12-31 13:31（本地时间）
-- 生成时 HEAD：`b440e4a`；提交总数（不含本文件对应的提交）：**21**
-- 当前 `git describe --tags --always`：`v1.0-1-gb440e4a`
+- 生成时间：2026-12-31 13:37（本地时间）
+- 生成时 HEAD：`85ce84f`；提交总数（不含本文件对应的提交）：**24**
+- 当前 `git describe --tags --always`：`v1.0-2-g85ce84f`
 
 > 本文件由 `scripts/write_git_history.py` 在 `v1.0` 标签创建**之前**生成；因此在下面的历史里还看不到
 > 本文件自身的提交和 `v1.0` 标签。提交本文件后执行 `git tag -a v1.0 ...`，在仓库中运行
@@ -12,8 +12,11 @@
 ## 1. `git log --oneline --graph --decorate --all`
 
 ```text
-* b440e4a (HEAD -> main) docs: fill in author name and student id
-* 0258b22 (tag: v1.0) docs: add exported git history for v1.0
+* 85ce84f (HEAD -> main) docs: correct the learning-leak counts and table totals
+* 1a4ef14 fix: document previously undocumented helper functions
+* a39b566 (tag: v1.0) docs: refresh git history after filling author details
+* b440e4a docs: fill in author name and student id
+* 0258b22 docs: add exported git history for v1.0
 *   a94925d merge: integrate documentation and two-page report
 |\  
 | * 4bace29 (feat/docs-report) docs: add declaration, two-page report (md/docx/pdf) and history script
@@ -47,7 +50,7 @@
 feat/analysis-pipeline d681e6d feat: wire end-to-end CLI pipeline with logging and summaries
   feat/docs-report       4bace29 docs: add declaration, two-page report (md/docx/pdf) and history script
   feat/tests-results     abe0b45 results: add 1,404-paper tables, six figures and run log
-* main                   b440e4a docs: fill in author name and student id
+* main                   85ce84f docs: correct the learning-leak counts and table totals
 ```
 
 ## 3. 标签（`git tag -n`）
@@ -81,6 +84,9 @@ v1.0            v1.0: reproducible GenAI-education bibliometric pipeline, result
 | a94925d | 2026-12-30 | merge: integrate documentation and two-page report |
 | 0258b22 | 2026-12-30 | docs: add exported git history for v1.0 |
 | b440e4a | 2026-12-31 | docs: fill in author name and student id |
+| a39b566 | 2026-12-31 | docs: refresh git history after filling author details |
+| 1a4ef14 | 2026-12-31 | fix: document previously undocumented helper functions |
+| 85ce84f | 2026-12-31 | docs: correct the learning-leak counts and table totals |
 
 ## 5. 工作流说明
 
