@@ -25,7 +25,7 @@
 
 - **Kaggle 数据集**：`rajandasguptaml/human-ai-interaction-research-2015-2026-openalex`
   （https://www.kaggle.com/datasets/rajandasguptaml/human-ai-interaction-research-2015-2026-openalex）
-  - 16,443 条 OpenAlex 题录（2015–2026），2026-11-23 构建；含标题、DOI、年份、类型、期刊、摘要（无）、OpenAlex 关键词、主题、被引等 44 列。
+  - 16,443 条 OpenAlex 题录（2015–2026），2026-11-23 构建；含标题、DOI、年份、类型、期刊、OpenAlex 关键词、主题、被引等 44 列（**无摘要**）。
   - 该数据集由三条 OpenAlex 检索（human-AI interaction / human-centered AI / HCI×LLM）汇总而成，作者声明其元数据与再分发为 **CC0 1.0**；底层 OpenAlex 元数据同为 CC0。
 - **随仓库快照**：`data/raw/works_openalex_hai_2026-11-23.csv.gz`（3.93 MB，压缩自 Kaggle 的 `works.csv`，原文件 14.83 MB）；校验值、许可证、获取日期见 `data/raw/META.json` 与 `data/DATA.md`。
 - **许可**：代码与文档随课程作业提交；数据为 CC0，允许再分发与二次分析，引用信息见 `data/DATA.md` 第 1 节。
@@ -85,6 +85,7 @@ cd genai-edu-biblio
 python -m venv .venv
 # Windows PowerShell: .venv\Scripts\Activate.ps1 ；Git Bash: source .venv/Scripts/activate
 .venv/Scripts/python.exe -m pip install -e ".[dev]"
+# Linux/macOS：把 .venv/Scripts/python.exe 换成 .venv/bin/python（下同）
 ```
 
 依赖：`numpy pandas matplotlib networkx PyYAML adjustText`；开发依赖：`pytest scipy`。
@@ -99,19 +100,19 @@ python -m genaiedu run --config config.example.yaml
 
 - 读取 `data/raw/works_openalex_hai_2026-11-23.csv.gz`（无需联网）。
 - 约 12 秒后写出 `results/tables/`、`results/figures/`、`results/run.log`、`results/tables/run_summary.json`。
-- 可选 `--output some_dir` 覆盖输出根目录（测试用）。
+- 可选 `--output <目录>` 覆盖输出根目录（相对路径按项目根解析，测试用）。
 
 ### 运行测试
 
 ```bash
 python -m pytest -q
-# 28 passed in ~16s
+# 28 passed（约 15 秒）
 ```
 
 ### 结果复现核对
 
 ```bash
-python -m genaiedu run --config config.example.yaml --output /tmp/repro
+python -m genaiedu run --config config.example.yaml --output repro_check
 ```
 
 再次运行应得到相同的行数（1,404）、年份分布（49/143/366/846）、47 个网络节点、101 条边、9 个社区（6 个 ≥2 个概念）与 Q = 0.463；图与表由同一份 table 重绘。所有随机过程固定 `seed: 42`（Louvain、置换检验；本项目本身是确定性分析）。
@@ -135,9 +136,9 @@ python -m genaiedu run --config config.example.yaml --output /tmp/repro
 | `screening_flow.csv` | 5 步筛选漏斗（16,443 → 15,517 → 1,517 → 1,424 → 1,404） |
 | `removed_duplicates.csv` | 去重剔除的 20 条记录（标题、年份、重复对象、原因） |
 | `corpus_filtered.csv` | 最终 1,404 条语料（21 列，便于二次分析） |
-| `yearly_counts.csv` / `yearly_type_counts.csv` / `topic_profile.csv` | 年度量、年度×类型、主要 OpenAlex 主题 |
+| `yearly_counts.csv` / `yearly_type_counts.csv` / `topic_profile.csv` | 年度发文量、年度×类型、主要 OpenAlex 主题 |
 | `keyword_frequency.csv` | 3,768 个归并后关键词的 DF、份额、是否达阈值、角色（concept/context） |
-| `synonym_impact_top20.csv` | 归并前后 Top 20 关键词对照（去重后的差异证据） |
+| `synonym_impact_top20.csv` | 归并前后 Top 20 关键词对照（同义词归并前后的差异证据） |
 | `keyword_year.csv` | 55 个达标关键词的逐年计数与份额 |
 | `period_comparison.csv` | 2023–24 vs 2025–26 份额及百分点差（全部 55 个） |
 | `cooccurrence_edges.csv` | 101 条共现边（共现次数 + cosine） |
@@ -154,7 +155,7 @@ python -m genaiedu run --config config.example.yaml --output /tmp/repro
 - 1,404 篇：article 798、conference-paper 320、preprint 156、review 66、book-chapter 64；740 个来源期刊/会议。
 - 年份：**49 / 143 / 366 / 846**（2023→2026）；2026 为残年（数据截至 2026-11-23），图中以斜纹标注。
 - 语言：英文 1,379（98.2%）；开放获取 1,062（75.6%）；有 DOI 1,369（97.5%）。
-- 主要 OpenAlex 主题：Artificial Intelligence in Education 664（47.3%）、AI in Healthcare and Education 217（15.5%）、Design Education and Practice 109（7.8%）、Intelligent Tutoring Systems 84（6.0%）。
+- 主要 OpenAlex 主题：Artificial Intelligence in Education 664（47.3%）、Artificial Intelligence in Healthcare and Education 217（15.5%）、Design Education and Practice 109（7.8%）、Intelligent Tutoring Systems and Adaptive Learning 84（6.0%）。
 
 ### 7.2 关键词结构（同义词归并后）
 
@@ -198,7 +199,7 @@ Top 10：Generative AI 680（48.4%）、Human-AI collaboration 533（38.0%）、
 3. **关键词是 OpenAlex 关键词**（非作者关键词），且覆盖不完整、写法不统一；同义词归并由人工定义，可能漏并或过并。
 4. **主题图/C1 象限**：中位数划分对社区数与数值敏感；C1 的“Emerging or declining”是惯例标签，不宜按字面理解。
 5. **2026 为残年**（截至 2026-11-23，占 60.3%）且来源检索本身随时间偏向英文/预印本，年度增长部分反映收录增长。
-6. **剔除 8 个检索/语境泛词只影响网络，不改变频次表**；这是分析选择，读者可在 `configs/stopwords.yaml` 中调整。
+6. **8 个语境词（Generative AI、ChatGPT / GPT 等）保留在频次表但不进共现网络**，另 8 个泛词按 `removed` 直接移出统计；这是分析选择，读者可在 `configs/stopwords.yaml` 中调整。
 7. **预印本占 11.1%、会议论文 22.8%**：类型混合且质量不一；未做被引加权分析。
 
 ## 9. 常见问题（FAQ）

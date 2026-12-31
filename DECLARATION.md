@@ -24,7 +24,7 @@
 - 使用工具：WorkBuddy 编码助手（AI Agent，本地工作区）。
 - 使用环节：需求细化、Kaggle 数据集检索/下载、代码生成与调试、测试编写、图表实现、文档与报告初稿。
 - 审查与验证：
-  - AI 的 5 个错误/不适用之处（其中 3 个实质性：选错底库、教育正则被 "learning" 污染、轻信数据卡）由检查流程（统计核查、单测、目视图表）与本人复核发现并修正，记录于 `docs/AI_USAGE.md` 第 2–3 节；
+  - AI 的 5 个错误/不适用之处（其中 3 个实质性：选错底库、教育正则被“learning”污染、轻信数据卡）由检查流程（统计核查、单测、目视图表）与本人复核发现并修正，记录于 `docs/AI_USAGE.md` 第 2–3 节；
   - 28 个 pytest 与已知答案断言（cosine=0.8165、筛选漏斗、ARI、主题图象限）固化了关键计算，记录于 `docs/TESTING.md`；
   - 所有报告数字均与 `results/tables/`、`run.log` 对齐，未经“AI 说合理”直接采用。
 - 详细交互（5 次）与核心归属见 `docs/AI_USAGE.md`。
@@ -33,6 +33,6 @@
 
 - 数据：Das Gupta, R. (2026). *Human-AI Interaction Research 2015–2026 (OpenAlex)*. Kaggle. https://www.kaggle.com/datasets/rajandasguptaml/human-ai-interaction-research-2015-2026-openalex （CC0）；底层 OpenAlex（OurResearch，CC0）。
 - 库：numpy、pandas、matplotlib、networkx（Louvain）、PyYAML、adjustText、pytest；算法：Salton cosine、Louvain、Callon thematic map、Adjusted Rand Index（实现见 `src/genaiedu/analyze.py`）。
-- 本文与图表由本仓库代码生成，无手工修改的结果图。
+- 本报告与图表由本仓库代码生成，无手工修改的结果图。
 
 签名：李重洋（电子签名）   日期：2026-12-31

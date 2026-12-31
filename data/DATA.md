@@ -63,7 +63,7 @@
 
 ## 4. 关键词清洗与归并
 
-- 原始关键词：`|` 分隔 → 小写、合并空白、去重；最终 1,404 篇原始关键词共 **3,865** 个不同写法（1 篇归并后无关键词）。
+- 原始关键词：`|` 分隔 → 小写、合并空白、去重；最终 1,404 篇原始关键词共 **3,865** 个不同写法（其中 1 篇原始记录本身没有关键词）。
 - 同义词归并：`configs/synonyms.yaml` 的 **27 组**规则、**108 个别名**（共 135 种写法），例如：
   - `Generative AI` ← genai, generative artificial intelligence
   - `Large language models` ← large language model, llm, llms, generative large language models
@@ -79,7 +79,7 @@
 - 1,404 篇；年份 2023: **49** / 2024: **143** / 2025: **366** / 2026: **846**（2026 截至 2026-11-23，为残年）。
 - 类型：article 798、conference-paper 320、preprint 156、review 66、book-chapter 64。
 - 语言：en 1,379、it 6、id 5、es 3、vi 2；开放获取 1,062（75.6%）；有 DOI 1,369（97.5%）。
-- 非空来源期刊/会议 740 个；Top：arXiv 61、Zenodo 47、LNCS 43、SSRN 22、CCIS 18、Frontiers in Psychology 17。
+- 非空来源期刊/会议 740 个；Top（简写）：arXiv 61、Zenodo 47、LNCS 43、SSRN 22、CCIS 18、Frontiers in Psychology 17。
 - 缺失字段（最终语料）：`doi` 35、`venue` 27、`publisher` 200、`keywords` 1、`first_author` 6、`countries` 213、`fwci` 156；均按缺失保留，未用 0 填充。
 
 ## 6. 使用限制

@@ -65,7 +65,7 @@
 ## 4. 核心工作的归属
 
 - **问题定义**：作者选定方向 B、关键词 “generative AI + education/teaching”，确认以“人机交互语料中的教育子集”作为研究对象；AI 将其细化为 RQ1–RQ4 并给出筛选/验证设计。
-- **算法选择**：Louvain 社区+余弦共现+中位数主题图+ARI 敏感性+置换检验由 AI 建议，作者确认后采用；同义词/停用词/语境词表由 AI 起草、作者复核（提交前请再检查一遍 `configs/synonyms.yaml` 与 `stopwords.yaml` 的合理性）。
+- **算法选择**：Louvain 社区+余弦共现+中位数主题图+ARI 敏感性+置换检验由 AI 建议，作者确认后采用；同义词/停用词/语境词表由 AI 起草、作者复核，词表内容见 `configs/synonyms.yaml` 与 `configs/stopwords.yaml`。
 - **结果验证**：AI 编写 28 个测试、把筛选漏斗与已知答案（cosine=0.8165、漏斗计数、ARI=-0.5 等）固化为自动断言；作者复核 `results/` 中的关键数字（1,404、49/143/366/846、47 节点/101 边/9 社区、Q=0.463、负对照 p=0.005）与图表。
 - **代码范围**：`src/genaiedu/*.py`、`tests/*.py`、`scripts/write_git_history.py`、本文件与 `docs/report.md` 的文字初稿、绘图代码均为 AI 生成并经过多轮调试；Git 仓库由作者初始化（`git init`、身份配置），后续提交、分支、合并与打标签在作者逐步核对下执行，过程见 `docs/GIT_HISTORY.md`。
 
