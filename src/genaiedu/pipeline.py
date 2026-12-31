@@ -57,6 +57,14 @@ def _resolve(root: Path, value: str | Path) -> Path:
     return path if path.is_absolute() else (root / path).resolve()
 
 
+def _display_path(path: Path, root: Path) -> str:
+    """Return a project-relative POSIX path when possible, else the absolute path."""
+    try:
+        return path.resolve().relative_to(root.resolve()).as_posix()
+    except ValueError:
+        return str(path)
+
+
 def _setup_logging(log_path: Path) -> None:
     """Send INFO logs to both the run log file and the console."""
     LOGGER.setLevel(logging.INFO)
@@ -373,7 +381,7 @@ def run_pipeline(config_path: str | Path, output_root: str | Path | None = None)
         out_dir=figures_dir,
         dpi=dpi,
     )
-    LOGGER.info("wrote %d figures to %s", len(figures), figures_dir)
+    LOGGER.info("wrote %d figures to %s", len(figures), _display_path(figures_dir, root))
 
     # ---------- summary ----------
     ari_values = sens_df["ari_vs_base"].dropna().astype(float)
@@ -436,12 +444,19 @@ def run_pipeline(config_path: str | Path, output_root: str | Path | None = None)
             "negative_control": control_summary,
         },
         "outputs": {
-            "tables_dir": str(tables_dir),
-            "figures_dir": str(figures_dir),
-            "run_log": str(log_path),
-            "figures": figures,
+            "tables_dir": _display_path(tables_dir, root),
+            "figures_dir": _display_path(figures_dir, root),
+            "run_log": _display_path(log_path, root),
+            "figures": {
+                key: {fmt: _display_path(Path(value), root) for fmt, value in formats.items()}
+                for key, formats in figures.items()
+            },
         },
     }
     io.write_json(summary, tables_dir / "run_summary.json")
-    LOGGER.info("done in %.1f s; summary: %s", (datetime.now(timezone.utc) - started).total_seconds(), tables_dir / "run_summary.json")
+    LOGGER.info(
+        "done in %.1f s; summary: %s",
+        (datetime.now(timezone.utc) - started).total_seconds(),
+        _display_path(tables_dir / "run_summary.json", root),
+    )
     return summary

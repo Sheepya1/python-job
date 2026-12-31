@@ -1,7 +1,7 @@
 {
   "package": "genaiedu",
   "version": "1.0.0",
-  "generated_at": "2026-12-30T09:19:19+00:00",
+  "generated_at": "2026-12-31T06:09:10+00:00",
   "config": "config.example.yaml",
   "seed": 42,
   "raw": {
@@ -218,33 +218,33 @@
     }
   },
   "outputs": {
-    "tables_dir": "E:\\GAMES\\work\\研一上作业\\Python学习\\期末作业\\genai-edu-biblio\\results\\tables",
-    "figures_dir": "E:\\GAMES\\work\\研一上作业\\Python学习\\期末作业\\genai-edu-biblio\\results\\figures",
-    "run_log": "E:\\GAMES\\work\\研一上作业\\Python学习\\期末作业\\genai-edu-biblio\\results\\run.log",
+    "tables_dir": "results/tables",
+    "figures_dir": "results/figures",
+    "run_log": "results/run.log",
     "figures": {
       "fig1": {
-        "png": "E:\\GAMES\\work\\研一上作业\\Python学习\\期末作业\\genai-edu-biblio\\results\\figures\\fig1_corpus_overview.png",
-        "pdf": "E:\\GAMES\\work\\研一上作业\\Python学习\\期末作业\\genai-edu-biblio\\results\\figures\\fig1_corpus_overview.pdf"
+        "png": "results/figures/fig1_corpus_overview.png",
+        "pdf": "results/figures/fig1_corpus_overview.pdf"
       },
       "fig2": {
-        "png": "E:\\GAMES\\work\\研一上作业\\Python学习\\期末作业\\genai-edu-biblio\\results\\figures\\fig2_top_keywords.png",
-        "pdf": "E:\\GAMES\\work\\研一上作业\\Python学习\\期末作业\\genai-edu-biblio\\results\\figures\\fig2_top_keywords.pdf"
+        "png": "results/figures/fig2_top_keywords.png",
+        "pdf": "results/figures/fig2_top_keywords.pdf"
       },
       "fig3": {
-        "png": "E:\\GAMES\\work\\研一上作业\\Python学习\\期末作业\\genai-edu-biblio\\results\\figures\\fig3_cooccurrence_network.png",
-        "pdf": "E:\\GAMES\\work\\研一上作业\\Python学习\\期末作业\\genai-edu-biblio\\results\\figures\\fig3_cooccurrence_network.pdf"
+        "png": "results/figures/fig3_cooccurrence_network.png",
+        "pdf": "results/figures/fig3_cooccurrence_network.pdf"
       },
       "fig4": {
-        "png": "E:\\GAMES\\work\\研一上作业\\Python学习\\期末作业\\genai-edu-biblio\\results\\figures\\fig4_thematic_map.png",
-        "pdf": "E:\\GAMES\\work\\研一上作业\\Python学习\\期末作业\\genai-edu-biblio\\results\\figures\\fig4_thematic_map.pdf"
+        "png": "results/figures/fig4_thematic_map.png",
+        "pdf": "results/figures/fig4_thematic_map.pdf"
       },
       "fig5": {
-        "png": "E:\\GAMES\\work\\研一上作业\\Python学习\\期末作业\\genai-edu-biblio\\results\\figures\\fig5_concept_evolution_heatmap.png",
-        "pdf": "E:\\GAMES\\work\\研一上作业\\Python学习\\期末作业\\genai-edu-biblio\\results\\figures\\fig5_concept_evolution_heatmap.pdf"
+        "png": "results/figures/fig5_concept_evolution_heatmap.png",
+        "pdf": "results/figures/fig5_concept_evolution_heatmap.pdf"
       },
       "fig6": {
-        "png": "E:\\GAMES\\work\\研一上作业\\Python学习\\期末作业\\genai-edu-biblio\\results\\figures\\fig6_period_change.png",
-        "pdf": "E:\\GAMES\\work\\研一上作业\\Python学习\\期末作业\\genai-edu-biblio\\results\\figures\\fig6_period_change.pdf"
+        "png": "results/figures/fig6_period_change.png",
+        "pdf": "results/figures/fig6_period_change.pdf"
       }
     }
   }
