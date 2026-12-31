@@ -1,15 +1,15 @@
 # DECLARATION.md — 原创性与 AI 使用声明
 
-> 提交前请填写【】中的个人信息；本文件随仓库提交。
+> 本文件随仓库提交；仓库地址在首次 push 后补填。
 
 ## 1. 基本信息
 
 - 项目名称：genaiedu — 生成式 AI 教育研究的可复现文献计量工具（方向 B）
-- 姓名：【提交前填写】
-- 学号：【提交前填写】
+- 姓名：李重洋
+- 学号：S261233070
 - 课程：研究生 Python 程序设计（期末大作业）
-- 提交日期：【提交前填写，如 2027-01-xx】
-- 仓库地址：【提交前填写：GitHub / Gitee / 学校 GitLab URL】
+- 提交日期：2026-12-31
+- 仓库地址：（待首次 push 后补填：GitHub / Gitee / 学校 GitLab URL）
 - 最终版本：`v1.0`（commit：`git rev-parse HEAD` 或 `git describe --tags` 查看）
 
 ## 2. 原创性声明
@@ -35,4 +35,4 @@
 - 库：numpy、pandas、matplotlib、networkx（Louvain）、PyYAML、adjustText、pytest；算法：Salton cosine、Louvain、Callon thematic map、Adjusted Rand Index（实现见 `src/genaiedu/analyze.py`）。
 - 本文与图表由本仓库代码生成，无手工修改的结果图。
 
-签名：【提交前手写/电子签名】   日期：【提交前填写】
+签名：李重洋（电子签名）   日期：2026-12-31

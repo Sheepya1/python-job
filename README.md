@@ -37,7 +37,7 @@ genai-edu-biblio/
 ├── pyproject.toml                # 打包与依赖（含 dev 依赖）
 ├── config.example.yaml           # 可直接运行的示例配置（全部报告结果即由此产生）
 ├── .gitignore
-├── DECLARATION.md                # 原创性与 AI 使用声明（提交前填写姓名/学号）
+├── DECLARATION.md                # 原创性与 AI 使用声明（含姓名学号与 AI 使用披露）
 ├── configs/
 │   ├── queries.yaml              # 来源数据集 3 条检索式 + 筛选正则 + 类型规则
 │   ├── synonyms.yaml             # 27 组同义词归并（OpenAlex 关键词，108 个别名）
@@ -209,10 +209,10 @@ Top 10：Generative AI 680（48.4%）、Human-AI collaboration 533（38.0%）、
 ## 10. 报告、AI 使用与 Git 材料
 
 - 报告：`docs/report.md`、`docs/report.docx` 与 `docs/report.pdf`（2 页，已由 Word 导出）。
-- 答辩演示（可选）：`defense/genai-edu_答辩_5页.pptx`（5 页：封面 / 研究问题与筛选漏斗 / 共现社区 / 两期演化 / 证据与现场可改；封面姓名学号为占位，提交前替换）。
+- 答辩演示（可选）：`defense/genai-edu_答辩_5页.pptx`（5 页：封面 / 研究问题与筛选漏斗 / 共现社区 / 两期演化 / 证据与现场可改；封面署名为李重洋 / S261233070）。
 - AI 使用记录：`docs/AI_USAGE.md`（5 次交互、5 个 AI 错误/不适用之处及修正、核心设计归属）。
 - 测试记录：`docs/TESTING.md`；Git 过程：`docs/GIT_HISTORY.md`（运行 `scripts/write_git_history.py` 生成）。
-- 声明：`DECLARATION.md`（姓名/学号/仓库地址提交前填写）。
+- 声明：`DECLARATION.md`（仓库地址待首次 push 后补填）。
 
 ## 11. 引用
 
