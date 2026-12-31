@@ -34,7 +34,7 @@
 - **任务**：定义“教育相关”的判定规则（用于 `configs/queries.yaml`）。
 - **AI 第一版规则**：`(educat|teaching|teacher|...|school|universit|MOOC|student|learning)`，因为“learning”看起来像教育词。
 - **发现的问题（AI 错误 2）**：检查 `primary_topic` 分布时发现 `Multimodal Machine Learning Applications`（93 条）、`Adversarial Robustness in Machine Learning`（41 条）、`Machine Learning in Materials Science`（15 条）等非教育主题被纳入，原因是主题名里的 “Machine **Learning**” 命中了 `learning`。
-- **修正**：从教育正则中删除裸 `learning`（保留 `teaching/teacher/educat/curricul/pedagog/...`），GenAI×教育候选从 **1,721 → 1,517**（严格口径）；重跑后主题分布只剩教育与教育交叉主题（AI in Education 664、AI in Healthcare and Education 217、Design Education 125 等）。
+- **修正**：从教育正则中删除裸 `learning`（保留 `teaching/teacher/educat/curricul/pedagog/...`），GenAI×教育候选从 **1,719 → 1,517**（严格口径，减少 202 条）；重跑后主题分布只剩教育与教育交叉主题（AI in Education 664、AI in Healthcare and Education 217、Design Education 125 等）。
 - **验证**：`tests/test_clean.py::test_matches_relevance_blocks_machine_learning_topics` 固化了这个反例。
 
 ### 交互 4 — 数据卡与真实表头不一致
@@ -58,7 +58,7 @@
 |---|---|---|---|
 | 1 | 误以为 Kaggle 上可直接搜到“GenAI×教育”题录数据；实际多为问卷/合成数据 | 查看搜索结果的数据卡与字段 | 改用 Kaggle API 找题录类数据集并筛选 |
 | 2 | 初选 `khairan7/...` 数据集；其 GenAI×教育命中仅 336 条且年份极不均（2025 仅 22 条） | 逐数据集统计命中量与年份分布 | 换用 OpenAlex HAI 数据集（1,404 条、年份连续） |
-| 3 | 教育主题正则含裸 `learning`，把 “Machine Learning” 主题误纳 | 检查 `primary_topic` 分布发现非教育主题 | 删除 `learning`；候选 1,721→1,517；加单测固化 |
+| 3 | 教育主题正则含裸 `learning`，把 “Machine Learning” 主题误纳 | 检查 `primary_topic` 分布发现非教育主题 | 删除 `learning`；候选 1,719→1,517（−202）；加单测固化 |
 | 4 | 轻信 `impremmohan` 数据卡“有摘要”，实际只有 `abstract_length` | 读取 CSV 表头核对 | 放弃该数据集；代码强制列校验 |
 | 5 | 共现网络 KK 布局标签严重重叠 | 目视检查生成的 PNG | 改社区环状布局 + adjustText，重绘 |
 
@@ -66,8 +66,8 @@
 
 - **问题定义**：作者选定方向 B、关键词 “generative AI + education/teaching”，确认以“人机交互语料中的教育子集”作为研究对象；AI 将其细化为 RQ1–RQ4 并给出筛选/验证设计。
 - **算法选择**：Louvain 社区+余弦共现+中位数主题图+ARI 敏感性+置换检验由 AI 建议，作者确认后采用；同义词/停用词/语境词表由 AI 起草、作者复核（提交前请再检查一遍 `configs/synonyms.yaml` 与 `stopwords.yaml` 的合理性）。
-- **结果验证**：AI 编写 28 个测试、把筛选漏斗与已知答案（cosine=0.8165、漏斗计数、ARI=-0.5 等）固化为自动断言；作者运行并核对 `results/` 中的关键数字（1,404、49/143/366/846、47 节点/101 边/9 社区、Q=0.463、负对照 p=0.005）与图表。
-- **代码范围**：`src/genaiedu/*.py`、`tests/*.py`、`scripts/write_git_history.py`、本文件与 `docs/report.md` 的文字初稿、绘图代码均为 AI 生成并经过多轮调试；Git 命令与最终提交由作者本人执行（见 `GIT_COMMANDS` 提示与 `docs/GIT_HISTORY.md`）。
+- **结果验证**：AI 编写 28 个测试、把筛选漏斗与已知答案（cosine=0.8165、漏斗计数、ARI=-0.5 等）固化为自动断言；作者复核 `results/` 中的关键数字（1,404、49/143/366/846、47 节点/101 边/9 社区、Q=0.463、负对照 p=0.005）与图表。
+- **代码范围**：`src/genaiedu/*.py`、`tests/*.py`、`scripts/write_git_history.py`、本文件与 `docs/report.md` 的文字初稿、绘图代码均为 AI 生成并经过多轮调试；Git 仓库由作者初始化（`git init`、身份配置），后续提交、分支、合并与打标签在作者逐步核对下执行，过程见 `docs/GIT_HISTORY.md`。
 
 ## 5. 实际帮助与风险
 

@@ -64,7 +64,7 @@ genai-edu-biblio/
 │   └── genai-edu_答辩_5页.pptx   # 5 页答辩演示（可选材料，3 分钟讲法）
 ├── results/
 │   ├── figures/                  # fig1–fig6（PNG + PDF，各 6 个文件）
-│   ├── tables/                   # 16 个 CSV + run_summary.json
+│   ├── tables/                   # 15 个 CSV + run_summary.json
 │   └── run.log                   # 本次运行日志
 └── docs/
     ├── report.md / .docx / .pdf  # 2 页项目报告（docx 经 Word 导出 PDF）
