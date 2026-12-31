@@ -176,7 +176,7 @@ Top 10：Generative AI 680（48.4%）、Human-AI collaboration 533（38.0%）、
 | C5 | 6 | AI ethics, Algorithmic bias, clinical decision support, curriculum development, Data privacy, artificial intelligence in healthcare | Basic / transversal |
 | C6 | 4 | human-ai co-creation, creativity, idea generation, design education | Niche themes |
 
-> 主题图按中位数把 6 个簇分成四象限（图 4）。C1 按规则落在“低中心度、低密度”象限，但它有 10 个概念、是第二大簇，中心度（1.33）也接近中位数（1.49）——更像一个自洽的应用型簇，不应按象限名直接解读为“衰退”。
+> 主题图按中位数把 6 个簇分成四象限（图 4）。C1 按规则落在“低中心度、低密度”象限，但它有 10 个概念（概念数最多，DF 合计 482 仅次于 C2 的 591），中心度（1.33）也接近中位数（1.49）——更像一个自洽的应用型簇，不应按象限名直接解读为“衰退”。
 
 ### 7.4 2023–24 → 2025–26 的份额变化（n = 192 → 1,212）
 

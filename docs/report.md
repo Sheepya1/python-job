@@ -12,7 +12,7 @@ ChatGPT 发布后，生成式 AI 进入教育研究的速度很快，但领域�
 
 数据取自 Kaggle 公开数据集 `human-ai-interaction-research-2015-2026-openalex`（Das Gupta, 2026；CC0）：16,443 条 OpenAlex 题录，快照 2026-11-23，含标题、DOI、年份、类型、期刊、OpenAlex 关键词（约 8 个/篇）、主题、被引等 44 列，**无摘要**。来源为 human-AI interaction（取 19,512 条命中里被引最高的 10,000 条）、human-centered AI、HCI×LLM 三族检索的并集；故本语料只是“该人机交互文献中的教育子集”，不能外推到全部 GenAI 教育研究。
 
-预处理由 `python -m genaiedu run --config config.example.yaml` 一次完成，形成五步筛选漏斗（图 1a）：16,443 条原始记录 → 年份 2023–2026 保留 15,517 → 标题/关键词命中 GenAI 词表且 `primary_topic` 命中教育主题保留 1,517 → 保留 article、conference-paper、preprint、review、book-chapter 五类 1,424 → 按规范化 DOI 与标题去重得 **1,404**。最终语料：2023 年 49 篇、2024 年 143、2025 年 366、2026 年 846（截至 11-23，残年）；article 798、conference-paper 320、preprint 156、review 66、book-chapter 64；英文占 98.2%；OpenAlex 主主题以 Artificial Intelligence in Education（664 篇，47.3%）为主。去重剔除 20 条，全部为标题规范化后重复（按被引最高、年份最新保留）；缺失字段（DOI 35、venue 27、keywords 1 等）保留为空，不以 0 填充。
+预处理由 `python -m genaiedu run --config config.example.yaml` 一次完成，形成五步筛选漏斗（逐级计数见 `results/tables/screening_flow.csv`）：16,443 条原始记录 → 年份 2023–2026 保留 15,517 → 标题/关键词命中 GenAI 词表且 `primary_topic` 命中教育主题保留 1,517 → 保留 article、conference-paper、preprint、review、book-chapter 五类 1,424 → 按规范化 DOI 与标题去重得 **1,404**。最终语料：2023 年 49 篇、2024 年 143、2025 年 366、2026 年 846（截至 11-23，残年）；article 798、conference-paper 320、preprint 156、review 66、book-chapter 64；英文占 98.2%；OpenAlex 主主题以 Artificial Intelligence in Education（664 篇，47.3%）为主。去重剔除 20 条，全部为标题规范化后重复（按被引最高、年份最新保留）；缺失字段（DOI 35、venue 27、keywords 1 等）保留为空，不以 0 填充。
 
 ## 3　方法、程序流程与核心设计
 
@@ -33,9 +33,9 @@ ChatGPT 发布后，生成式 AI 进入教育研究的速度很快，但领域�
 
 **共现社区**：47 个概念形成 6 个 ≥2 概念的社区（另 3 个孤立概念：trust in AI、cooperative learning、clinical reasoning），Q=0.463。C1（10）智能辅导与评估：Chatbots、Personalized learning、Intelligent tutoring systems、Student engagement、AI feedback、Automated assessment、cognitive load、Learner autonomy、programming education、scaffolding；C2（9）AI 素养与自主学习：AI literacy、Higher education、critical thinking、Student self-regulation、metacognition、ai-assisted learning、cognitive offloading、Student agency、student motivation；C3（8）学术诚信与 AI 辅助写作：Academic integrity、prompt engineering、academic writing、AI governance、ai-assisted writing、authorship、agentic AI、prompt literacy；C4（7）教师发展与感知：Teacher professional development、Student perceptions、K-12 education、Pre-service teachers、instructional design、Self-efficacy、Teacher perceptions；C5（6）伦理、偏见与医疗应用：AI ethics、Algorithmic bias、clinical decision support、curriculum development、Data privacy、artificial intelligence in healthcare；C6（4）人机共创与创造力：human-ai co-creation、creativity、idea generation、design education。主题图上 C3 位于 Motor（高中心度、高密度），C2/C5 位于 Basic/transversal，C4/C6 位于 Niche；C1 按中位数规则落在“Emerging or declining”象限，但它有 10 个概念、中心度 1.33 仅略低于中位数 1.49，更像边界清晰、对外联动较少的应用型簇，不宜按象限名解读为衰退。
 
-**演化（图 1b）**：ChatGPT / GPT 份额 47.4% → 15.3%（−32.0 pp），human-computer interaction −9.1 pp，Large language models 31.8% → 25.8%（−6.0 pp），Data privacy −3.5 pp，Academic integrity −3.1 pp；上升侧 Human-AI collaboration +9.6 pp、**AI literacy 4.7% → 12.4%（+7.7 pp）**、Generative AI +7.2 pp、critical thinking +4.3 pp、Student self-regulation +3.6 pp、Intelligent tutoring systems +3.5 pp、Teacher professional development 与 cognitive offloading 各 +3.0 pp。综合两期结果可谨慎概括为：以具体工具名称为中心的话题在退潮，而以素养、高阶思维、自我调节与教师发展等“能力/过程”概念的讨论在上升；2026 占后期样本 70%，该对比应视为描述性而非预测。
+**演化（图 1）**：ChatGPT / GPT 份额 47.4% → 15.3%（−32.0 pp），human-computer interaction −9.1 pp，Large language models 31.8% → 25.8%（−6.0 pp），Data privacy −3.5 pp，Academic integrity −3.1 pp；上升侧 Human-AI collaboration +9.6 pp、**AI literacy 4.7% → 12.4%（+7.7 pp）**、Generative AI +7.2 pp、critical thinking +4.3 pp、Student self-regulation +3.6 pp、Intelligent tutoring systems +3.5 pp、Teacher professional development 与 cognitive offloading 各 +3.0 pp。综合两期结果可谨慎概括为：以具体工具名称为中心的话题在退潮，而以素养、高阶思维、自我调节与教师发展等“能力/过程”概念的讨论在上升；2026 占后期样本 70%，该对比应视为描述性而非预测。
 
-![图 1　2023–24 与 2025–26 的关键词份额变化。(a) 检索/语境词；(b) 实质概念中变化最大的前 7 个上升与 7 个下降概念。](results/figures/fig6_period_change.png)
+![图 1　2023–24 与 2025–26 的关键词份额变化。(a) 检索/语境词；(b) 实质概念中变化最大的前 7 个上升与 7 个下降概念。](../results/figures/fig6_period_change.png)
 
 ## 6　局限、失败案例与后续改进
 
