@@ -71,6 +71,7 @@ def setup_style() -> None:
 
 
 def _save(fig: plt.Figure, stem: str, out_dir: str | Path, dpi: int = 300, formats: Sequence[str] = ("png", "pdf")) -> dict[str, str]:
+    """Save a figure in every requested format and return the written paths."""
     out_path = Path(out_dir)
     out_path.mkdir(parents=True, exist_ok=True)
     written: dict[str, str] = {}

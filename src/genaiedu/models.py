@@ -20,6 +20,7 @@ class DataSchemaError(ValueError):
 
 
 def _to_int(value: Any, *, default: int = 0) -> int:
+    """Convert a raw cell to int, falling back to ``default`` on blank values."""
     if value is None:
         return default
     text = str(value).strip()
@@ -32,6 +33,7 @@ def _to_int(value: Any, *, default: int = 0) -> int:
 
 
 def _to_optional_int(value: Any) -> int | None:
+    """Convert a raw cell to int or ``None`` when blank or non-numeric."""
     if value is None:
         return None
     text = str(value).strip()
@@ -44,6 +46,7 @@ def _to_optional_int(value: Any) -> int | None:
 
 
 def _to_optional_float(value: Any) -> float | None:
+    """Convert a raw cell to float or ``None`` when blank or non-numeric."""
     if value is None:
         return None
     text = str(value).strip()
@@ -56,6 +59,7 @@ def _to_optional_float(value: Any) -> float | None:
 
 
 def _to_bool(value: Any) -> bool:
+    """Convert common truthy / falsy spreadsheet strings to bool."""
     if isinstance(value, bool):
         return value
     return str(value).strip().lower() in {"1", "true", "yes", "y"}
@@ -162,15 +166,19 @@ class Corpus:
     papers: list[Paper]
 
     def __post_init__(self) -> None:
+        """Validate that the corpus holds only :class:`Paper` instances."""
         self.papers = list(self.papers)
 
     def __len__(self) -> int:
+        """Number of papers in the corpus."""
         return len(self.papers)
 
     def __iter__(self):
+        """Iterate over papers in insertion order."""
         return iter(self.papers)
 
     def __getitem__(self, item):
+        """Return one paper or a slice of papers."""
         return self.papers[item]
 
     @classmethod
@@ -193,6 +201,7 @@ class Corpus:
         return Corpus([paper for paper in self.papers if predicate(paper)])
 
     def year_counts(self) -> dict[int, int]:
+        """Map publication year to number of papers, skipping missing years."""
         counts: dict[int, int] = {}
         for paper in self.papers:
             if paper.year is not None:
@@ -200,6 +209,7 @@ class Corpus:
         return dict(sorted(counts.items()))
 
     def type_counts(self) -> dict[str, int]:
+        """Map document type to number of papers."""
         counts: dict[str, int] = {}
         for paper in self.papers:
             counts[paper.type] = counts.get(paper.type, 0) + 1

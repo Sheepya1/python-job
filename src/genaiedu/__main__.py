@@ -10,6 +10,7 @@ from .pipeline import run_pipeline
 
 
 def build_parser() -> argparse.ArgumentParser:
+    """Create the argparse parser for the ``genaiedu`` CLI."""
     parser = argparse.ArgumentParser(
         prog="genaiedu",
         description="Reproducible bibliometric analysis of generative AI in education research (2023-2026).",
@@ -27,6 +28,7 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def main(argv: Sequence[str] | None = None) -> int:
+    """Run the CLI and return a process exit code."""
     parser = build_parser()
     args = parser.parse_args(argv)
     if args.command == "run":

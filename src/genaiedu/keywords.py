@@ -40,6 +40,7 @@ class KeywordLexicon:
 
     @property
     def canonical_terms(self) -> tuple[str, ...]:
+        """Canonical keyword forms in lexicon order."""
         seen: dict[str, None] = {}
         for canonical in self.canonical_by_alias.values():
             seen.setdefault(canonical, None)

@@ -28,6 +28,11 @@ class FilterRules:
 
     @classmethod
     def from_yaml(cls, path: str | Path) -> "FilterRules":
+        """Load filter rules from a YAML file.
+
+                Raises:/n            ScreeningConfigError: if required keys are missing or malformed.
+
+        """
         data = load_yaml(path)
         filters = data.get("filters")
         if not isinstance(filters, Mapping):
@@ -64,6 +69,7 @@ class ScreeningStage:
 
     @property
     def n_excluded(self) -> int:
+        """Number of records removed at this stage."""
         return self.n_in - self.n_out
 
 

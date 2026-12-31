@@ -361,6 +361,7 @@ def thematic_map(cluster_df: pd.DataFrame, min_concepts: int = 2) -> pd.DataFram
     density_median = float(subset["density"].median())
 
     def _quadrant(row: pd.Series) -> str:
+        """Return the Callon quadrant label for one cluster row."""
         high_centrality = float(row["centrality"]) >= centrality_median
         high_density = float(row["density"]) >= density_median
         if high_centrality and high_density:
@@ -420,6 +421,7 @@ def sensitivity_analysis(
     """Run the network pipeline over a parameter grid and track stability (ARI)."""
 
     def _partition(min_df: int, min_assoc: float, resolution: float):
+        """Build communities for one (min_df, min_association, resolution) setting."""
         freq = document_frequency(papers, min_df, lexicon.context_terms)
         nodes = select_network_keywords(freq, min_df, exclude_context=True)
         edges = cooccurrence(
@@ -494,6 +496,7 @@ def negative_control(
     keyword_sets = [set(paper.keywords) & keyword_set for paper in included]
 
     def _stats(labels: Sequence[bool]) -> tuple[float, float]:
+        """Return the mean and maximum absolute share shift for one label vector."""
         n_early = sum(labels)
         n_late = len(labels) - n_early
         early_counts: Counter[str] = Counter()

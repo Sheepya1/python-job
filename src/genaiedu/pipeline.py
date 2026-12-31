@@ -52,11 +52,13 @@ FLOW_STEPS = {
 
 
 def _resolve(root: Path, value: str | Path) -> Path:
+    """Resolve a config path against the project root unless it is absolute."""
     path = Path(value)
     return path if path.is_absolute() else (root / path).resolve()
 
 
 def _setup_logging(log_path: Path) -> None:
+    """Send INFO logs to both the run log file and the console."""
     LOGGER.setLevel(logging.INFO)
     for handler in list(LOGGER.handlers):
         handler.close()
@@ -82,6 +84,7 @@ def _setup_logging(log_path: Path) -> None:
 
 
 def _paper_rows(papers: list) -> list[dict[str, Any]]:
+    """Serialise papers into the column order used by corpus_filtered.csv."""
     rows = []
     for paper in papers:
         rows.append(
@@ -113,6 +116,7 @@ def _paper_rows(papers: list) -> list[dict[str, Any]]:
 
 
 def _modularity(graph: nx.Graph, communities: dict[str, int]) -> float:
+    """Weighted Newman modularity of a partition, 0.0 for empty graphs."""
     if graph.number_of_edges() == 0 or not communities:
         return 0.0
     parts = []
