@@ -7,6 +7,8 @@
 - 分析语料：1,404 篇论文（2023: 49 / 2024: 143 / 2025: 366 / 2026: 846）
 - 运行耗时：约 12 秒（CPU，离线）
 - 测试：28 个 pytest 全部通过（离线）
+- 仓库：<https://github.com/Sheepya1/python-job>
+- 文件导览：每个文件做什么、为什么需要，见 [`docs/FILES.md`](docs/FILES.md)
 
 ---
 
@@ -70,6 +72,7 @@ genai-edu-biblio/
     ├── report.md / .docx / .pdf  # 2 页项目报告（docx 经 Word 导出 PDF）
     ├── AI_USAGE.md               # AI 使用记录（5 次交互、5 个 AI 错误/不适用及修正）
     ├── TESTING.md                # 测试记录
+    ├── FILES.md                  # 逐文件说明：作用、存在理由、对应要求
     └── GIT_HISTORY.md            # 由脚本生成的 Git 过程记录
 ```
 
@@ -212,7 +215,8 @@ Top 10：Generative AI 680（48.4%）、Human-AI collaboration 533（38.0%）、
 - 答辩演示（可选）：`defense/genai-edu_答辩_5页.pptx`（5 页：封面 / 研究问题与筛选漏斗 / 共现社区 / 两期演化 / 证据与现场可改；封面署名为李重洋 / S261233070）。
 - AI 使用记录：`docs/AI_USAGE.md`（5 次交互、5 个 AI 错误/不适用之处及修正、核心设计归属）。
 - 测试记录：`docs/TESTING.md`；Git 过程：`docs/GIT_HISTORY.md`（运行 `scripts/write_git_history.py` 生成）。
-- 声明：`DECLARATION.md`（仓库地址待首次 push 后补填）。
+- 文件导览：`docs/FILES.md`（逐个说明仓库中每个文件的作用与存在理由）。
+- 声明：`DECLARATION.md`（仓库地址 https://github.com/Sheepya1/python-job）。
 
 ## 11. 引用
 

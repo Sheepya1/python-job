@@ -1,6 +1,6 @@
 # DECLARATION.md — 原创性与 AI 使用声明
 
-> 本文件随仓库提交；仓库地址在首次 push 后补填。
+> 本文件随仓库提交。
 
 ## 1. 基本信息
 
@@ -9,7 +9,7 @@
 - 学号：S261233070
 - 课程：研究生 Python 程序设计（期末大作业）
 - 提交日期：2026-12-31
-- 仓库地址：（待首次 push 后补填：GitHub / Gitee / 学校 GitLab URL）
+- 仓库地址：https://github.com/Sheepya1/python-job
 - 最终版本：`v1.0`（对应 commit hash 见 `git log -1 --oneline` / `git describe --tags`，标签注记中亦写明）
 
 ## 2. 原创性声明
