@@ -1,9 +1,9 @@
 # GIT_HISTORY.md — Git 过程记录
 
 - 项目：`genai-edu-biblio`（方向 B：生成式 AI 教育研究的文献计量分析）
-- 生成时间：2026-12-31 13:56（本地时间）
-- 生成时 HEAD：`da7f649`；提交总数（不含本文件对应的提交）：**27**
-- 当前 `git describe --tags --always`：`da7f649`
+- 生成时间：2026-12-31 14:10（本地时间）
+- 生成时 HEAD：`6ba83fd`；提交总数（不含本文件对应的提交）：**30**
+- 当前 `git describe --tags --always`：`v1.0-2-g6ba83fd`
 
 > 本文件由 `scripts/write_git_history.py` 在 `v1.0` 标签创建**之前**生成；因此在下面的历史里还看不到
 > 本文件自身的提交和 `v1.0` 标签。提交本文件后执行 `git tag -a v1.0 ...`，在仓库中运行
@@ -12,7 +12,10 @@
 ## 1. `git log --oneline --graph --decorate --all`
 
 ```text
-* da7f649 (HEAD -> main, origin/main) 文档: 添加文件导览后刷新 Git 历史
+* 6ba83fd (HEAD -> main) 文档: 修正报告图号引用、图片路径与 README 簇规模描述
+* 82d8ffa 修复: 运行日志与结果摘要改用相对路径
+* 6363ccb (tag: v1.0, origin/main) 文档: 提交信息改为中文后刷新 Git 历史快照
+* da7f649 文档: 添加文件导览后刷新 Git 历史
 * a2c2a55 文档: 添加逐文件导览并登记仓库地址
 * 3b0513c 文档: 复核修正后刷新 Git 历史
 * 35ef354 文档: 更正 learning 泄漏的计数与表格总数
@@ -45,39 +48,6 @@
 * 270ff06 功能: 添加 Paper / Corpus 数据模型与带校验的快照读写
 * 085f8ce 数据: 加入 CC0 的 Kaggle/OpenAlex 快照、元信息与 200 行样例
 * 147ca7f 构建: 搭建包结构、配置与筛选词典
-* 1a481af (tag: v1.0) docs: refresh git history after adding the file guide
-* 7c37dae docs: add file-by-file guide and record repository URL
-* 7053e17 docs: refresh git history after the review fixes
-* 85ce84f docs: correct the learning-leak counts and table totals
-* 1a4ef14 fix: document previously undocumented helper functions
-* a39b566 docs: refresh git history after filling author details
-* b440e4a docs: fill in author name and student id
-* 0258b22 docs: add exported git history for v1.0
-*   a94925d merge: integrate documentation and two-page report
-|\  
-| * 4bace29 docs: add declaration, two-page report (md/docx/pdf) and history script
-| * d3291aa docs: add five-page defense deck
-| * 0bfce8f docs: add AI usage log with five interactions and reviewed mistakes
-| * 88de192 docs: add test record for the 28-test suite
-| * f5d491a docs: add DATA.md with screening funnel, field notes and limits
-| * ea7e179 docs: add README with provenance, usage and key results
-|/  
-*   3af21e9 merge: integrate tests and v1.0 results
-|\  
-| * abe0b45 results: add 1,404-paper tables, six figures and run log
-| * 58048ec test: add 28 offline tests incl. known-answer and end-to-end checks
-|/  
-*   1bd8d0c merge: integrate analysis, figures and CLI pipeline
-|\  
-| * d681e6d feat: wire end-to-end CLI pipeline with logging and summaries
-| * ee14b4c feat: add six paper-style matplotlib figures (PNG + PDF)
-| * 0b6754d feat: add trend, co-occurrence, Louvain and robustness analyses
-|/  
-* 272ccd1 feat: add keyword split, synonym mapping and stop-word handling
-* 8336e27 feat: add year/relevance/type screening and DOI/title deduplication
-* 6599b07 feat: add Paper and Corpus models with validated snapshot I/O
-* b438f7f data: add CC0 Kaggle/OpenAlex snapshot, metadata and 200-row sample
-* 97c8eb6 chore: scaffold package, config and screening lexicon
 ```
 
 ## 2. 分支状态（`git branch -vv`）
@@ -86,13 +56,13 @@
 feat/analysis-pipeline 87a6b46 功能: 串起端到端命令行流水线，含日志与汇总
   feat/docs-report       496c456 文档: 添加原创性声明、两页报告（md/docx/pdf）与历史生成脚本
   feat/tests-results     bad5bee 结果: 加入 1,404 篇语料的表格、6 张图与运行日志
-* main                   da7f649 [origin/main] 文档: 添加文件导览后刷新 Git 历史
+* main                   6ba83fd [origin/main: ahead 2] 文档: 修正报告图号引用、图片路径与 README 簇规模描述
 ```
 
 ## 3. 标签（`git tag -n`）
 
 ```text
-v1.0            v1.0: reproducible GenAI-education bibliometric pipeline, results, report and file guide (commit 1a481af)
+v1.0            v1.0：可复现的生成式 AI 教育文献计量流水线、结果、两页报告与逐文件导览（提交 6363ccb）
 ```
 
 ## 4. 提交清单（时间正序）
@@ -126,6 +96,9 @@ v1.0            v1.0: reproducible GenAI-education bibliometric pipeline, result
 | 3b0513c | 2026-12-31 | 文档: 复核修正后刷新 Git 历史 |
 | a2c2a55 | 2026-12-31 | 文档: 添加逐文件导览并登记仓库地址 |
 | da7f649 | 2026-12-31 | 文档: 添加文件导览后刷新 Git 历史 |
+| 6363ccb | 2026-12-31 | 文档: 提交信息改为中文后刷新 Git 历史快照 |
+| 82d8ffa | 2026-12-31 | 修复: 运行日志与结果摘要改用相对路径 |
+| 6ba83fd | 2026-12-31 | 文档: 修正报告图号引用、图片路径与 README 簇规模描述 |
 
 ## 5. 工作流说明
 
